@@ -29,15 +29,15 @@ export const ConsentBanner: React.FC<Props> = ({ text, link, decline, accept, pr
   };
 
   return (
-    <div role="region" aria-label="Cookies" className="fixed inset-x-0 bottom-0 z-[60] border-t border-slate-200 bg-white p-4 shadow-[0_-4px_20px_rgba(15,23,42,0.08)]">
-      <div className="mx-auto flex max-w-4xl flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+    <div role="region" aria-label="Cookies" className="fixed inset-x-3 bottom-3 z-[60] rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_8px_30px_rgba(15,23,42,0.14)] sm:inset-x-auto sm:right-4 sm:bottom-4 sm:max-w-sm">
+      <div className="flex flex-col gap-3">
         <p className="text-sm leading-relaxed text-slate-700">
           {text}{' '}
           <a href={privacyHref} className="font-medium text-blue-700 underline underline-offset-2">{link}</a>
         </p>
         <div className="flex shrink-0 gap-2">
-          <button type="button" onClick={() => choose('denied')} className="min-h-[42px] rounded-lg border border-slate-300 px-4 text-sm font-semibold text-slate-800 hover:bg-slate-50">{decline}</button>
-          <button type="button" onClick={() => choose('granted')} className="min-h-[42px] rounded-lg bg-blue-600 px-4 text-sm font-semibold text-white hover:bg-blue-700">{accept}</button>
+          <button type="button" onClick={() => choose('denied')} className="min-h-[44px] flex-1 rounded-lg border border-slate-300 px-4 text-sm font-semibold text-slate-800 hover:bg-slate-50">{decline}</button>
+          <button type="button" onClick={() => choose('granted')} className="min-h-[44px] flex-1 rounded-lg bg-blue-600 px-4 text-sm font-semibold text-white hover:bg-blue-700">{accept}</button>
         </div>
       </div>
     </div>

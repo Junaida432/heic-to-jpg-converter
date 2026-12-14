@@ -100,7 +100,8 @@ export function getPageMeta(p: ParsedPath): PageMeta {
       path: '/guides',
       robots: robotsIndex,
       ogType: 'website',
-      jsonLd: graph(nodes)
+      jsonLd: graph(nodes),
+      alternatesFor: '/guides'
     };
   }
 
@@ -123,7 +124,8 @@ export function getPageMeta(p: ParsedPath): PageMeta {
       path,
       robots: robotsIndex,
       ogType: 'article',
-      jsonLd: graph(nodes)
+      jsonLd: graph(nodes),
+      alternatesFor: path
     };
   }
 
@@ -227,7 +229,7 @@ export function toMetadata(p: ParsedPath): Metadata {
       title: meta.title,
       description: meta.description,
       url: canonical,
-      images: [SITE.ogImage],
+      images: [{ url: SITE.ogImage, alt: 'HEIC2 – convert HEIC photos to JPG, PNG, WebP or PDF in your browser' }],
       locale: OG_LOCALE[p.lang]
     },
     twitter: { card: 'summary_large_image', title: meta.title, description: meta.description, images: [SITE.ogImage] },

@@ -29,7 +29,7 @@ export const LanguageSelector: React.FC<Props> = ({ currentLang, currentRouteKey
       <button
         type="button"
         onClick={() => setIsOpen(!isOpen)}
-        className="inline-flex h-10 items-center gap-1.5 rounded-md border border-slate-200 bg-white px-2.5 text-xs font-medium text-slate-700 hover:bg-slate-50"
+        className="inline-flex h-11 items-center gap-1.5 rounded-md border border-slate-200 bg-white px-2.5 text-xs font-medium text-slate-700 hover:bg-slate-50"
         aria-expanded={isOpen}
         aria-haspopup="true"
         aria-label={label}
@@ -52,7 +52,7 @@ export const LanguageSelector: React.FC<Props> = ({ currentLang, currentRouteKey
                   hrefLang={lang.code}
                   lang={lang.code}
                   onClick={() => setIsOpen(false)}
-                  className={`flex items-center justify-between px-3 py-2 text-sm ${selected ? 'bg-blue-50 font-semibold text-blue-700' : 'text-slate-700 hover:bg-slate-50'}`}
+                  className={`flex min-h-[44px] items-center justify-between px-3 py-2 text-sm ${selected ? 'bg-blue-50 font-semibold text-blue-700' : 'text-slate-700 hover:bg-slate-50'}`}
                 >
                   <span className="flex items-center gap-2">
                     <span aria-hidden="true">{lang.flag}</span>

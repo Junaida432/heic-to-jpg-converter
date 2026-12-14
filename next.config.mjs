@@ -40,6 +40,9 @@ const nextConfig = {
       { source: '/convert-heic-to-webp', destination: '/heic-to-webp', permanent: true },
       { source: '/convert-heic-to-pdf', destination: '/heic-to-pdf', permanent: true },
       { source: '/privacy', destination: '/privacy-policy', permanent: true },
+      // Trailing-slash duplicates of the English pages go to the canonical URL
+      ...EN_PATHS.map((p) => ({ source: `${p}/`, destination: p, permanent: true })),
+      { source: '/guides/:slug/', destination: '/guides/:slug', permanent: true },
       { source: '/terms-of-service', destination: '/terms', permanent: true }
     ];
   },
