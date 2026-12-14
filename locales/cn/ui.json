@@ -3,7 +3,7 @@
   "navPng": "HEIC 转 PNG",
   "navWebp": "HEIC 转 WebP",
   "navBatch": "批量转换模式",
-  "privateBadge": "100% 本地隐私 (绝不上传云端)",
+  "privateBadge": "本地隐私 (绝不上传云端)",
   "dropzoneTitle": "拖放 HEIC 或 HEIF 照片到此处",
   "dropzoneSub": "或点击浏览设备文件 • 支持多图批量拖放及 Ctrl+V 剪贴板粘贴",
   "browseBtn": "选择本地图片",
