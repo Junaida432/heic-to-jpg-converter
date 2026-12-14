@@ -22,6 +22,12 @@ export const ToolPage: React.FC<{ lang: SupportedLang; routeKey: string }> = ({ 
   const toolSections = lang !== 'en' && routeKey !== '/' ? getToolSections(lang, routeKey) : undefined;
   const siblingTools = ['/heic-to-jpg', '/heic-to-png', '/heic-to-webp', '/batch-heic-converter'].filter((t) => t !== routeKey);
   const ui = getUi(lang);
+  const siblingLabels: Record<string, string> = {
+    '/heic-to-jpg': ui.navJpg,
+    '/heic-to-png': ui.navPng,
+    '/heic-to-webp': ui.navWebp,
+    '/batch-heic-converter': ui.navBatch
+  };
   const nav = getNavLabels(lang);
   const trustItems =
     lang === 'en'
@@ -79,7 +85,7 @@ export const ToolPage: React.FC<{ lang: SupportedLang; routeKey: string }> = ({ 
         </p>
       )}
 
-      {cfg.features.length > 0 && (
+      {routeKey === '/' && cfg.features.length > 0 && (
         <ul className="mx-auto mt-8 grid max-w-3xl grid-cols-1 gap-3 min-[480px]:grid-cols-2">
           {cfg.features.map((feature, i) => {
             const Icon = featureIcons[i % featureIcons.length];
@@ -119,7 +125,7 @@ export const ToolPage: React.FC<{ lang: SupportedLang; routeKey: string }> = ({ 
                     href={buildLangPath(lang, t)}
                     className="flex min-h-[44px] items-center rounded-lg border border-slate-200 bg-white px-4 py-2.5 font-medium leading-snug text-blue-700 hover:border-blue-300 hover:bg-blue-50/50"
                   >
-                    {getConfig(lang, t).h1}
+                    {siblingLabels[t] ?? t}
                   </AppLink>
                 </li>
               ))}

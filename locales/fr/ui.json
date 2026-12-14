@@ -1,7 +1,7 @@
 {
-  "navJpg": "HEIC en JPG",
-  "navPng": "HEIC en PNG",
-  "navWebp": "HEIC en WebP",
+  "navJpg": "JPG",
+  "navPng": "PNG",
+  "navWebp": "WebP",
   "navBatch": "Conversion par Lot",
   "privateBadge": "Privé (Aucun Téléversement)",
   "dropzoneTitle": "Glissez-déposez vos photos HEIC ou HEIF ici",

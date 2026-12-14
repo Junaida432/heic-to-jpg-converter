@@ -1,7 +1,7 @@
 {
-  "navJpg": "Da HEIC a JPG",
-  "navPng": "Da HEIC a PNG",
-  "navWebp": "Da HEIC a WebP",
+  "navJpg": "JPG",
+  "navPng": "PNG",
+  "navWebp": "WebP",
   "navBatch": "Modalità Batch",
   "privateBadge": "Privato (Nessun Caricamento)",
   "dropzoneTitle": "Trascina qui le tue foto HEIC o HEIF",

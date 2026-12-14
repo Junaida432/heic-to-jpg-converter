@@ -1,7 +1,7 @@
 {
-  "navJpg": "HEIC to JPG",
-  "navPng": "HEIC to PNG",
-  "navWebp": "HEIC to WebP",
+  "navJpg": "JPG",
+  "navPng": "PNG",
+  "navWebp": "WebP",
   "navBatch": "Batch Mode",
   "privateBadge": "隱私（不上傳）",
   "dropzoneTitle": "將 HEIC 或 HEIF 照片拖放到這裡",
