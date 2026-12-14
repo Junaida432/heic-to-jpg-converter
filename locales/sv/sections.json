@@ -14,6 +14,21 @@
     ]
   },
   {
+    "id": "steps",
+    "h2": "Så konverterar du HEIC-bilder online",
+    "blocks": [
+      {
+        "t": "ol",
+        "items": [
+          "Dra dina .heic- eller .heif-filer till rutan ovan, eller välj dem med knappen från din enhet.",
+          "Välj utdataformat: JPG för att dela, PNG om du ska redigera vidare, WebP för en webbplats och PDF som dokument.",
+          "Justera vid behov kvaliteten (JPG står på 92 % som standard) eller en största storlek för mindre filer.",
+          "Klicka på konvertera och ladda ner bilderna var för sig eller tillsammans som ZIP. Filnamnet behålls, bara filändelsen ändras."
+        ]
+      }
+    ]
+  },
+  {
     "id": "formats",
     "h2": "Vilket utdataformat ska du välja?",
     "blocks": [
@@ -40,6 +55,20 @@
           "De konverterade filerna innehåller inte den ursprungliga metadatan (kamera, GPS-plats). Det är bra för integriteten; behåll HEIC-originalen om du behöver den.",
           "Från en Live Photo konverteras bara stillbilden."
         ]
+      }
+    ]
+  },
+  {
+    "id": "batch",
+    "h2": "Konvertera många bilder på en gång",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "Efter en resa eller en familjedag har du lätt hundratals HEIC-bilder. Du kan lägga till dem alla på en gång: de konverteras en i taget i en kö, så att webbläsaren inte kör fast på minnet. Varje bild har sin egen status och en trasig fil stoppar inte resten. För stora mängder finns [masskonverteraren för HEIC](/sv/batch-heic-converter)."
+      },
+      {
+        "t": "p",
+        "text": "Det finns ingen fast gräns för antalet filer – enhetens minne avgör. En dator klarar stora satser utan problem, på en telefon är 20–50 bilder åt gången lagom. Blir fliken långsam eller laddas om, konvertera färre åt gången eller sätt största storlek till 2048 px. Konverterade filer innehåller ingen GPS-position eller kamerauppgifter, och av ett Live Photo återstår bara stillbilden."
       }
     ]
   },

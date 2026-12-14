@@ -1,0 +1,411 @@
+{
+  "/heic-to-jpg": [
+    {
+      "id": "why",
+      "h2": "Proč fotku HEIC převést na JPG",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "iPhone ukládá fotky jako HEIC, aby šetřil místo, ale každodenní život na to naráží rychle: počítač s Windows soubor bez doplňků neotevře, webový formulář ho odmítne a tisková služba chce JPG. JPG je starý a nudný formát – a právě proto funguje téměř všude."
+        },
+        {
+          "t": "p",
+          "text": "Na této stránce převod běží ve vašem prohlížeči pomocí dekodéru libheif, který se načte až ve chvíli, kdy je potřeba. Fotka se neposílá na server, takže klidně převedete i rodinné snímky a fotky dokumentů. Chcete důkaz? Otevřete kartu Síť (Network) ve vývojářských nástrojích a převeďte fotku – žádné odchozí nahrávání neuvidíte."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "Jak převést HEIC na JPG",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Přetáhněte soubory .heic nebo .heif do pole, nebo je vyberte ze zařízení.",
+            "JPG je předvybraný; podle potřeby upravte kvalitu (výchozí 92 %) nebo maximální velikost.",
+            "Klikněte na Převést a sledujte stav každého souboru v seznamu.",
+            "Stáhněte fotky jednotlivě, nebo všechny jako ZIP."
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Název souboru zůstává, mění se jen přípona na .jpg – z IMG_2041.HEIC bude IMG_2041.jpg."
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "Nastavení kvality: 92 % stačí skoro vždy",
+      "blocks": [
+        {
+          "t": "h3",
+          "text": "Co posuvník doopravdy dělá"
+        },
+        {
+          "t": "p",
+          "text": "JPG komprimuje ztrátově, tedy část jemných detailů vypustí. Při 92 % je rozdíl oproti originálu prakticky neviditelný, ale soubor zůstává rozumně velký. Při 100 % soubor výrazně naroste bez viditelného přínosu a pod 80 % se na obloze a pleti začínají objevovat kompresní stopy."
+        },
+        {
+          "t": "table",
+          "caption": "Volba kvality podle použití",
+          "head": [
+            "Použití",
+            "Kvalita",
+            "Poznámka"
+          ],
+          "rows": [
+            [
+              "E-mail a zprávy",
+              "85 %",
+              "Malý soubor, dostatečná ostrost"
+            ],
+            [
+              "Sdílení a tisk",
+              "92 % (výchozí)",
+              "Dobrá rovnováha"
+            ],
+            [
+              "Další úpravy",
+              "95–100 %",
+              "Velký soubor; zvažte PNG"
+            ]
+          ]
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Budete-li fotku hodně upravovat, [PNG](/cs/heic-to-png) udrží pixely bezeztrátově.",
+            "Maximální velikost 2048 px soubor často odlehčí víc než snížení kvality.",
+            "Poloha GPS a údaje o fotoaparátu se do JPG nepřenesou."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Když se převod nepovede",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Zkuste aktuální Chrome, Edge nebo Firefox; ve velmi starém prohlížeči může chybět potřebná podpora.",
+            "Převádějte méně fotek najednou nebo zmenšete maximální velikost – paměť je nejčastější příčinou pádu v telefonu.",
+            "Ověřte, že soubor je opravdu HEIC, a ne třeba přejmenovaný JPG nebo nedokončená kopie."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Potřebujete lehčí fotky na web? Vyzkoušejte převodník [HEIC na WebP](/cs/heic-to-webp). Všechny formáty najdete na [úvodní stránce](/cs)."
+        }
+      ]
+    }
+  ],
+  "/heic-to-png": [
+    {
+      "id": "why",
+      "h2": "Kdy je PNG pro fotku HEIC správná volba",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "PNG není formát na každodenní sdílení – je to pracovní kopie. Pokud fotka míří do Photoshopu, Figmy nebo Canvy, nebo chcete archivovat dekódované pixely bez další ztrátové komprese, PNG je správná přípona. Na oplátku bývá soubor několikanásobně větší než HEIC."
+        },
+        {
+          "t": "p",
+          "text": "Převod probíhá ve vašem prohlížeči: libheif dekóduje HEIC a prohlížeč uloží pixely jako PNG. Fotka se nikam neposílá, což si během převodu ověříte na kartě Síť ve vývojářských nástrojích."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "Jak převést HEIC na PNG",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Přetáhněte soubory .heic nebo .heif do pole, nebo je vyberte ze zařízení.",
+            "PNG je předvybraný. Posuvník kvality tu není, protože PNG je bezeztrátový.",
+            "Nastavte maximální velikost, pokud soubory vycházejí příliš velké.",
+            "Klikněte na Převést a stáhněte výsledky jednotlivě, nebo jako ZIP."
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Z Live Photo se do PNG dostane jen statický snímek; pohyblivá část zůstává stranou."
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "Bezeztrátově – ale co to znamená v praxi",
+      "blocks": [
+        {
+          "t": "h3",
+          "text": "PNG nevrátí, co zmizelo"
+        },
+        {
+          "t": "p",
+          "text": "Telefon fotku do HEIC ztrátově zkomprimoval už při focení. PNG uloží přesně to, co se z HEIC dekóduje, ale nevymyslí zpět detaily, které už tam nejsou. PNG je tedy nejlepší možná kopie originálu, ne lepší než originál sám."
+        },
+        {
+          "t": "table",
+          "caption": "PNG, nebo JPG?",
+          "head": [
+            "",
+            "PNG",
+            "JPG"
+          ],
+          "rows": [
+            [
+              "Komprese",
+              "Bezeztrátová",
+              "Ztrátová (50–100 %)"
+            ],
+            [
+              "Velikost souboru",
+              "Často několikanásobná",
+              "Rozumná"
+            ],
+            [
+              "Hodí se na",
+              "Úpravy a grafiku",
+              "Sdílení a tisk"
+            ]
+          ]
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Průhlednost nevznikne z ničeho: v běžné fotce z iPhonu průhledné oblasti nejsou.",
+            "Maximální velikost je v tomto nástroji jediný způsob, jak PNG zmenšit.",
+            "Metadata jako poloha GPS se nepřenesou ani do výstupu PNG."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Když převod na PNG vázne",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Velké PNG spotřebuje hodně paměti: v telefonu převádějte jen pár fotek najednou.",
+            "Je-li stahování pomalé, obvykle jde o velikost souboru – zkuste maximální velikost 2048 px.",
+            "Ověřte, že zdrojový soubor je pravý HEIC, a ne částečná kopie."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Pokud PNG vyšlo na sdílení příliš velké, převodník [na JPG](/cs/heic-to-jpg) vytvoří lehčí verzi. Další formáty jsou na [úvodní stránce](/cs)."
+        }
+      ]
+    }
+  ],
+  "/heic-to-webp": [
+    {
+      "id": "why",
+      "h2": "Proč se WebP hodí na fotky pro web",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Fotka z iPhonu, jak je, má pro web obvykle špatný formát a je i příliš velká. WebP je formát od Googlu, který fotku typicky zkomprimuje na znatelně menší soubor než JPG při stejné viditelné kvalitě – a všechny současné hlavní prohlížeče ho umějí zobrazit."
+        },
+        {
+          "t": "p",
+          "text": "V tomto nástroji se WebP kóduje ve vašem prohlížeči a fotka se neposílá na server. To se hodí třeba při práci s fotkami klienta. Karta Síť (Network) ve vývojářských nástrojích ukáže, že soubor nikam neodchází."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "Jak převést HEIC na WebP",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Přetáhněte soubory .heic nebo .heif do pole, nebo je vyberte ze zařízení.",
+            "WebP je předvybraný; nastavte kvalitu, například 80 %, a maximální velikost podle rozvržení webu.",
+            "Klikněte na Převést a zkontrolujte velikosti výsledků v seznamu.",
+            "Stáhněte fotky jednotlivě, nebo všechny jako ZIP, a nahrajte je na web."
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Pokud váš prohlížeč WebP uložit neumí (může se stát v Safari), nástroj to oznámí – použijte pak Chrome, Edge nebo Firefox."
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "Kvalita a velikost pro web",
+      "blocks": [
+        {
+          "t": "h3",
+          "text": "Dobrý výchozí bod pro většinu webů"
+        },
+        {
+          "t": "p",
+          "text": "Kvalita 75–85 % a maximální velikost 1600–2048 px na delší straně stačí většině fotek na blog i produktových snímků. Malé náhledy se vyplatí převést zvlášť v menší velikosti, místo aby prohlížeč zmenšoval velkou fotku."
+        },
+        {
+          "t": "table",
+          "caption": "Příklad hodnot podle použití",
+          "head": [
+            "Použití",
+            "Kvalita",
+            "Maximální velikost"
+          ],
+          "rows": [
+            [
+              "Fotka na blog",
+              "80 %",
+              "1600 px"
+            ],
+            [
+              "Produktová fotka do e-shopu",
+              "85 %",
+              "2048 px"
+            ],
+            [
+              "Malý náhled",
+              "75 %",
+              "800 px"
+            ]
+          ]
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Výstup je ztrátový WebP; na bezeztrátovou kopii zvolte [PNG](/cs/heic-to-png).",
+            "Nechte si záložní kopii v JPG, pokud fotka míří i do e-mailu nebo tisku.",
+            "Údaje GPS a fotoaparátu se do souboru WebP nepřenesou."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Když se WebP neuloží",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Přejděte na Chrome, Edge nebo Firefox – ne každý prohlížeč umí WebP kódovat.",
+            "Pokud starý program WebP neotevře, převeďte tutéž fotku na [JPG](/cs/heic-to-jpg).",
+            "Když dojde paměť, převádějte méně fotek najednou nebo zmenšete maximální velikost."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Všechny formáty převodu i hromadný nástroj najdete na [úvodní stránce](/cs)."
+        }
+      ]
+    }
+  ],
+  "/batch-heic-converter": [
+    {
+      "id": "why",
+      "h2": "Celá složka najednou, bez nahrávání",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Převést jednu fotku je snadné, ale u složky z dovolené nebo sady produktových snímků je klikání po jednom pomalé. Hromadný převodník přijme celou skupinu, fotky převede jednu po druhé ve frontě a výsledky zabalí do jednoho ZIP."
+        },
+        {
+          "t": "p",
+          "text": "Fronta není kvůli pomalosti, ale kvůli paměti: dekódování jediné fotky HEIC spotřebuje hodně pracovní paměti a práce po jedné udrží kartu stabilní i v telefonu. Fotky zařízení neopouštějí – ověřte si to na kartě Síť ve vývojářských nástrojích."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "Jak převést dávku",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Vyberte soubory ze složky (Ctrl+A nebo ⌘+A vybere vše), nebo skupinu přetáhněte do pole.",
+            "Zvolte pro celou dávku formát, kvalitu a případně maximální velikost.",
+            "Klikněte na Převést a sledujte postup soubor po souboru; jedna chyba ostatní nezastaví.",
+            "Stáhněte všechny výsledky jako jeden ZIP."
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Fotky se stejným názvem se nepřepíší: ke druhé se na konec názvu přidá (2)."
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "Nastavení pro velkou dávku",
+      "blocks": [
+        {
+          "t": "h3",
+          "text": "Formát podle účelu"
+        },
+        {
+          "t": "p",
+          "text": "Pro většinu dávek je bezpečnou volbou JPG v kvalitě 92 %. Dávku pro web se vyplatí udělat jako WebP a dávku na úpravy jako PNG, ale dávka PNG rychle naroste na gigabajty. PDF se hodí, když chcete fotky jako jeden dokument."
+        },
+        {
+          "t": "table",
+          "caption": "Volba formátu pro dávku",
+          "head": [
+            "Formát",
+            "Hodí se na",
+            "Poznámka"
+          ],
+          "rows": [
+            [
+              "JPG",
+              "Sdílení a tisk",
+              "Kvalita 92 % ve výchozím nastavení"
+            ],
+            [
+              "PNG",
+              "Úpravy",
+              "Velmi velké soubory"
+            ],
+            [
+              "WebP",
+              "Weby",
+              "Některé prohlížeče ho neuloží"
+            ],
+            [
+              "PDF",
+              "Jeden dokument",
+              "Spojování je volitelné"
+            ]
+          ]
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Maximální velikost 2048 px velkou dávku znatelně zrychlí.",
+            "Limit počtu není nastavený; rozhoduje paměť zařízení a v telefonu je dobrou dávkou 20–50 fotek.",
+            "Metadata a poloha GPS se nedostanou do žádného výstupu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Když se dávka zastaví uprostřed",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Rozdělte dávku na menší části – vyčerpání paměti je nejčastější příčinou znovunačtení karty.",
+            "Zmenšete maximální velikost a zavřete ostatní náročné karty.",
+            "Zkontrolujte zvlášť soubory, které selhaly; mohly se zkopírovat jen částečně."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Na jednotlivé fotky se hodí i převodníky [na JPG](/cs/heic-to-jpg) a [na PNG](/cs/heic-to-png). Všechny nástroje jsou na [úvodní stránce](/cs)."
+        }
+      ]
+    }
+  ]
+}

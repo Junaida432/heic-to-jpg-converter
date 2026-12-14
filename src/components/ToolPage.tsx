@@ -1,6 +1,6 @@
 import React from 'react';
 import { SupportedLang } from '../types';
-import { getConfig, getConverterStrings, getHomeSections, getChrome, getNavLabels, buildLangPath } from '../i18n';
+import { getConfig, getConverterStrings, getHomeSections, getToolSections, getChrome, getNavLabels, buildLangPath } from '../i18n';
 import { Breadcrumbs } from './Breadcrumbs';
 import { ConverterWidget } from './ConverterWidget';
 import { HowToGuide } from './HowToGuide';
@@ -19,6 +19,8 @@ export const ToolPage: React.FC<{ lang: SupportedLang; routeKey: string }> = ({ 
   const cs = getConverterStrings(lang);
   const longForm = lang === 'en' ? TOOL_LONG_FORM[routeKey] : undefined;
   const localSections = lang !== 'en' && routeKey === '/' ? getHomeSections(lang) : undefined;
+  const toolSections = lang !== 'en' && routeKey !== '/' ? getToolSections(lang, routeKey) : undefined;
+  const siblingTools = ['/heic-to-jpg', '/heic-to-png', '/heic-to-webp', '/batch-heic-converter'].filter((t) => t !== routeKey);
   const ui = getUi(lang);
   const nav = getNavLabels(lang);
   const trustItems =
@@ -99,6 +101,30 @@ export const ToolPage: React.FC<{ lang: SupportedLang; routeKey: string }> = ({ 
           <ComparisonTable config={cfg} currentLang={lang} />
           <FaqSection faqs={cfg.faqs} currentLang={lang} />
           <RelatedLinks tools={longForm.tools.filter((t) => t !== routeKey)} guides={longForm.guides} />
+          {backToConverter}
+        </>
+      ) : toolSections ? (
+        <>
+          <Prose>
+            <Sections sections={toolSections} />
+          </Prose>
+          <ComparisonTable config={cfg} currentLang={lang} />
+          <FaqSection faqs={cfg.faqs} currentLang={lang} />
+          <nav aria-label={nav.converters} className="mx-auto mt-14 max-w-[46rem]">
+            <h2 className="mb-3 text-lg font-bold text-slate-900">{nav.converters}</h2>
+            <ul className="grid gap-2 sm:grid-cols-2">
+              {siblingTools.map((t) => (
+                <li key={t}>
+                  <AppLink
+                    href={buildLangPath(lang, t)}
+                    className="flex min-h-[44px] items-center rounded-lg border border-slate-200 bg-white px-4 py-2.5 font-medium leading-snug text-blue-700 hover:border-blue-300 hover:bg-blue-50/50"
+                  >
+                    {getConfig(lang, t).h1}
+                  </AppLink>
+                </li>
+              ))}
+            </ul>
+          </nav>
           {backToConverter}
         </>
       ) : localSections ? (

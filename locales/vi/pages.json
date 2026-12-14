@@ -2,16 +2,17 @@
   "/": {
     "slug": "",
     "path": "/vi",
-    "title": "Chuyển HEIC sang JPG, PNG, WebP, PDF Miễn Phí | HEIC2",
-    "description": "Chuyển ảnh HEIC của iPhone sang JPG, PNG, WebP hoặc PDF ngay trong trình duyệt. Ảnh không rời khỏi thiết bị. Chuyển hàng loạt, tải ZIP – miễn phí.",
-    "h1": "Chuyển ảnh HEIC sang JPG, PNG, WebP hoặc PDF",
+    "title": "Chuyển HEIC Trực Tuyến sang JPG, PNG, WebP, PDF | HEIC2",
+    "description": "Chuyển ảnh HEIC của iPhone sang JPG, PNG, WebP hoặc PDF trực tuyến ngay trong trình duyệt. Không cần cài phần mềm, ảnh không bị tải lên. Hỗ trợ chuyển hàng loạt và tải ZIP, miễn phí.",
+    "h1": "Chuyển ảnh HEIC trực tuyến sang JPG, PNG, WebP hoặc PDF",
     "subheading": "Thả ảnh iPhone của bạn vào bên dưới. Ảnh được chuyển đổi ngay trên thiết bị nên không có gì bị tải lên – không cần tài khoản, không có watermark.",
     "badge": "",
     "defaultFormat": "jpeg",
     "keywords": [
+      "chuyển heic trực tuyến",
       "chuyển heic sang jpg",
-      "đổi đuôi heic",
       "heic sang png",
+      "heic sang webp",
       "heic sang pdf",
       "ảnh iphone jpg"
     ],
@@ -20,32 +21,6 @@
       "Xuất JPG, PNG, WebP và PDF",
       "Chuyển hàng loạt và tải một tệp ZIP",
       "Tùy chỉnh chất lượng và kích thước tối đa"
-    ],
-    "faqs": [
-      {
-        "question": "Tệp HEIC là gì?",
-        "answer": "HEIC là định dạng ảnh Apple dùng mặc định từ iOS 11. Nó dùng nén HEVC nên với chất lượng hình ảnh tương đương thì nhỏ hơn JPG, nhưng kém tương thích hơn."
-      },
-      {
-        "question": "Ảnh của tôi có bị tải lên máy chủ không?",
-        "answer": "Không. Tệp HEIC được giải mã và mã hóa lại ngay trong trình duyệt bằng WebAssembly. Bạn có thể tự kiểm tra ở thẻ Network của công cụ nhà phát triển: ảnh không được gửi đi đâu cả."
-      },
-      {
-        "question": "Tôi nên chuyển sang định dạng nào?",
-        "answer": "Nếu chưa chắc, hãy chọn JPG vì hầu như mở được ở mọi nơi. Chọn PNG cho bản sao không giảm chất lượng, WebP cho website, và PDF khi cần tài liệu."
-      },
-      {
-        "question": "Chuyển đổi có làm giảm chất lượng không?",
-        "answer": "JPG là định dạng nén mất dữ liệu nên một chút chi tiết bị loại bỏ. Ở chất lượng 90–92%, sự khác biệt rất khó nhận ra. PNG giữ nguyên các điểm ảnh sau khi giải mã."
-      },
-      {
-        "question": "Tệp đã chuyển có giữ vị trí và thông tin máy ảnh không?",
-        "answer": "Không. Ảnh được vẽ lại và mã hóa trong trình duyệt nên siêu dữ liệu như vị trí GPS hay kiểu máy ảnh không được giữ lại."
-      },
-      {
-        "question": "Tôi có thể chuyển bao nhiêu ảnh cùng lúc?",
-        "answer": "Chúng tôi không đặt giới hạn; bộ nhớ thiết bị quyết định. Máy tính xử lý được lô lớn, còn trên điện thoại nên khoảng 20–50 ảnh mỗi lần. Nếu thiếu bộ nhớ, hãy giảm số ảnh hoặc kích thước tối đa."
-      }
     ],
     "tableData": [
       {
@@ -75,6 +50,334 @@
         "transparency": "Không",
         "compatibility": "Mọi trình đọc PDF",
         "bestFor": "Tài liệu, biểu mẫu, in ấn"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Tệp HEIC là gì?",
+        "answer": "HEIC là định dạng ảnh Apple dùng mặc định từ iOS 11. Nó dùng nén HEVC nên với chất lượng hình ảnh tương đương thì nhỏ hơn JPG, nhưng kém tương thích hơn."
+      },
+      {
+        "question": "Ảnh của tôi có bị tải lên máy chủ không?",
+        "answer": "Không. Tệp HEIC được giải mã và mã hóa lại ngay trong trình duyệt bằng WebAssembly. Bạn có thể tự kiểm tra ở thẻ Network của công cụ nhà phát triển: ảnh không được gửi đi đâu cả."
+      },
+      {
+        "question": "Tôi nên chuyển sang định dạng nào?",
+        "answer": "Nếu chưa chắc, hãy chọn JPG vì hầu như mở được ở mọi nơi. Chọn PNG cho bản sao không giảm chất lượng, WebP cho website, và PDF khi cần tài liệu."
+      },
+      {
+        "question": "Chuyển đổi có làm giảm chất lượng không?",
+        "answer": "JPG là định dạng nén mất dữ liệu nên một chút chi tiết bị loại bỏ. Ở chất lượng 90–92%, sự khác biệt rất khó nhận ra. PNG giữ nguyên các điểm ảnh sau khi giải mã."
+      },
+      {
+        "question": "Tệp đã chuyển có giữ vị trí và thông tin máy ảnh không?",
+        "answer": "Không. Ảnh được vẽ lại và mã hóa trong trình duyệt nên siêu dữ liệu như vị trí GPS hay kiểu máy ảnh không được giữ lại."
+      },
+      {
+        "question": "Tôi có thể chuyển bao nhiêu ảnh cùng lúc?",
+        "answer": "Chúng tôi không đặt giới hạn; bộ nhớ thiết bị quyết định. Máy tính xử lý được lô lớn, còn trên điện thoại nên khoảng 20–50 ảnh mỗi lần. Nếu thiếu bộ nhớ, hãy giảm số ảnh hoặc kích thước tối đa."
+      },
+      {
+        "question": "Live Photo sẽ ra sao?",
+        "answer": "Chỉ ảnh tĩnh được chuyển đổi. Đoạn video ngắn đi kèm không có trong kết quả JPG, PNG, WebP hay PDF; hãy giữ Live Photo gốc nếu bạn cần video."
+      },
+      {
+        "question": "iPhone có chụp thẳng ra JPG được không?",
+        "answer": "Được. Vào Cài đặt > Camera > Định dạng rồi chọn Tương thích nhất; ảnh mới sẽ lưu dạng JPEG. Dung lượng lớn hơn HEIC, còn ảnh đã chụp thì chuyển tại đây tiện hơn."
+      }
+    ]
+  },
+  "/heic-to-jpg": {
+    "slug": "heic-to-jpg",
+    "path": "/vi/heic-to-jpg",
+    "title": "Chuyển HEIC sang JPG Online – Miễn Phí, Không Tải Lên | HEIC2",
+    "description": "Chuyển HEIC sang JPG trực tuyến miễn phí. Ảnh được xử lý trong trình duyệt và không tải lên máy chủ. Chất lượng mặc định 92%, hỗ trợ chuyển hàng loạt và tải ZIP.",
+    "h1": "Chuyển HEIC sang JPG trực tuyến",
+    "subheading": "Biến ảnh HEIC của iPhone thành JPG mở được trên Windows, Android, ô tải lên của website và dịch vụ in ấn. Việc chuyển đổi diễn ra trên thiết bị của bạn, ảnh không đi đâu cả.",
+    "badge": "Phổ biến nhất",
+    "defaultFormat": "jpeg",
+    "keywords": [
+      "chuyển heic sang jpg",
+      "đổi heic sang jpg",
+      "heic sang jpeg",
+      "ảnh iphone jpg",
+      "chuyển heic hàng loạt sang jpg",
+      "heic to jpg"
+    ],
+    "features": [
+      "Đầu ra JPG mở được gần như ở mọi nơi",
+      "Chất lượng 50–100% (mặc định 92%)",
+      "Đặt kích thước tối đa để tệp nhẹ hơn",
+      "Chuyển hàng loạt rồi lưu thành ZIP"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC (ảnh gốc)",
+        "compression": "Dựa trên HEVC, rất hiệu quả",
+        "transparency": "Định dạng có hỗ trợ",
+        "compatibility": "Chủ yếu thiết bị Apple; môi trường khác có thể cần phần mềm thêm",
+        "bestFor": "Lưu ảnh trên iPhone"
+      },
+      {
+        "formatName": "JPG (sau chuyển đổi)",
+        "compression": "Nén mất dữ liệu (chất lượng 50–100%)",
+        "transparency": "Không",
+        "compatibility": "Mở được trên hầu hết thiết bị, ứng dụng và máy in",
+        "bestFor": "Chia sẻ, email, tải lên, in ấn"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Có chuyển HEIC sang JPG mà không cài phần mềm được không?",
+        "answer": "Được. Mở trang này bằng Chrome, Edge, Firefox hoặc Safari, thả tệp .heic / .heif vào rồi chọn JPG. Không cần cài đặt, không cần đăng ký tài khoản."
+      },
+      {
+        "question": "Chất lượng JPG nên để bao nhiêu phần trăm?",
+        "answer": "Mức mặc định 92% cân bằng cho nhu cầu hằng ngày. Gửi kèm email hay nhắn tin thì 85% là đủ; chỉ dùng 100% khi bạn sẽ chỉnh sửa tiếp vì tệp sẽ nặng hơn hẳn."
+      },
+      {
+        "question": "JPG có nặng hơn HEIC gốc không?",
+        "answer": "Thường là có. HEIC nén hiệu quả hơn nên ở chất lượng hình ảnh tương đương, JPG nặng hơn rõ rệt. Nếu dung lượng quan trọng, hãy giảm nhẹ chất lượng hoặc đặt kích thước tối đa."
+      },
+      {
+        "question": "JPG và JPEG có phải hai định dạng khác nhau?",
+        "answer": "Cùng một định dạng. Cả .jpg lẫn .jpeg đều được dùng, di sản từ thời phần mở rộng bị giới hạn ba ký tự. Công cụ này lưu dạng .jpg và mọi ứng dụng đều mở được."
+      },
+      {
+        "question": "iPhone có lưu thẳng JPG được không?",
+        "answer": "Vào Cài đặt > Camera > Định dạng và chọn Tương thích nhất; ảnh mới sẽ là JPEG. Ảnh HEIC đã chụp không thay đổi, hãy chuyển chúng tại đây."
+      },
+      {
+        "question": "Có phải lúc nào cũng cần chuyển trước khi gửi cho người khác?",
+        "answer": "Không hẳn. Khi chia sẻ từ iPhone qua ứng dụng, iOS thường tự gửi bản tương thích. Việc chuyển đổi chủ yếu cần khi bạn sao chép tệp gốc sang máy tính hoặc tải lên website không nhận HEIC."
+      },
+      {
+        "question": "Tôi có tự kiểm tra được là ảnh không bị tải lên không?",
+        "answer": "Được. Mở công cụ nhà phát triển của trình duyệt, hiện thẻ Network rồi chuyển một ảnh; bạn sẽ không thấy ảnh được gửi đi đâu. Toàn bộ quá trình kết thúc ngay trong thẻ trình duyệt."
+      }
+    ]
+  },
+  "/heic-to-png": {
+    "slug": "heic-to-png",
+    "path": "/vi/heic-to-png",
+    "title": "Chuyển HEIC sang PNG Online – Không Giảm Chất Lượng | HEIC2",
+    "description": "Chuyển HEIC sang PNG trực tuyến miễn phí. Ảnh không bị tải lên và được xử lý trong trình duyệt. Đầu ra không giảm chất lượng cho chỉnh sửa và thiết kế, hỗ trợ chuyển hàng loạt và ZIP.",
+    "h1": "Chuyển HEIC sang PNG trực tuyến",
+    "subheading": "Biến ảnh HEIC của iPhone thành PNG không giảm chất lượng, sẵn sàng cho việc chỉnh sửa và thiết kế. Chuyển đổi kết thúc trong trình duyệt, ảnh không được gửi đi.",
+    "badge": "Không giảm chất lượng",
+    "defaultFormat": "png",
+    "keywords": [
+      "chuyển heic sang png",
+      "đổi heic sang png",
+      "heic sang png không giảm chất lượng",
+      "ảnh iphone png",
+      "chuyển heic hàng loạt sang png",
+      "heic to png"
+    ],
+    "features": [
+      "Đầu ra PNG không giảm chất lượng (không cần thanh trượt chất lượng)",
+      "Dùng ngay trong Photoshop, Figma, Canva và các phần mềm tương tự",
+      "Đặt kích thước tối đa để kiểm soát dung lượng",
+      "Chuyển hàng loạt rồi lưu thành ZIP"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC (ảnh gốc)",
+        "compression": "Dựa trên HEVC, rất hiệu quả",
+        "transparency": "Định dạng có hỗ trợ",
+        "compatibility": "Chủ yếu thiết bị Apple; môi trường khác có thể cần phần mềm thêm",
+        "bestFor": "Lưu ảnh trên iPhone"
+      },
+      {
+        "formatName": "PNG (sau chuyển đổi)",
+        "compression": "Không mất dữ liệu (DEFLATE)",
+        "transparency": "Có (kênh alpha)",
+        "compatibility": "Mở được trên hầu hết thiết bị, ứng dụng và trình duyệt",
+        "bestFor": "Chỉnh sửa, đồ họa, bản sao làm việc không giảm chất lượng"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Khi nào nên chọn PNG thay vì JPG?",
+        "answer": "Khi bạn sẽ chỉnh sửa tiếp, muốn giữ các điểm ảnh sau giải mã mà không mất mát, hoặc quy trình thiết kế yêu cầu PNG. Chỉ để chia sẻ ảnh thì JPG nhẹ hơn và độ tương thích đã đủ."
+      },
+      {
+        "question": "Vì sao PNG nặng hơn HEIC rất nhiều?",
+        "answer": "PNG lưu điểm ảnh không mất dữ liệu, còn HEIC dùng nén mất dữ liệu tiên tiến. Ảnh lưu dạng PNG thường nặng gấp mấy lần bản HEIC hoặc JPG của nó."
+      },
+      {
+        "question": "Chuyển HEIC sang PNG có thật sự không mất chất lượng?",
+        "answer": "PNG lưu đúng các điểm ảnh giải mã từ HEIC, không mất thêm. Tuy nhiên bản thân HEIC đã bị nén lúc chụp, nên chi tiết bị bỏ ở giai đoạn đó không thể quay lại."
+      },
+      {
+        "question": "Chuyển sang PNG thì nền có trong suốt không?",
+        "answer": "Không. Ảnh iPhone thông thường không có vùng trong suốt nên chuyển sang PNG không làm thay đổi nền. Ưu điểm của PNG không phải độ trong suốt mà là lưu trữ không mất dữ liệu."
+      },
+      {
+        "question": "PNG có cài đặt chất lượng không?",
+        "answer": "Không. Vì không mất dữ liệu nên thanh trượt chất lượng không hiển thị. Muốn giảm dung lượng, hãy thu nhỏ chính bức ảnh bằng Kích thước tối đa."
+      },
+      {
+        "question": "Có chuyển nhiều tệp HEIC thành PNG cùng lúc được không?",
+        "answer": "Được. Thêm số tệp mà thiết bị xử lý nổi, chuyển đổi rồi tải tất cả thành một ZIP. Vì PNG nặng, trên điện thoại nên chuyển theo từng nhóm nhỏ."
+      },
+      {
+        "question": "Vị trí có còn trong PNG sau chuyển đổi không?",
+        "answer": "Không. Ảnh được vẽ lại và mã hóa trong trình duyệt nên siêu dữ liệu như vị trí GPS và kiểu máy ảnh không được mang theo. Hãy giữ HEIC gốc nếu bạn cần chúng."
+      }
+    ]
+  },
+  "/heic-to-webp": {
+    "slug": "heic-to-webp",
+    "path": "/vi/heic-to-webp",
+    "title": "Chuyển HEIC sang WebP Trực Tuyến – Nhẹ Hơn Cho Web | HEIC2",
+    "description": "Chuyển HEIC sang WebP trực tuyến miễn phí để làm nhẹ hình ảnh trên website và blog của bạn. Ảnh không bị tải lên và được xử lý trong trình duyệt. Hỗ trợ chuyển hàng loạt và chỉnh chất lượng.",
+    "h1": "Chuyển HEIC sang WebP trực tuyến",
+    "subheading": "Biến ảnh HEIC của iPhone thành WebP giúp website và blog của bạn mở nhanh hơn. Chuyển đổi diễn ra trong trình duyệt, ảnh không được gửi đi.",
+    "badge": "Cho website",
+    "defaultFormat": "webp",
+    "keywords": [
+      "chuyển heic sang webp",
+      "đổi heic sang webp",
+      "heic sang webp trực tuyến",
+      "ảnh iphone webp",
+      "chuyển heic hàng loạt sang webp",
+      "heic to webp"
+    ],
+    "features": [
+      "Tệp nhẹ hơn JPG, phù hợp đăng web",
+      "Chỉnh được chất lượng và kích thước tối đa",
+      "Lưu được trên Chrome, Edge và Firefox",
+      "Chuyển hàng loạt rồi lưu thành ZIP"
+    ],
+    "tableData": [
+      {
+        "formatName": "JPG",
+        "compression": "Nén mất dữ liệu",
+        "transparency": "Không",
+        "compatibility": "Gần như phổ quát",
+        "bestFor": "Chia sẻ khắp nơi"
+      },
+      {
+        "formatName": "WebP",
+        "compression": "Mất dữ liệu hoặc không (công cụ này lưu dạng mất dữ liệu)",
+        "transparency": "Có",
+        "compatibility": "Trình duyệt hiện đại và nhiều ứng dụng",
+        "bestFor": "Website, blog, cửa hàng trực tuyến"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao chuyển HEIC sang WebP?",
+        "answer": "WebP được thiết kế cho web. Theo Google, ở chất lượng tương đương nó nhỏ hơn JPEG 25–34% nên trang có thể mở nhanh hơn. Hữu ích khi bạn muốn đăng ảnh iPhone lên blog."
+      },
+      {
+        "question": "Trình duyệt nào lưu được WebP?",
+        "answer": "Chrome, Edge và Firefox mã hóa được WebP. Một số trình duyệt, nhất là Safari, có thể không lưu được. Khi đó công cụ sẽ báo; hãy đổi trình duyệt hoặc chọn JPG hay PNG."
+      },
+      {
+        "question": "WebP có mở được ở mọi nơi không?",
+        "answer": "Mọi trình duyệt chính hiện nay đều hiển thị WebP. Tuy nhiên ứng dụng cũ, trình thư điện tử, dịch vụ in ấn và một số phần mềm chỉnh sửa chưa hỗ trợ. Nếu tệp bắt buộc phải mở được, hãy giữ thêm bản JPG."
+      },
+      {
+        "question": "Chất lượng bao nhiêu là tốt cho web?",
+        "answer": "Với ảnh, 75–85% là khoảng phổ biến. Kích thước tối đa với cạnh dài 1600–2048 px đã đủ độ phân giải cho hầu hết bố cục."
+      },
+      {
+        "question": "WebP được lưu dạng mất dữ liệu hay không?",
+        "answer": "WebP mất dữ liệu dùng thanh trượt chất lượng. Cần bản sao không mất dữ liệu thì chọn PNG."
+      },
+      {
+        "question": "WebP có giúp SEO không?",
+        "answer": "Hình nhẹ hơn làm trang nhanh hơn, và tốc độ tải là một trong các tín hiệu Google xem xét. Chỉ riêng dung lượng hình không nâng thứ hạng, nhưng nó loại bỏ một nguyên nhân phổ biến khiến trang chậm."
+      },
+      {
+        "question": "Thông tin GPS có còn trong WebP sau chuyển đổi không?",
+        "answer": "Không. Siêu dữ liệu không được mang theo nên ảnh có thể đăng lên trang mà không kèm thông tin vị trí."
+      }
+    ]
+  },
+  "/batch-heic-converter": {
+    "slug": "batch-heic-converter",
+    "path": "/vi/batch-heic-converter",
+    "title": "Chuyển HEIC Hàng Loạt Trực Tuyến – Nhiều Ảnh Cùng Lúc | HEIC2",
+    "description": "Chuyển nhiều ảnh HEIC thành JPG, PNG, WebP hoặc PDF theo hàng loạt. Mọi thứ chạy trong trình duyệt và ảnh không bị tải lên. Tải kết quả về thành một ZIP duy nhất.",
+    "h1": "Chuyển ảnh HEIC hàng loạt trực tuyến",
+    "subheading": "Thêm cả thư mục ảnh iPhone, chuyển cùng nhau và nhận về một ZIP duy nhất. Tệp không rời khỏi thiết bị của bạn.",
+    "badge": "Hàng loạt & ZIP",
+    "defaultFormat": "jpeg",
+    "keywords": [
+      "chuyển heic hàng loạt",
+      "chuyển heic sang jpg hàng loạt",
+      "chuyển nhiều tệp heic",
+      "heic jpg batch",
+      "chuyển heic zip",
+      "batch heic converter"
+    ],
+    "features": [
+      "Thêm nhiều tệp cùng lúc",
+      "Tiến trình theo từng tệp; một tệp lỗi, phần còn lại vẫn chạy",
+      "Tải kết quả thành một ZIP duy nhất",
+      "Định dạng, chất lượng và kích thước áp dụng cho cả nhóm"
+    ],
+    "tableData": [
+      {
+        "formatName": "JPG",
+        "compression": "Nén mất dữ liệu",
+        "transparency": "Không",
+        "compatibility": "Gần như phổ quát",
+        "bestFor": "Hầu hết lần chuyển hàng loạt"
+      },
+      {
+        "formatName": "PNG",
+        "compression": "Không mất dữ liệu",
+        "transparency": "Có",
+        "compatibility": "Gần như phổ quát",
+        "bestFor": "Nhóm chỉnh sửa (tệp lớn)"
+      },
+      {
+        "formatName": "WebP",
+        "compression": "Nén mất dữ liệu",
+        "transparency": "Có",
+        "compatibility": "Trình duyệt hiện đại",
+        "bestFor": "Nhóm hình ảnh website"
+      },
+      {
+        "formatName": "PDF",
+        "compression": "JPEG trong PDF",
+        "transparency": "Không",
+        "compatibility": "Mọi trình đọc PDF",
+        "bestFor": "Một tài liệu gộp"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Có thể chuyển bao nhiêu ảnh HEIC cùng lúc?",
+        "answer": "Chúng tôi không giới hạn số lượng. Giới hạn thật do bộ nhớ thiết bị quyết định: laptop hoặc máy bàn xử lý được nhóm lớn, còn trên điện thoại 20–50 ảnh mỗi lần là thoải mái. Nếu thẻ trình duyệt chậm lại hoặc tự tải lại, hãy giảm số ảnh."
+      },
+      {
+        "question": "Ảnh có được chuyển cùng lúc không?",
+        "answer": "Không, lần lượt từng tấm. Chuyển một ảnh cần nhiều bộ nhớ nên hàng đợi giúp trình duyệt ổn định. Trạng thái từng tệp đều hiển thị và một tệp lỗi không làm dừng phần còn lại."
+      },
+      {
+        "question": "Chọn cả thư mục bằng cách nào?",
+        "answer": "Nhấn Chọn tệp, mở thư mục, bấm Ctrl+A (⌘+A trên Mac) để chọn tất cả rồi xác nhận. Bạn cũng có thể kéo các tệp đã chọn cùng nhau vào ô."
+      },
+      {
+        "question": "Tải tất cả ảnh đã chuyển bằng cách nào?",
+        "answer": "Dùng nút Tải tất cả (ZIP). ZIP chứa mọi tệp đã chuyển. Nếu hai ảnh trùng tên, tấm thứ hai được lưu kèm (2) để không ghi đè."
+      },
+      {
+        "question": "Có gộp một nhóm thành một PDF được không?",
+        "answer": "Được. Chọn PDF làm định dạng và bật Gộp mọi ảnh thành một PDF. Thứ tự trang theo đúng thứ tự danh sách."
+      },
+      {
+        "question": "Làm sao tăng tốc cho nhóm lớn?",
+        "answer": "Đặt kích thước tối đa như 2048 px; ảnh nhỏ hơn được mã hóa nhanh hơn và tải về nhẹ hơn. Đóng các thẻ nặng khác, và trên điện thoại giữ màn hình sáng trong lúc nhóm đang chạy."
+      },
+      {
+        "question": "Khi chuyển hàng loạt, ảnh có vẫn không bị tải lên không?",
+        "answer": "Vẫn không. Dù bao nhiêu ảnh, quá trình cũng kết thúc trong thẻ trình duyệt. Bạn có thể xem ở thẻ Network của công cụ nhà phát triển rằng ảnh không được gửi đi."
       }
     ]
   }

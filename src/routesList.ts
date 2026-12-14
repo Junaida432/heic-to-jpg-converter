@@ -13,7 +13,7 @@ export interface RouteEntry {
 export function listAllRoutes(): RouteEntry[] {
   const out: RouteEntry[] = [];
   for (const lang of SUPPORTED_LANGUAGES) {
-    const keys = hasSubpages(lang.id) ? [...MULTILINGUAL_TOOL_ROUTES, ...STATIC_ROUTES] : ['/'];
+    const keys = hasSubpages(lang.id) ? [...MULTILINGUAL_TOOL_ROUTES, ...STATIC_ROUTES] : [...MULTILINGUAL_TOOL_ROUTES];
     for (const key of keys) {
       out.push({ path: buildLangPath(lang.id, key), lang: lang.id, routeKey: key });
     }

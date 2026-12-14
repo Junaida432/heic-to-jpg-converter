@@ -14,6 +14,25 @@
     ]
   },
   {
+    "id": "steps",
+    "h2": "Jak fotku převést krok za krokem",
+    "blocks": [
+      {
+        "t": "ol",
+        "items": [
+          "Přetáhněte fotky HEIC do pole, nebo je vyberte ze zařízení – přidat jich můžete mnoho najednou.",
+          "Zvolte výstupní formát: JPG na sdílení, PNG na úpravy, WebP na weby nebo PDF jako dokument.",
+          "Podle potřeby upravte kvalitu (výchozí pro JPG je 92 %) nebo maximální velikost.",
+          "Klikněte na Převést a stáhněte fotky jednotlivě, nebo jako jeden ZIP."
+        ]
+      },
+      {
+        "t": "note",
+        "text": "Názvy souborů zůstávají, mění se jen přípona. Z Live Photo se převede statický snímek."
+      }
+    ]
+  },
+  {
     "id": "formats",
     "h2": "Jaký výstupní formát zvolit?",
     "blocks": [
@@ -40,6 +59,20 @@
           "Převedené soubory neobsahují původní metadata (fotoaparát, poloha GPS). To je dobré pro soukromí; pokud je potřebujete, ponechte si původní HEIC.",
           "Z Live Photo se převádí jen statický snímek."
         ]
+      }
+    ]
+  },
+  {
+    "id": "batch",
+    "h2": "Hromadný převod a paměť",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "Limit počtu není nastavený, ale fotky se převádějí jedna po druhé ve frontě, protože dekódování HEIC spotřebuje hodně paměti. Počítač zvládne velké dávky; v telefonu je rozumnou velikostí 20–50 fotek najednou. Pokud se karta znovu načte, dávku rozdělte, nebo nastavte maximální velikost."
+      },
+      {
+        "t": "p",
+        "text": "Dávku lze stáhnout jako jeden ZIP a ve formátu PDF fotky spojit do jednoho dokumentu. Na celou složku je tu [hromadný převodník](/cs/batch-heic-converter) a pro jednotlivé formáty vlastní stránky, například [HEIC na JPG](/cs/heic-to-jpg) a [HEIC na PNG](/cs/heic-to-png)."
       }
     ]
   },

@@ -2,50 +2,25 @@
   "/": {
     "slug": "",
     "path": "/da",
-    "title": "HEIC-konverter – HEIC til JPG, PNG, WebP og PDF gratis | HEIC2",
-    "description": "Konvertér iPhone-billeder i HEIC til JPG, PNG, WebP eller PDF i browseren. Billederne forlader aldrig din enhed. Masseomdannelse og ZIP-download – gratis, uden konto.",
-    "h1": "Konvertér HEIC-billeder til JPG, PNG, WebP eller PDF",
+    "title": "HEIC-konverter online – HEIC til JPG, PNG og WebP | HEIC2",
+    "description": "Lav HEIC-billeder fra din iPhone om til JPG, PNG, WebP eller PDF online i browseren. Billederne uploades ikke. Masseomdannelse og ZIP – gratis.",
+    "h1": "Konvertér HEIC online til JPG, PNG, WebP eller PDF",
     "subheading": "Slip dine iPhone-billeder herunder. De konverteres på din enhed, så intet uploades – ingen konto og intet vandmærke.",
     "badge": "",
     "defaultFormat": "jpeg",
     "keywords": [
-      "heic konverter",
       "heic til jpg",
+      "heic konverter online",
+      "heic to jpg",
       "heic til png",
-      "heic til pdf",
-      "iphone billede jpg"
+      "heic til webp",
+      "iphone billede til jpg"
     ],
     "features": [
       "Konverteres på din enhed – billederne uploades ikke",
       "JPG-, PNG-, WebP- og PDF-output",
       "Masseomdannelse med ZIP-download",
       "Justerbar kvalitet og maksimal størrelse"
-    ],
-    "faqs": [
-      {
-        "question": "Hvad er en HEIC-fil?",
-        "answer": "HEIC er det billedformat, som Apple har brugt som standard siden iOS 11. Det bruger HEVC-komprimering og er ved sammenlignelig billedkvalitet mindre end JPG, men mindre kompatibelt."
-      },
-      {
-        "question": "Bliver mine billeder uploadet til en server?",
-        "answer": "Nej. HEIC-filen dekodes og kodes om i din browser med WebAssembly. Under fanen Netværk i udviklerværktøjerne kan du selv se, at billedet ikke sendes nogen steder hen."
-      },
-      {
-        "question": "Hvilket format skal jeg konvertere til?",
-        "answer": "Er du i tvivl, så vælg JPG – det åbner næsten overalt. Vælg PNG til en tabsfri redigeringskopi, WebP til websites og PDF, når du har brug for et dokument."
-      },
-      {
-        "question": "Forringer konvertering kvaliteten?",
-        "answer": "JPG er et format med tab, så lidt detaljer går tabt. Ved 90–92 % kvalitet er forskellen svær at se. PNG bevarer de afkodede pixels præcist."
-      },
-      {
-        "question": "Beholder de konverterede filer placering og kameraoplysninger?",
-        "answer": "Nej. Billedet tegnes om og kodes i din browser, så metadata som GPS-placering og kameramodel medfølger ikke."
-      },
-      {
-        "question": "Hvor mange billeder kan jeg konvertere ad gangen?",
-        "answer": "Vi sætter ingen grænse; enhedens hukommelse afgør det. En computer klarer store hold, på en telefon er 20–50 billeder ad gangen passende. Løber hukommelsen tør, så konvertér færre billeder eller sænk den maksimale størrelse."
-      }
     ],
     "tableData": [
       {
@@ -75,6 +50,323 @@
         "transparency": "Nej",
         "compatibility": "Alle PDF-læsere",
         "bestFor": "Dokumenter, formularer, udskrift"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hvad er en HEIC-fil?",
+        "answer": "HEIC er det billedformat, som Apple har brugt som standard siden iOS 11. Det bruger HEVC-komprimering og er ved sammenlignelig billedkvalitet mindre end JPG, men mindre kompatibelt."
+      },
+      {
+        "question": "Bliver mine billeder uploadet til en server?",
+        "answer": "Nej. HEIC-filen dekodes og kodes om i din browser med WebAssembly. Under fanen Netværk i udviklerværktøjerne kan du selv se, at billedet ikke sendes nogen steder hen."
+      },
+      {
+        "question": "Hvilket format skal jeg konvertere til?",
+        "answer": "Er du i tvivl, så vælg JPG – det åbner næsten overalt. Vælg PNG til en tabsfri redigeringskopi, WebP til websites og PDF, når du har brug for et dokument."
+      },
+      {
+        "question": "Forringer konvertering kvaliteten?",
+        "answer": "JPG er et format med tab, så lidt detaljer går tabt. Ved 90–92 % kvalitet er forskellen svær at se. PNG bevarer de afkodede pixels præcist."
+      },
+      {
+        "question": "Beholder de konverterede filer placering og kameraoplysninger?",
+        "answer": "Nej. Billedet tegnes om og kodes i din browser, så metadata som GPS-placering og kameramodel medfølger ikke."
+      },
+      {
+        "question": "Hvor mange billeder kan jeg konvertere ad gangen?",
+        "answer": "Vi sætter ingen grænse; enhedens hukommelse afgør det. En computer klarer store hold, på en telefon er 20–50 billeder ad gangen passende. Løber hukommelsen tør, så konvertér færre billeder eller sænk den maksimale størrelse."
+      },
+      {
+        "question": "Hvad sker der med Live Photos?",
+        "answer": "Kun stillbilledet i et Live Photo konverteres. Den korte film, der hører til, kommer ikke med i JPG-, PNG-, WebP- eller PDF-filen."
+      },
+      {
+        "question": "Kan min iPhone gemme JPG direkte?",
+        "answer": "Ja. Gå til Indstillinger > Kamera > Formater, og vælg Mest kompatibel. Nye billeder gemmes så som JPEG, mens billeder, du allerede har taget, forbliver HEIC og kan konverteres her."
+      }
+    ]
+  },
+  "/heic-to-jpg": {
+    "slug": "heic-to-jpg",
+    "path": "/da/heic-to-jpg",
+    "title": "HEIC til JPG online – gratis, ingen upload af billeder | HEIC2",
+    "description": "Konvertér HEIC til JPG online gratis, direkte i browseren – dine billeder uploades ikke. Masseomdannelse, justér kvalitet eller størrelse, og download som ZIP.",
+    "h1": "HEIC til JPG-konverter online",
+    "subheading": "Lav HEIC-billeder fra din iPhone om til JPG-filer, der åbnes i Windows, Android, på websites og hos printere. Konverteret på din enhed, aldrig uploadet.",
+    "badge": "Mest populær",
+    "defaultFormat": "jpeg",
+    "keywords": [
+      "heic til jpg",
+      "heic to jpg",
+      "heic til jpeg",
+      "iphone billede til jpg",
+      "heic jpg masseomdannelse",
+      "konverter heic til jpg"
+    ],
+    "features": [
+      "JPG-output, der åbnes næsten overalt",
+      "Kvalitet fra 50 % til 100 %, standard 92 %",
+      "Valgfri maksimal størrelse til mindre filer",
+      "Masseomdannelse med ZIP-download"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC (dit billede)",
+        "compression": "HEVC-komprimering, meget effektiv",
+        "transparency": "Understøttes af formatet",
+        "compatibility": "Apple-enheder; andre systemer har ofte brug for ekstra programmer",
+        "bestFor": "At gemme billeder på en iPhone"
+      },
+      {
+        "formatName": "JPG (konverteret)",
+        "compression": "Med tab (kvalitet 50–100 %)",
+        "transparency": "Nej",
+        "compatibility": "Åbnes på næsten enhver enhed, i enhver app og printer",
+        "bestFor": "Deling, e-mail, upload, udskrift"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hvordan konverterer jeg HEIC til JPG uden at installere programmer?",
+        "answer": "Åbn siden i Chrome, Edge, Firefox eller Safari, træk dine .heic- eller .heif-filer til feltet, og vælg JPG. Klik på konvertér, og download filerne enkeltvis eller som ZIP. Intet skal installeres, og du behøver ingen konto."
+      },
+      {
+        "question": "Hvilken kvalitet skal jeg vælge til JPG?",
+        "answer": "Standarden på 92 % er en god balance til hverdagsbrug. Til e-mail og beskeder er omkring 85 % nok; 100 % er kun det værd, hvis du skal redigere filen videre, fordi den så bliver meget større uden synlig forskel."
+      },
+      {
+        "question": "Bliver JPG-filen større end HEIC-filen?",
+        "answer": "Oftest ja. HEIC komprimerer mere effektivt end JPG, så en JPG med tilsvarende kvalitet bliver normalt mærkbart større. Sænk kvaliteten lidt, eller sæt en maksimal størrelse, hvis filstørrelsen betyder noget."
+      },
+      {
+        "question": "Er JPG det samme som JPEG?",
+        "answer": "Ja, JPG og JPEG er samme format; endelsen med tre bogstaver stammer fra ældre systemer. Værktøjet gemmer filer som .jpg, hvilket næsten alle apps accepterer."
+      },
+      {
+        "question": "Kan min iPhone gemme JPG i stedet for HEIC?",
+        "answer": "Ja. Gå til Indstillinger > Kamera > Formater, og vælg Mest kompatibel. Nye billeder gemmes så som JPEG. Billeder, du allerede har taget, forbliver HEIC og kan konverteres her."
+      },
+      {
+        "question": "Skal jeg konvertere billeder, før jeg sender dem til nogen?",
+        "answer": "Ofte ikke. Når du deler et billede fra din iPhone via mange apps, kan iOS sende en kompatibel version automatisk. Konvertering er mest nødvendig, når du kopierer originalfiler til en computer eller uploader dem til et website, der afviser HEIC."
+      },
+      {
+        "question": "Uploades mine billeder? Følger placeringen med?",
+        "answer": "Nej, konverteringen sker i browseren. Du kan selv kontrollere det under fanen Network i udviklerværktøjerne. JPG-filen indeholder heller ingen GPS-position eller kameramodel; behold originalfilen i HEIC, hvis du har brug for de oplysninger."
+      }
+    ]
+  },
+  "/heic-to-png": {
+    "slug": "heic-to-png",
+    "path": "/da/heic-to-png",
+    "title": "HEIC til PNG online – tabsfri konvertering, gratis | HEIC2",
+    "description": "Konvertér HEIC til PNG online gratis uden at uploade dine billeder. Tabsfri output til redigering og design, med masseomdannelse og ZIP-download.",
+    "h1": "HEIC til PNG-konverter online",
+    "subheading": "Gem HEIC-billeder fra din iPhone som tabsfrie PNG-filer til redigerings- og designprogrammer. Konverteret i browseren – intet uploades.",
+    "badge": "Tabsfri",
+    "defaultFormat": "png",
+    "keywords": [
+      "heic til png",
+      "heic to png",
+      "heic png tabsfri",
+      "iphone billede til png",
+      "heic png masseomdannelse"
+    ],
+    "features": [
+      "Tabsfri PNG-output, ingen kvalitetsskyder nødvendig",
+      "Virker med Photoshop, Figma, Canva og andre redaktører",
+      "Valgfri maksimal størrelse, så filerne forbliver håndterbare",
+      "Masseomdannelse med ZIP-download"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC (dit billede)",
+        "compression": "HEVC-komprimering, meget effektiv",
+        "transparency": "Understøttes af formatet",
+        "compatibility": "Apple-enheder; andre systemer har ofte brug for ekstra programmer",
+        "bestFor": "At gemme billeder på en iPhone"
+      },
+      {
+        "formatName": "PNG (konverteret)",
+        "compression": "Tabsfri (DEFLATE)",
+        "transparency": "Ja (alfakanal)",
+        "compatibility": "Åbnes på næsten enhver enhed, i enhver app og browser",
+        "bestFor": "Redigering, design, tabsfrie arbejdskopier"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hvornår skal jeg vælge PNG i stedet for JPG?",
+        "answer": "Vælg PNG, når du skal redigere billedet videre, vil have en tabsfri kopi af de afkodede pixels, eller når et designprogram udtrykkeligt beder om PNG. Til blot at dele billeder er JPG mindre og lige så kompatibelt."
+      },
+      {
+        "question": "Hvorfor er PNG-filen så meget større end HEIC-filen?",
+        "answer": "PNG gemmer hver pixel uden tabskomprimering, mens HEIC bruger avanceret tabskomprimering. Et billede som PNG er ofte flere gange større end samme billede som HEIC eller JPG."
+      },
+      {
+        "question": "Er HEIC til PNG virkelig tabsfrit?",
+        "answer": "PNG gemmer præcis de pixels, der er afkodet fra HEIC, uden yderligere tab. Men HEIC-filen var allerede komprimeret af telefonen, så detaljer, der forsvandt dengang, kommer ikke tilbage."
+      },
+      {
+        "question": "Får min PNG gennemsigtig baggrund?",
+        "answer": "Almindelige iPhone-billeder har ingen gennemsigtige dele, så PNG tilføjer ikke gennemsigtighed. Formatet gemmer blot billedet tabsfrit."
+      },
+      {
+        "question": "Findes der en kvalitetsindstilling til PNG?",
+        "answer": "Nej. PNG er tabsfrit, så kvalitetsskyderen er skjult. For at gøre filen mindre bruger du maksimal størrelse til at skalere billedet ned."
+      },
+      {
+        "question": "Kan jeg konvertere mange HEIC-filer til PNG på én gang?",
+        "answer": "Ja, tilføj så mange filer, som enheden kan klare, og download resultatet som én ZIP. Da PNG-filer er store, er det bedre at arbejde i mindre portioner på en telefon."
+      }
+    ]
+  },
+  "/heic-to-webp": {
+    "slug": "heic-to-webp",
+    "path": "/da/heic-to-webp",
+    "title": "HEIC til WebP online – mindre billeder til web | HEIC2",
+    "description": "Konvertér HEIC til WebP online gratis i browseren, og gør billeder til websites og blogs mindre. Ingen upload, masseomdannelse og justerbar kvalitet.",
+    "h1": "HEIC til WebP-konverter online",
+    "subheading": "Lav HEIC-billeder fra din iPhone om til WebP, så websites og blogs indlæses hurtigere. Det hele sker i browseren – intet uploades.",
+    "badge": "Til websites",
+    "defaultFormat": "webp",
+    "keywords": [
+      "heic til webp",
+      "heic to webp",
+      "heic webp online",
+      "heic webp masseomdannelse",
+      "iphone billede til webp"
+    ],
+    "features": [
+      "Mindre filer end JPG til webbrug",
+      "Justerbar kvalitet og maksimal størrelse",
+      "Virker i Chrome, Edge og Firefox",
+      "Masseomdannelse med ZIP-download"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC (dit billede)",
+        "compression": "HEVC-komprimering, meget effektiv",
+        "transparency": "Understøttes af formatet",
+        "compatibility": "Apple-enheder; andre systemer har ofte brug for ekstra programmer",
+        "bestFor": "At gemme billeder på en iPhone"
+      },
+      {
+        "formatName": "WebP (konverteret)",
+        "compression": "Med tab (kvalitet 50–100 %)",
+        "transparency": "Ja",
+        "compatibility": "Moderne browsere og mange apps",
+        "bestFor": "Websites, blogs, netbutikker"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hvorfor konvertere HEIC til WebP?",
+        "answer": "WebP blev skabt til nettet. Ifølge Google er WebP-billeder ved samme kvalitet 25–34 % mindre end tilsvarende JPEG-billeder, hvilket får sider til at indlæse hurtigere."
+      },
+      {
+        "question": "Hvilke browsere kan gemme WebP?",
+        "answer": "Chrome, Edge og Firefox kan kode WebP. Nogle browsere, blandt andet Safari, kan muligvis ikke. Hvis din browser ikke kan, siger konverteren det direkte i stedet for at skabe en fil med forkert endelse – skift browser, eller vælg JPG eller PNG."
+      },
+      {
+        "question": "Kan alle websites og apps åbne WebP?",
+        "answer": "Alle nuværende store browsere viser WebP. Nogle ældre apps, e-mailprogrammer, udskriftstjenester og redaktører gør det endnu ikke, så behold en JPG-kopi, hvis filen skal virke overalt."
+      },
+      {
+        "question": "Hvilken WebP-kvalitet skal jeg vælge til nettet?",
+        "answer": "En kvalitet på 75–85 % er almindelig til webbilleder, og en maksimal størrelse på 1600–2048 pixels på den lange side er nok til de fleste layouts."
+      },
+      {
+        "question": "Skaber værktøjet WebP med tab eller tabsfri WebP?",
+        "answer": "WebP med tab, efter kvalitetsskyderen. Har du brug for en tabsfri kopi, vælger du PNG i stedet."
+      },
+      {
+        "question": "Hjælper WebP min SEO?",
+        "answer": "Mindre billeder får sider til at indlæse hurtigere, og hastighed er et af de signaler, Google kigger på. Billedstørrelse alene får ingen side til at rangere, men den fjerner et almindeligt ydelsesproblem."
+      }
+    ]
+  },
+  "/batch-heic-converter": {
+    "slug": "batch-heic-converter",
+    "path": "/da/batch-heic-converter",
+    "title": "Massekonverter til HEIC online – mange billeder | HEIC2",
+    "description": "Konvertér mange HEIC-billeder på én gang til JPG, PNG, WebP eller PDF. Det hele kører i browseren – intet uploades. Download resultatet som én ZIP.",
+    "h1": "Massekonverter til HEIC online",
+    "subheading": "Tilføj en hel mappe med iPhone-billeder, konvertér dem sammen, og download én ZIP. Filerne bliver på din enhed.",
+    "badge": "Masse & ZIP",
+    "defaultFormat": "jpeg",
+    "keywords": [
+      "massekonverter heic",
+      "heic til jpg masseomdannelse",
+      "konverter flere heic filer",
+      "bulk heic converter",
+      "heic konverter zip"
+    ],
+    "features": [
+      "Tilføj mange filer på én gang",
+      "Fremskridt pr. fil; én fejl stopper ikke resten",
+      "Én ZIP-download med alle resultater",
+      "Samme format, kvalitet og størrelse til hele portionen"
+    ],
+    "tableData": [
+      {
+        "formatName": "JPG",
+        "compression": "Med tab (kvalitet 50–100 %)",
+        "transparency": "Nej",
+        "compatibility": "Åbner på næsten alle enheder, apps og printere",
+        "bestFor": "Deling, e-mail, sociale medier, udskrift"
+      },
+      {
+        "formatName": "PNG",
+        "compression": "Tabsfri",
+        "transparency": "Ja",
+        "compatibility": "Åbner på næsten alle enheder og apps",
+        "bestFor": "Redigering, grafik, tabsfri kopi"
+      },
+      {
+        "formatName": "WebP",
+        "compression": "Med tab (kvalitet 50–100 %)",
+        "transparency": "Ja",
+        "compatibility": "Moderne browsere og mange apps",
+        "bestFor": "Websites og blogs"
+      },
+      {
+        "formatName": "PDF",
+        "compression": "JPEG-billede på en PDF-side",
+        "transparency": "Nej",
+        "compatibility": "Alle PDF-læsere",
+        "bestFor": "Dokumenter, formularer, udskrift"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hvor mange HEIC-billeder kan jeg konvertere på én gang?",
+        "answer": "Der er ingen fast grænse. Enhedens hukommelse er den reelle grænse: en bærbar eller stationær computer klarer store portioner, en telefon har det bedre med 20–50 billeder ad gangen. Bliver fanen langsom eller genindlæses, så konvertér færre billeder pr. portion."
+      },
+      {
+        "question": "Konverteres billederne parallelt?",
+        "answer": "Ét ad gangen, i en kø. At konvertere et billede kræver meget hukommelse, så en kø holder browseren stabil. Hver fil viser sin egen status, og én ødelagt fil stopper ikke resten."
+      },
+      {
+        "question": "Hvordan vælger jeg en hel mappe?",
+        "answer": "Klik på vælg filer, åbn mappen, tryk Ctrl+A (⌘+A på Mac) for at markere alt, og bekræft. Du kan også trække en gruppe markerede filer til feltet."
+      },
+      {
+        "question": "Hvordan downloader jeg alle konverterede billeder?",
+        "answer": "Brug knappen til at downloade alt som ZIP. Arkivet indeholder hver konverteret fil. Har to billeder samme navn, får det andet (2) efter navnet, så intet overskrives."
+      },
+      {
+        "question": "Kan jeg slå en portion sammen til én PDF?",
+        "answer": "Ja. Vælg PDF som format, og slå indstillingen til, der kombinerer alle billeder i én PDF. Siderne følger listens rækkefølge."
+      },
+      {
+        "question": "Hvordan gør jeg en stor portion hurtigere?",
+        "answer": "Sæt en maksimal størrelse, for eksempel 2048 px. Mindre billeder kodes hurtigere og giver mindre downloads. Luk andre tunge faner, og lad skærmen være vågen på telefonen, mens portionen kører."
+      },
+      {
+        "question": "Uploades billederne ved masseomdannelse? Følger oplysningerne med?",
+        "answer": "Nej, hvert billede konverteres i browseren; kontrollér gerne under fanen Network i udviklerværktøjerne. GPS-position og kameraoplysninger følger ikke med, og af et Live Photo er kun stillbilledet tilbage."
       }
     ]
   }

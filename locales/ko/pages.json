@@ -2,17 +2,18 @@
   "/": {
     "slug": "",
     "path": "/ko",
-    "title": "HEIC 변환기 – HEIC를 JPG, PNG, WebP, PDF로 무료 변환 | HEIC2",
-    "description": "iPhone HEIC 사진을 브라우저에서 JPG, PNG, WebP 또는 PDF로 변환하세요. 사진은 기기 밖으로 나가지 않습니다. 일괄 변환, 크기 조정, ZIP 다운로드를 지원하며 무료입니다.",
-    "h1": "HEIC 사진을 JPG, PNG, WebP, PDF로 변환",
+    "title": "HEIC 온라인 변환기 – JPG, PNG, WebP, PDF 무료 변환 | HEIC2",
+    "description": "아이폰 HEIC 사진을 온라인으로 JPG, PNG, WebP, PDF로 변환하세요. 프로그램 설치 없이 브라우저에서 처리되며 사진은 업로드되지 않습니다. 일괄 변환과 ZIP 다운로드도 지원합니다.",
+    "h1": "HEIC를 온라인으로 JPG, PNG, WebP, PDF로 변환",
     "subheading": "iPhone 사진을 아래에 놓기만 하면 됩니다. 변환은 기기에서 이루어지며 업로드되지 않습니다. 계정도 워터마크도 필요 없습니다.",
     "badge": "",
     "defaultFormat": "jpeg",
     "keywords": [
-      "heic 변환",
+      "heic 온라인 변환",
       "heic jpg 변환",
-      "heic png",
-      "heic pdf",
+      "heic png 변환",
+      "heic webp",
+      "heic pdf 변환",
       "아이폰 사진 jpg"
     ],
     "features": [
@@ -20,32 +21,6 @@
       "JPG, PNG, WebP, PDF 출력",
       "일괄 변환 및 ZIP 다운로드",
       "품질과 최대 크기 조절"
-    ],
-    "faqs": [
-      {
-        "question": "HEIC 파일이란 무엇인가요?",
-        "answer": "HEIC는 Apple이 iOS 11부터 기본으로 사용하는 이미지 형식입니다. HEVC 압축을 써서 비슷한 화질에서 JPG보다 작지만 호환성은 낮습니다."
-      },
-      {
-        "question": "사진이 서버에 업로드되나요?",
-        "answer": "아니요. HEIC 파일은 브라우저 안에서 WebAssembly로 디코딩·인코딩됩니다. 개발자 도구의 네트워크 탭에서 사진이 전송되지 않는 것을 직접 확인할 수 있습니다."
-      },
-      {
-        "question": "어떤 형식으로 변환해야 하나요?",
-        "answer": "잘 모르겠다면 JPG를 고르세요. 거의 모든 곳에서 열립니다. 편집용 무손실 사본에는 PNG, 웹사이트용에는 WebP, 문서가 필요할 때는 PDF를 선택하세요."
-      },
-      {
-        "question": "변환하면 화질이 떨어지나요?",
-        "answer": "JPG는 손실 압축이라 약간의 세부 정보가 줄어듭니다. 품질 90–92%에서는 차이를 알아보기 어렵습니다. PNG는 디코딩된 픽셀을 그대로 유지합니다."
-      },
-      {
-        "question": "변환된 파일에 위치와 카메라 정보가 남나요?",
-        "answer": "아니요. 사진이 브라우저에서 다시 그려지고 인코딩되므로 GPS 위치나 카메라 모델 같은 메타데이터는 유지되지 않습니다."
-      },
-      {
-        "question": "한 번에 몇 장까지 변환할 수 있나요?",
-        "answer": "제한은 두지 않으며 기기 메모리에 따라 달라집니다. 컴퓨터는 대량도 처리하고, 휴대폰은 한 번에 20–50장을 권장합니다. 메모리가 부족하면 장수를 줄이거나 최대 크기를 낮추세요."
-      }
     ],
     "tableData": [
       {
@@ -75,6 +50,334 @@
         "transparency": "아니요",
         "compatibility": "모든 PDF 뷰어",
         "bestFor": "문서, 양식, 인쇄"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "HEIC 파일이란 무엇인가요?",
+        "answer": "HEIC는 Apple이 iOS 11부터 기본으로 사용하는 이미지 형식입니다. HEVC 압축을 써서 비슷한 화질에서 JPG보다 작지만 호환성은 낮습니다."
+      },
+      {
+        "question": "사진이 서버에 업로드되나요?",
+        "answer": "아니요. HEIC 파일은 브라우저 안에서 WebAssembly로 디코딩·인코딩됩니다. 개발자 도구의 네트워크 탭에서 사진이 전송되지 않는 것을 직접 확인할 수 있습니다."
+      },
+      {
+        "question": "어떤 형식으로 변환해야 하나요?",
+        "answer": "잘 모르겠다면 JPG를 고르세요. 거의 모든 곳에서 열립니다. 편집용 무손실 사본에는 PNG, 웹사이트용에는 WebP, 문서가 필요할 때는 PDF를 선택하세요."
+      },
+      {
+        "question": "변환하면 화질이 떨어지나요?",
+        "answer": "JPG는 손실 압축이라 약간의 세부 정보가 줄어듭니다. 품질 90–92%에서는 차이를 알아보기 어렵습니다. PNG는 디코딩된 픽셀을 그대로 유지합니다."
+      },
+      {
+        "question": "변환된 파일에 위치와 카메라 정보가 남나요?",
+        "answer": "아니요. 사진이 브라우저에서 다시 그려지고 인코딩되므로 GPS 위치나 카메라 모델 같은 메타데이터는 유지되지 않습니다."
+      },
+      {
+        "question": "한 번에 몇 장까지 변환할 수 있나요?",
+        "answer": "제한은 두지 않으며 기기 메모리에 따라 달라집니다. 컴퓨터는 대량도 처리하고, 휴대폰은 한 번에 20–50장을 권장합니다. 메모리가 부족하면 장수를 줄이거나 최대 크기를 낮추세요."
+      },
+      {
+        "question": "Live Photo는 어떻게 되나요?",
+        "answer": "정지 이미지만 변환됩니다. 함께 저장된 짧은 영상은 JPG, PNG, WebP, PDF 어디에도 포함되지 않으니, 영상이 필요하면 원본 Live Photo를 따로 보관하세요."
+      },
+      {
+        "question": "아이폰에서 처음부터 JPG로 찍을 수 있나요?",
+        "answer": "네. 설정 > 카메라 > 포맷에서 '높은 호환성'을 선택하면 새 사진이 JPEG로 저장됩니다. 다만 HEIC보다 저장 공간을 더 쓰며, 이미 찍은 사진은 여기서 변환하는 편이 간편합니다."
+      }
+    ]
+  },
+  "/heic-to-jpg": {
+    "slug": "heic-to-jpg",
+    "path": "/ko/heic-to-jpg",
+    "title": "HEIC를 JPG로 온라인 변환 – 무료, 업로드 없음 | HEIC2",
+    "description": "HEIC를 JPG로 온라인에서 무료 변환하세요. 사진은 브라우저 안에서 처리되어 서버에 업로드되지 않습니다. 기본 품질 92%, 일괄 변환과 ZIP 저장 지원.",
+    "h1": "HEIC를 JPG로 온라인 변환",
+    "subheading": "Windows와 Android, 웹사이트 업로드란, 인쇄 서비스에서 바로 열리는 JPG로 바꿉니다. 변환은 기기에서 이루어지며 사진은 밖으로 나가지 않습니다.",
+    "badge": "가장 인기",
+    "defaultFormat": "jpeg",
+    "keywords": [
+      "heic jpg 변환",
+      "heic를 jpg로 변환",
+      "heic jpeg 변환",
+      "아이폰 사진 jpg",
+      "heic 일괄 jpg 변환",
+      "heic to jpg"
+    ],
+    "features": [
+      "거의 모든 곳에서 열리는 JPG 출력",
+      "품질 50–100%(기본값 92%)",
+      "최대 크기를 지정해 파일도 가볍게",
+      "일괄 변환 후 ZIP으로 저장"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC(원본 사진)",
+        "compression": "HEVC 기반, 효율이 높음",
+        "transparency": "형식 자체는 지원",
+        "compatibility": "Apple 기기 중심, 다른 환경에서는 추가 프로그램이 필요할 수 있음",
+        "bestFor": "아이폰 안에 보관"
+      },
+      {
+        "formatName": "JPG(변환 후)",
+        "compression": "손실 압축(품질 50–100%)",
+        "transparency": "아니요",
+        "compatibility": "거의 모든 기기·앱·프린터에서 열림",
+        "bestFor": "공유, 이메일, 업로드, 인쇄"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "프로그램 설치 없이 HEIC를 JPG로 바꿀 수 있나요?",
+        "answer": "네. Chrome, Edge, Firefox, Safari 같은 브라우저에서 이 페이지를 열고 .heic / .heif 파일을 끌어다 놓은 뒤 JPG를 선택하면 됩니다. 설치도 회원가입도 필요 없습니다."
+      },
+      {
+        "question": "JPG 품질은 몇 %가 적당한가요?",
+        "answer": "기본값 92%가 일상적인 용도에 균형이 좋습니다. 이메일이나 메신저 첨부라면 85% 정도면 충분하고, 100%는 나중에 편집을 이어갈 때만 쓰세요. 파일만 훨씬 커집니다."
+      },
+      {
+        "question": "JPG가 원본 HEIC보다 커지나요?",
+        "answer": "대체로 커집니다. HEIC의 압축 효율이 더 좋아서 비슷한 화질에서도 JPG가 눈에 띄게 무겁습니다. 용량이 걱정되면 품질을 조금 낮추거나 최대 크기를 지정하세요."
+      },
+      {
+        "question": "JPG와 JPEG는 다른 형식인가요?",
+        "answer": "같은 형식입니다. 확장자가 세 글자로 제한되던 시절의 흔적으로 .jpg와 .jpeg가 함께 쓰입니다. 이 도구는 .jpg로 저장하며 모든 앱에서 열립니다."
+      },
+      {
+        "question": "아이폰에서 처음부터 JPG로 저장할 수 있나요?",
+        "answer": "설정 > 카메라 > 포맷에서 '높은 호환성'을 고르면 새 사진은 JPEG가 됩니다. 이미 찍은 HEIC 사진은 그대로이니 여기서 변환하세요."
+      },
+      {
+        "question": "누군가에게 보내기 전에 꼭 변환해야 하나요?",
+        "answer": "항상 그렇지는 않습니다. 아이폰에서 앱으로 공유하면 iOS가 호환되는 형식으로 보내 주는 경우가 많습니다. 변환이 꼭 필요한 경우는 원본 파일을 컴퓨터로 복사했거나 HEIC를 받지 않는 사이트에 올릴 때입니다."
+      },
+      {
+        "question": "사진이 업로드되지 않는지 확인할 수 있나요?",
+        "answer": "네. 브라우저 개발자 도구의 네트워크(Network) 탭을 연 채로 변환해 보세요. 사진이 어디론가 전송되는 모습은 보이지 않습니다. 변환은 전부 탭 안에서 끝납니다."
+      }
+    ]
+  },
+  "/heic-to-png": {
+    "slug": "heic-to-png",
+    "path": "/ko/heic-to-png",
+    "title": "HEIC를 PNG로 온라인 변환 – 무손실, 업로드 없음 | HEIC2",
+    "description": "HEIC를 PNG로 온라인에서 무료 변환하세요. 사진은 업로드되지 않고 브라우저 안에서 처리됩니다. 편집·디자인용 무손실 출력, 일괄 변환과 ZIP 저장 지원.",
+    "h1": "HEIC를 PNG로 온라인 변환",
+    "subheading": "아이폰 HEIC 사진을 편집과 디자인 작업에 바로 쓸 수 있는 무손실 PNG로 바꿉니다. 변환은 브라우저 안에서 끝나며 사진은 전송되지 않습니다.",
+    "badge": "무손실",
+    "defaultFormat": "png",
+    "keywords": [
+      "heic png 변환",
+      "heic를 png로 변환",
+      "heic png 무손실",
+      "아이폰 사진 png",
+      "heic 일괄 png",
+      "heic to png"
+    ],
+    "features": [
+      "무손실 PNG 출력(품질 슬라이더 불필요)",
+      "Photoshop, Figma, Canva 등에서 바로 사용",
+      "최대 크기를 지정해 용량 조절",
+      "일괄 변환 후 ZIP으로 저장"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC(원본 사진)",
+        "compression": "HEVC 기반, 효율이 높음",
+        "transparency": "형식 자체는 지원",
+        "compatibility": "Apple 기기 중심, 다른 환경에서는 추가 프로그램이 필요할 수 있음",
+        "bestFor": "아이폰 안에 보관"
+      },
+      {
+        "formatName": "PNG(변환 후)",
+        "compression": "무손실(DEFLATE)",
+        "transparency": "예(알파 채널)",
+        "compatibility": "거의 모든 기기·앱·브라우저에서 열림",
+        "bestFor": "편집, 그래픽, 무손실 작업용 사본"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "JPG 대신 PNG를 골라야 하는 경우는 언제인가요?",
+        "answer": "나중에 편집을 이어가거나, 디코딩된 픽셀을 손실 없이 남기거나, 디자인 작업 흐름에서 PNG를 요구할 때입니다. 단순히 사진을 공유할 목적이라면 JPG가 더 가볍고 호환성도 충분합니다."
+      },
+      {
+        "question": "PNG가 HEIC보다 훨씬 큰 이유는 무엇인가요?",
+        "answer": "PNG는 픽셀을 손실 없이 저장하는 반면 HEIC는 고도의 손실 압축을 씁니다. 사진을 PNG로 저장하면 HEIC나 JPG보다 몇 배 커지는 일이 흔합니다."
+      },
+      {
+        "question": "HEIC에서 PNG로 바꾸면 정말 손실이 없나요?",
+        "answer": "PNG에는 HEIC에서 디코딩된 픽셀이 그대로 저장되어 추가 손실은 없습니다. 다만 HEIC 자체가 촬영 시점에 이미 압축된 상태라, 그때 버려진 세부 정보까지 돌아오지는 않습니다."
+      },
+      {
+        "question": "PNG로 바꾸면 배경이 투명해지나요?",
+        "answer": "아니요. 일반적인 아이폰 사진에는 투명한 영역이 없어서 PNG로 바꿔도 배경은 그대로입니다. PNG의 장점은 투명화가 아니라 손실 없이 저장한다는 점입니다."
+      },
+      {
+        "question": "PNG에도 품질 설정이 있나요?",
+        "answer": "없습니다. 무손실 형식이라 품질 슬라이더가 표시되지 않습니다. 용량을 줄이려면 '최대 크기'로 사진 자체를 축소하세요."
+      },
+      {
+        "question": "많은 HEIC 파일을 한 번에 PNG로 바꿀 수 있나요?",
+        "answer": "네. 기기가 감당하는 범위에서 파일을 추가하고 변환한 뒤 ZIP으로 한 번에 내려받을 수 있습니다. PNG는 용량이 크니 휴대폰에서는 적은 장수씩 나누는 편이 좋습니다."
+      },
+      {
+        "question": "변환된 PNG에 위치 정보가 남나요?",
+        "answer": "남지 않습니다. 사진이 브라우저에서 다시 그려지고 인코딩되므로 GPS 위치나 카메라 기종 같은 메타데이터는 따라가지 않습니다. 필요하면 원본 HEIC를 보관하세요."
+      }
+    ]
+  },
+  "/heic-to-webp": {
+    "slug": "heic-to-webp",
+    "path": "/ko/heic-to-webp",
+    "title": "HEIC를 WebP로 온라인 변환 – 웹용으로 가볍게 | HEIC2",
+    "description": "HEIC를 WebP로 온라인에서 무료 변환해 웹사이트와 블로그 이미지를 가볍게 만드세요. 사진은 업로드되지 않고 브라우저 안에서 처리됩니다. 일괄 변환과 품질 조절 지원.",
+    "h1": "HEIC를 WebP로 온라인 변환",
+    "subheading": "아이폰 HEIC 사진을 웹사이트와 블로그 로딩을 빠르게 하는 WebP로 바꿉니다. 변환은 브라우저 안에서 이루어지며 사진은 전송되지 않습니다.",
+    "badge": "웹사이트용",
+    "defaultFormat": "webp",
+    "keywords": [
+      "heic webp 변환",
+      "heic를 webp로 변환",
+      "heic webp 온라인",
+      "아이폰 사진 webp",
+      "heic 일괄 webp",
+      "heic to webp"
+    ],
+    "features": [
+      "JPG보다 가벼운 파일로 웹 게시에 적합",
+      "품질과 최대 크기 조절 가능",
+      "Chrome, Edge, Firefox에서 저장 가능",
+      "일괄 변환 후 ZIP으로 저장"
+    ],
+    "tableData": [
+      {
+        "formatName": "JPG",
+        "compression": "손실 압축",
+        "transparency": "아니요",
+        "compatibility": "거의 보편적",
+        "bestFor": "어디든 공유"
+      },
+      {
+        "formatName": "WebP",
+        "compression": "손실·무손실(이 도구는 손실로 저장)",
+        "transparency": "예",
+        "compatibility": "최신 브라우저와 많은 앱",
+        "bestFor": "웹사이트, 블로그, 온라인 쇼핑몰"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "왜 HEIC를 WebP로 바꾸나요?",
+        "answer": "WebP는 웹을 위해 설계된 형식입니다. Google에 따르면 비슷한 화질에서 JPEG보다 25–34% 작아 페이지 로딩을 빠르게 할 수 있습니다. 아이폰 사진을 그대로 블로그에 올리고 싶을 때 유용합니다."
+      },
+      {
+        "question": "어떤 브라우저에서 WebP를 저장할 수 있나요?",
+        "answer": "Chrome, Edge, Firefox는 WebP 인코딩을 지원합니다. Safari 등 일부 브라우저는 저장하지 못할 수 있습니다. 그 경우 도구가 알려 주니 브라우저를 바꾸거나 JPG·PNG를 고르세요."
+      },
+      {
+        "question": "WebP는 어디서든 열리나요?",
+        "answer": "현재 주요 브라우저는 모두 WebP를 표시합니다. 다만 오래된 앱, 이메일 클라이언트, 인쇄 서비스, 일부 편집 프로그램은 지원하지 않습니다. 확실히 열려야 한다면 JPG 사본도 남겨 두세요."
+      },
+      {
+        "question": "웹용 품질은 몇 %가 좋나요?",
+        "answer": "사진이라면 75–85%가 일반적인 범위입니다. 최대 크기는 긴 변 1600–2048px면 대부분의 레이아웃에서 충분한 해상도입니다."
+      },
+      {
+        "question": "저장되는 WebP는 손실인가요, 무손실인가요?",
+        "answer": "품질 슬라이더를 쓰는 손실 WebP입니다. 무손실 사본이 필요하면 PNG를 고르세요."
+      },
+      {
+        "question": "WebP로 바꾸면 SEO에 도움이 되나요?",
+        "answer": "이미지가 가벼워지면 페이지가 빨라지고, 로딩 속도는 Google이 보는 신호 중 하나입니다. 이미지 경량화만으로 순위가 오르지는 않지만 흔한 속도 저하 원인 하나를 없앨 수 있습니다."
+      },
+      {
+        "question": "변환된 WebP에 GPS 정보가 남나요?",
+        "answer": "남지 않습니다. 메타데이터가 따라가지 않으므로 위치 정보 없이 사이트에 올릴 수 있습니다."
+      }
+    ]
+  },
+  "/batch-heic-converter": {
+    "slug": "batch-heic-converter",
+    "path": "/ko/batch-heic-converter",
+    "title": "HEIC 일괄 변환 온라인 – 많은 사진을 한꺼번에 변환 | HEIC2",
+    "description": "많은 HEIC 사진을 JPG, PNG, WebP, PDF로 일괄 변환하세요. 처리는 모두 브라우저 안에서 이루어지고 사진은 업로드되지 않습니다. 결과는 하나의 ZIP으로 내려받습니다.",
+    "h1": "HEIC 사진을 온라인으로 일괄 변환",
+    "subheading": "폴더 가득한 아이폰 사진을 추가해 한꺼번에 변환하고 하나의 ZIP으로 받으세요. 파일은 기기 밖으로 나가지 않습니다.",
+    "badge": "일괄·ZIP",
+    "defaultFormat": "jpeg",
+    "keywords": [
+      "heic 일괄 변환",
+      "heic 한꺼번에 jpg",
+      "heic 여러 장 변환",
+      "heic jpg 일괄",
+      "heic 변환 zip",
+      "batch heic converter"
+    ],
+    "features": [
+      "많은 파일을 한 번에 추가",
+      "파일별 진행 상태 표시, 한 장 실패해도 나머지는 계속",
+      "결과를 하나의 ZIP으로 다운로드",
+      "형식·품질·크기를 전체에 한 번에 적용"
+    ],
+    "tableData": [
+      {
+        "formatName": "JPG",
+        "compression": "손실 압축",
+        "transparency": "아니요",
+        "compatibility": "거의 보편적",
+        "bestFor": "대부분의 일괄 변환"
+      },
+      {
+        "formatName": "PNG",
+        "compression": "무손실",
+        "transparency": "예",
+        "compatibility": "거의 보편적",
+        "bestFor": "편집용 일괄 변환(용량 큼)"
+      },
+      {
+        "formatName": "WebP",
+        "compression": "손실 압축",
+        "transparency": "예",
+        "compatibility": "최신 브라우저",
+        "bestFor": "웹사이트 이미지 일괄 변환"
+      },
+      {
+        "formatName": "PDF",
+        "compression": "PDF 안의 JPEG",
+        "transparency": "아니요",
+        "compatibility": "모든 PDF 뷰어",
+        "bestFor": "하나의 문서로 합치기"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "한 번에 몇 장까지 변환할 수 있나요?",
+        "answer": "장수 제한은 두지 않습니다. 실제 상한은 기기 메모리가 정합니다. 컴퓨터는 대량도 처리하지만 휴대폰에서는 20–50장씩이 기준입니다. 탭이 느려지거나 새로고침되면 장수를 줄이세요."
+      },
+      {
+        "question": "사진이 동시에 변환되나요?",
+        "answer": "아니요, 한 장씩 순서대로 변환됩니다. 사진 변환에는 메모리가 많이 필요해서 대기열 방식이 브라우저를 더 안정적으로 유지합니다. 파일마다 상태가 표시되고 한 장이 실패해도 나머지는 계속됩니다."
+      },
+      {
+        "question": "폴더째 선택하려면 어떻게 하나요?",
+        "answer": "'파일 선택'을 눌러 폴더를 열고 Ctrl+A(Mac은 ⌘+A)로 전체 선택한 뒤 확인하세요. 선택한 파일을 한꺼번에 상자로 끌어다 놓을 수도 있습니다."
+      },
+      {
+        "question": "변환한 사진을 모두 내려받으려면요?",
+        "answer": "'모두 다운로드(ZIP)' 버튼을 쓰세요. ZIP에는 변환된 파일이 모두 들어갑니다. 이름이 같은 사진이 있으면 두 번째 파일에 (2)가 붙어 덮어쓰기를 막습니다."
+      },
+      {
+        "question": "일괄 변환한 사진을 하나의 PDF로 합칠 수 있나요?",
+        "answer": "네. 형식에서 PDF를 고르고 '모든 사진을 하나의 PDF로 합치기'를 켜세요. 페이지 순서는 목록 순서대로입니다."
+      },
+      {
+        "question": "큰 묶음을 더 빠르게 하려면요?",
+        "answer": "최대 크기를 2048px 등으로 설정하면 인코딩이 빨라지고 다운로드도 가벼워집니다. 다른 무거운 탭을 닫고, 휴대폰에서는 변환 중 화면이 꺼지지 않게 하세요."
+      },
+      {
+        "question": "일괄 변환에서도 사진이 업로드되지 않나요?",
+        "answer": "되지 않습니다. 장수가 많아도 처리는 브라우저 탭 안에서 끝납니다. 개발자 도구의 네트워크 탭에서 사진이 전송되지 않는 것을 확인할 수 있습니다."
       }
     ]
   }

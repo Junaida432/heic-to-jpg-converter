@@ -14,6 +14,25 @@
     ]
   },
   {
+    "id": "steps",
+    "h2": "Näin muunnat kuvan vaihe vaiheelta",
+    "blocks": [
+      {
+        "t": "ol",
+        "items": [
+          "Pudota HEIC-kuvat kenttään tai valitse ne laitteeltasi – voit lisätä monta kerralla.",
+          "Valitse tulostemuoto: JPG jakamiseen, PNG muokkaukseen, WebP verkkosivuille tai PDF asiakirjaksi.",
+          "Säädä tarvittaessa laatua (JPG:n oletus on 92 %) tai enimmäiskokoa.",
+          "Paina Muunna ja lataa kuvat yksitellen tai yhtenä ZIP-pakettina."
+        ]
+      },
+      {
+        "t": "note",
+        "text": "Tiedostonimet säilyvät, vain pääte vaihtuu. Live Photosta muunnetaan still-kuva."
+      }
+    ]
+  },
+  {
     "id": "formats",
     "h2": "Minkä tulostemuodon valitset?",
     "blocks": [
@@ -40,6 +59,20 @@
           "Muunnetut tiedostot eivät sisällä alkuperäisiä metatietoja (kamera, GPS-sijainti). Se on hyvä yksityisyydelle; säilytä alkuperäinen HEIC, jos tarvitset niitä.",
           "Live Photosta muunnetaan vain still-kuva."
         ]
+      }
+    ]
+  },
+  {
+    "id": "batch",
+    "h2": "Erämuunnos ja muisti",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "Määrärajaa ei ole asetettu, mutta kuvat muunnetaan yksi kerrallaan jonossa, koska HEIC:n purkaminen vie paljon muistia. Tietokone kestää suuria eriä; puhelimella 20–50 kuvaa kerrallaan on järkevä koko. Jos välilehti latautuu uudelleen, jaa erä pienemmäksi tai aseta enimmäiskoko."
+      },
+      {
+        "t": "p",
+        "text": "Erän voi ladata yhtenä ZIP-tiedostona, ja PDF-muodossa kuvat voi yhdistää yhdeksi asiakirjaksi. Koko kansiolle on oma [erämuunnin](/fi/batch-heic-converter), ja yksittäisille muodoille omat sivunsa, esimerkiksi [HEIC JPG:ksi](/fi/heic-to-jpg) ja [HEIC PNG:ksi](/fi/heic-to-png)."
       }
     ]
   },

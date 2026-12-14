@@ -1,0 +1,384 @@
+{
+  "/heic-to-jpg": [
+    {
+      "id": "why-jpg",
+      "h2": "Varför konvertera HEIC till JPG",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "HEIC sparar utrymme på din iPhone, men utanför Apple-världen tar det ofta stopp: en Windows-dator behöver extra tillägg, vissa uppladdningsformulär nekar .heic-filer och utskriftstjänster känner inte alltid igen formatet. JPG har inga sådana problem och öppnas nästan överallt, så för delning, e-post och utskrift är konvertering till JPG den enklaste vägen."
+        },
+        {
+          "t": "p",
+          "text": "På den här sidan sker allt i webbläsaren. HEIC-avkodaren (libheif, kompilerad till WebAssembly) laddas först när den behövs; bilden avkodas och sparas som JPG på din egen enhet, utan någon server emellan. Vill du kontrollera det öppnar du fliken Network i utvecklarverktygen och konverterar en bild – du ser ingen uppladdning passera."
+        }
+      ]
+    },
+    {
+      "id": "steps-jpg",
+      "h2": "Så fungerar det",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Dra dina .heic- eller .heif-bilder till rutan ovan, eller välj filer med knappen.",
+            "Kontrollera att utdataformatet är inställt på JPG.",
+            "Låt kvaliteten stå på standarden 92 %; sänk till 85 % eller sätt en största storlek för mindre filer.",
+            "Klicka på konvertera och ladda ner filerna var för sig eller tillsammans som ZIP."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality-jpg",
+      "h2": "Vilken JPG-kvalitet ska du välja?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "JPG är ett förlustformat: kvalitetsskjutreglaget avgör hur mycket detalj som försvinner. Standarden på 92 % är medvetet vald – bredvid originalet syns knappt någon skillnad, men filen är mycket mindre än vid 100 %. Tabellen är en bra startpunkt."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "E-post och meddelanden: runt 85 % räcker och filen blir tydligt mindre.",
+            "Utskrift och arkiv: håll dig till 92 % för bästa balans.",
+            "Vidare redigering: använd hellre PNG som arbetskopia än att sätta JPG på 100 %."
+          ]
+        },
+        {
+          "t": "table",
+          "caption": "JPG-kvalitet i korthet",
+          "head": [
+            "Kvalitet",
+            "Passar för",
+            "Filstorlek"
+          ],
+          "rows": [
+            [
+              "85 %",
+              "E-post, meddelanden",
+              "Mindre"
+            ],
+            [
+              "92 % (standard)",
+              "Delning, utskrift, arkiv",
+              "Medel"
+            ],
+            [
+              "100 %",
+              "Arbetsfil för redigering",
+              "Stor"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting-jpg",
+      "h2": "När konverteringen inte fungerar",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Prova en aktuell version av Chrome, Edge eller Firefox.",
+            "Konvertera färre bilder åt gången eller sänk största storlek – mycket stora bilder kan överskrida telefonens minne.",
+            "Kontrollera att filen verkligen är HEIC och inte en omdöpt bild eller en halvt kopierad fil.",
+            "Öppnas inte JPG-filen, ladda ner den igen och kontrollera att nedladdningen inte avbröts."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Behöver du ett annat format? Prova [HEIC till PNG](/sv/heic-to-png), eller gå tillbaka till [HEIC-konverteraren online](/sv) för alla alternativ."
+        }
+      ]
+    }
+  ],
+  "/heic-to-png": [
+    {
+      "id": "why-png",
+      "h2": "Varför konvertera HEIC till PNG",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Ska bilden vidare in i Photoshop, Figma eller Canva är PNG en lugnare startpunkt. Formatet sparar de avkodade pixlarna förlustfritt, så upprepad sparning försämrar inte bilden steg för steg som med JPG. Priset är en tydligt större fil, därför passar PNG för arbetskopior, inte för massdelning."
+        },
+        {
+          "t": "p",
+          "text": "Även här stannar konverteringen i webbläsaren och inget laddas upp. Tänk på att PNG sparar det som går att avkoda ur HEIC: detaljer som telefonen kastade vid sparandet kommer inte tillbaka. GPS- och kamerauppgifter följer inte med, och av ett Live Photo återstår bara stillbilden."
+        }
+      ]
+    },
+    {
+      "id": "steps-png",
+      "h2": "Så fungerar det",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Dra dina .heic- eller .heif-bilder till rutan ovan, eller välj filer med knappen.",
+            "Kontrollera att utdataformatet är inställt på PNG.",
+            "PNG har ingen kvalitetsinställning; gör filen mindre med största storlek om det behövs.",
+            "Klicka på konvertera och ladda ner filerna var för sig eller tillsammans som ZIP."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality-png",
+      "h2": "PNG-filstorlek och när du använder den",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "PNG har inget kvalitetsskjutreglage, eftersom inga pixlar kastas bort. Det du kan styra är storleken: en mindre största storlek ger en mindre fil, men också lägre upplösning. Bestäm först vad PNG-filen ska användas till och krymp den sedan."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Vidare redigering eller montage: behåll originalstorleken, även om filen är stor.",
+            "Bara en förlustfri kopia till arkivet: en största storlek på 2048 px sparar utrymme.",
+            "Dela med andra: konvertera oftast till JPG, som är lättare att öppna och ladda ner."
+          ]
+        },
+        {
+          "t": "table",
+          "caption": "PNG jämfört med JPG",
+          "head": [
+            "Del",
+            "PNG",
+            "JPG"
+          ],
+          "rows": [
+            [
+              "Komprimering",
+              "Förlustfri",
+              "Förlust"
+            ],
+            [
+              "Filstorlek",
+              "Stor, ofta flera gånger JPG",
+              "Liten"
+            ],
+            [
+              "Passar för",
+              "Redigering, design",
+              "Delning, utskrift"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting-png",
+      "h2": "När konverteringen inte fungerar",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Prova en aktuell version av Chrome, Edge eller Firefox.",
+            "Konvertera färre bilder åt gången eller sänk största storlek – mycket stora bilder kan överskrida telefonens minne.",
+            "En PNG är stor, så långsam nedladdning eller öppning är normalt; välj JPG om du behöver en liten fil.",
+            "För många PNG på en gång i telefonen kräver mycket minne – arbeta i mindre satser."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Behöver du ett annat format? Prova [HEIC till JPG](/sv/heic-to-jpg), eller gå tillbaka till [HEIC-konverteraren online](/sv) för alla alternativ."
+        }
+      ]
+    }
+  ],
+  "/heic-to-webp": [
+    {
+      "id": "why-webp",
+      "h2": "Varför konvertera HEIC till WebP",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Att lägga iPhone-bilder direkt på en webbplats ger oftast två problem: de flesta webbläsare visar inte HEIC alls, och som JPG är filerna ofta större än nödvändigt. WebP skapades för webben; enligt Google är det vid samma kvalitet 25–34 % mindre än JPEG, vilket får sidor att ladda snabbare."
+        },
+        {
+          "t": "p",
+          "text": "Konverteringen sker här utan att bilderna skickas till någon tjänst: avkodning och kodning händer i webbläsarfliken. Chrome, Edge och Firefox kan spara WebP. Kan din webbläsare inte det, som vissa Safari-versioner, säger verktyget det rakt ut i stället för att lämna en fil med fel ändelse."
+        }
+      ]
+    },
+    {
+      "id": "steps-webp",
+      "h2": "Så fungerar det",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Dra dina .heic- eller .heif-bilder till rutan ovan, eller välj filer med knappen.",
+            "Kontrollera att utdataformatet är inställt på WebP.",
+            "För webbilder räcker oftast 75–85 % kvalitet med en största storlek på 1600–2048 px.",
+            "Klicka på konvertera och ladda ner filerna var för sig eller tillsammans som ZIP."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality-webp",
+      "h2": "Välja WebP-kvalitet och storlek",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Kvalitetsskjutreglaget för WebP fungerar som för JPG, men filen blir oftast mindre vid samma siffra. Webbilder behöver sällan kamerans fulla upplösning; att sänka kvalitet och storlek tillsammans ger bäst effekt."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Bloggbilder: 80 % kvalitet och ungefär 1600 px på långsidan.",
+            "Stor sidhuvudsbild: 85 % kvalitet och 2048 px.",
+            "Miniatyrer och listbilder: 75 % kvalitet och högst 800 px."
+          ]
+        },
+        {
+          "t": "table",
+          "caption": "WebP-inställningar i korthet",
+          "head": [
+            "Användning",
+            "Kvalitet",
+            "Största storlek"
+          ],
+          "rows": [
+            [
+              "Bloggbild",
+              "80 %",
+              "1600 px"
+            ],
+            [
+              "Sidhuvudsbild",
+              "85 %",
+              "2048 px"
+            ],
+            [
+              "Miniatyr",
+              "75 %",
+              "800 px"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting-webp",
+      "h2": "När konverteringen inte fungerar",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Prova en aktuell version av Chrome, Edge eller Firefox.",
+            "Konvertera färre bilder åt gången eller sänk största storlek – mycket stora bilder kan överskrida telefonens minne.",
+            "Säger verktyget att webbläsaren inte kan spara WebP, byt till Chrome, Edge eller Firefox, eller välj JPG eller PNG.",
+            "Vissa äldre appar öppnar inte WebP; det är appens begränsning, inte en trasig fil."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Behöver du ett annat format? Prova [HEIC till JPG](/sv/heic-to-jpg), eller gå tillbaka till [HEIC-konverteraren online](/sv) för alla alternativ."
+        }
+      ]
+    }
+  ],
+  "/batch-heic-converter": [
+    {
+      "id": "why-batch",
+      "h2": "Varför masskonvertera HEIC",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Att konvertera dussintals semesterbilder en i taget tar tid och det är lätt att missa någon. I massläge lägger du till en hel mapp, ställer in format, kvalitet och storlek en gång och laddar ner allt som en ZIP. Filnamnen behålls, bara ändelsen ändras, så mappen förblir överskådlig."
+        },
+        {
+          "t": "p",
+          "text": "Bilderna konverteras en i taget i en kö, inte alla samtidigt. Att avkoda HEIC kräver mycket minne; en kö skyddar fliken från att laddas om för att minnet tar slut. Varje fil har sin egen status och en trasig fil stoppar inte resten. Det finns ingen fast gräns för antalet – enhetens minne sätter gränsen."
+        }
+      ]
+    },
+    {
+      "id": "steps-batch",
+      "h2": "Så fungerar det",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Dra dina .heic- eller .heif-bilder till rutan ovan, eller välj filer med knappen.",
+            "Välj format och kvalitet för hela satsen; vid många bilder gör en största storlek på 2048 px det snabbare.",
+            "Bilderna konverteras en i taget i en kö, var och en med egen status; ett fel stoppar inte resten.",
+            "Klicka på konvertera och ladda ner filerna var för sig eller tillsammans som ZIP."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality-batch",
+      "h2": "Format och inställningar för en sats",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Hela satsen delar samma inställningar, så välj först format efter syftet och sedan kvalitet och storlek. Vid många bilder är det framför allt största storlek som påverkar hastigheten och nedladdningens storlek."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Delning och säkerhetskopia: konvertera hela satsen till JPG med 92 %.",
+            "Redigering: konvertera till PNG, men i mindre satser eftersom filerna är stora.",
+            "Webbplats: konvertera till WebP med 80 % och en största storlek.",
+            "Dokument behövs: välj PDF och slå ihop satsen till en fil."
+          ]
+        },
+        {
+          "t": "table",
+          "caption": "Välja format för en sats",
+          "head": [
+            "Format",
+            "När",
+            "Tänk på"
+          ],
+          "rows": [
+            [
+              "JPG",
+              "Delning, säkerhetskopia",
+              "92 % är bästa balansen"
+            ],
+            [
+              "PNG",
+              "Redigering",
+              "Stora filer, arbeta i delar"
+            ],
+            [
+              "WebP",
+              "Webbplatsbilder",
+              "Alla webbläsare kan inte spara det"
+            ],
+            [
+              "PDF",
+              "Dokument, formulär",
+              "Kan bli en enda fil"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting-batch",
+      "h2": "När konverteringen inte fungerar",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Prova en aktuell version av Chrome, Edge eller Firefox.",
+            "Konvertera färre bilder åt gången eller sänk största storlek – mycket stora bilder kan överskrida telefonens minne.",
+            "En misslyckad bild stoppar inte resten; prova att konvertera den filen separat.",
+            "Avbryts ZIP-nedladdningen, gör satsen mindre eller sätt en största storlek och konvertera igen."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Behöver du ett annat format? Prova [HEIC till JPG](/sv/heic-to-jpg), eller gå tillbaka till [HEIC-konverteraren online](/sv) för alla alternativ."
+        }
+      ]
+    }
+  ]
+}

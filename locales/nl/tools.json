@@ -1,0 +1,384 @@
+{
+  "/heic-to-jpg": [
+    {
+      "id": "why-jpg",
+      "h2": "Waarom HEIC omzetten naar JPG",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "HEIC bespaart ruimte op je iPhone, maar buiten de Apple-wereld loopt het vaak vast: een Windows-pc heeft extra extensies nodig, sommige uploadformulieren weigeren .heic-bestanden en ook printdiensten kennen het formaat niet altijd. JPG heeft die problemen niet en opent vrijwel overal, dus om te delen, mailen of printen is omzetten naar JPG de makkelijkste route."
+        },
+        {
+          "t": "p",
+          "text": "Op deze pagina gebeurt alles in je browser. De HEIC-decoder (libheif, gecompileerd naar WebAssembly) wordt pas geladen als hij nodig is; je foto wordt op je eigen apparaat gedecodeerd en als JPG opgeslagen, zonder server ertussen. Twijfel je? Open het tabblad Network in de ontwikkelaarstools en zet een foto om – je ziet geen upload voorbijkomen."
+        }
+      ]
+    },
+    {
+      "id": "steps-jpg",
+      "h2": "Zo werkt het",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Sleep je .heic- of .heif-foto's in het vak hierboven, of kies bestanden via de knop.",
+            "Controleer dat het uitvoerformaat op JPG staat.",
+            "Laat de kwaliteit op de standaard van 92% staan; verlaag naar 85% of stel een maximale afmeting in voor kleinere bestanden.",
+            "Klik op converteren en download de bestanden los of samen als ZIP."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality-jpg",
+      "h2": "Welke JPG-kwaliteit kies je?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "JPG is verliesgevend: de kwaliteitschuif bepaalt hoeveel detail er verdwijnt. De standaard van 92% is bewust gekozen – naast het origineel zie je nauwelijks verschil, maar het bestand is veel kleiner dan bij 100%. Deze tabel is een handig startpunt."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "E-mail en berichten: rond 85% is genoeg en het bestand wordt duidelijk kleiner.",
+            "Printen of bewaren: houd 92% aan voor de beste balans.",
+            "Verder bewerken: gebruik liever PNG als werkkopie dan JPG op 100% te zetten."
+          ]
+        },
+        {
+          "t": "table",
+          "caption": "JPG-kwaliteit als richtlijn",
+          "head": [
+            "Kwaliteit",
+            "Geschikt voor",
+            "Bestandsgrootte"
+          ],
+          "rows": [
+            [
+              "85%",
+              "E-mail, berichten",
+              "Kleiner"
+            ],
+            [
+              "92% (standaard)",
+              "Delen, printen, bewaren",
+              "Gemiddeld"
+            ],
+            [
+              "100%",
+              "Werkbestand voor bewerking",
+              "Groot"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting-jpg",
+      "h2": "Als omzetten niet lukt",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Probeer een actuele versie van Chrome, Edge of Firefox.",
+            "Zet minder foto's tegelijk om of verlaag de maximale afmeting – heel grote foto's kunnen het geheugen van een telefoon overschrijden.",
+            "Controleer of het bestand echt HEIC is en geen hernoemde afbeelding of half gekopieerd bestand.",
+            "Opent de JPG niet, download hem dan opnieuw en controleer of de download niet is afgebroken."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Een ander formaat nodig? Probeer [HEIC naar PNG](/nl/heic-to-png), of ga terug naar de [HEIC-converter online](/nl) voor alle opties."
+        }
+      ]
+    }
+  ],
+  "/heic-to-png": [
+    {
+      "id": "why-png",
+      "h2": "Waarom HEIC omzetten naar PNG",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Gaat een foto daarna verder in Photoshop, Figma of Canva, dan is PNG een rustiger startpunt. Het formaat bewaart de gedecodeerde pixels verliesvrij, zodat herhaald opslaan het beeld niet stap voor stap verslechtert zoals bij JPG. De keerzijde is een duidelijk groter bestand, dus PNG past bij werkkopieën, niet bij massaal delen."
+        },
+        {
+          "t": "p",
+          "text": "Ook hier blijft de conversie in je browser en wordt niets geüpload. Houd er rekening mee dat PNG bewaart wat er uit de HEIC komt: detail dat de telefoon bij het opslaan al weggooide, komt niet terug. GPS- en cameragegevens gaan niet mee en van een Live Photo blijft alleen het stilstaande beeld over."
+        }
+      ]
+    },
+    {
+      "id": "steps-png",
+      "h2": "Zo werkt het",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Sleep je .heic- of .heif-foto's in het vak hierboven, of kies bestanden via de knop.",
+            "Controleer dat het uitvoerformaat op PNG staat.",
+            "PNG heeft geen kwaliteitsinstelling; maak het bestand kleiner met de maximale afmeting als dat nodig is.",
+            "Klik op converteren en download de bestanden los of samen als ZIP."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality-png",
+      "h2": "PNG-bestandsgrootte en wanneer je het gebruikt",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "PNG heeft geen kwaliteitschuif, omdat er geen pixels worden weggegooid. Wat je wel kunt sturen is de afmeting: een kleinere maximale afmeting geeft een kleiner bestand, maar ook minder resolutie. Bedenk eerst waar de PNG voor dient en verklein pas daarna."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Verder bewerken of monteren: houd de originele afmeting, ook als het bestand groot is.",
+            "Alleen een verliesvrije kopie bewaren: een maximale afmeting van 2048 px bespaart ruimte.",
+            "Delen met anderen: zet meestal om naar JPG, dat opent en downloadt makkelijker."
+          ]
+        },
+        {
+          "t": "table",
+          "caption": "PNG vergeleken met JPG",
+          "head": [
+            "Onderdeel",
+            "PNG",
+            "JPG"
+          ],
+          "rows": [
+            [
+              "Compressie",
+              "Verliesvrij",
+              "Verliesgevend"
+            ],
+            [
+              "Bestandsgrootte",
+              "Groot, vaak meerdere keren JPG",
+              "Klein"
+            ],
+            [
+              "Geschikt voor",
+              "Bewerken, ontwerp",
+              "Delen, printen"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting-png",
+      "h2": "Als omzetten niet lukt",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Probeer een actuele versie van Chrome, Edge of Firefox.",
+            "Zet minder foto's tegelijk om of verlaag de maximale afmeting – heel grote foto's kunnen het geheugen van een telefoon overschrijden.",
+            "Een PNG is groot, dus traag downloaden of openen is normaal; kies JPG als je een klein bestand nodig hebt.",
+            "Te veel PNG's tegelijk op een telefoon vraagt veel geheugen – werk in kleinere batches."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Een ander formaat nodig? Probeer [HEIC naar JPG](/nl/heic-to-jpg), of ga terug naar de [HEIC-converter online](/nl) voor alle opties."
+        }
+      ]
+    }
+  ],
+  "/heic-to-webp": [
+    {
+      "id": "why-webp",
+      "h2": "Waarom HEIC omzetten naar WebP",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "iPhone-foto's direct op een website zetten geeft meestal twee problemen: de meeste browsers tonen HEIC helemaal niet, en als JPG zijn de bestanden vaak groter dan nodig. WebP is voor het web ontworpen; volgens Google is het bij gelijke kwaliteit 25–34% kleiner dan JPEG, wat pagina's sneller laat laden."
+        },
+        {
+          "t": "p",
+          "text": "Omzetten kan hier zonder je foto's naar een dienst te sturen: decoderen en coderen gebeurt in het browsertabblad. Chrome, Edge en Firefox kunnen WebP opslaan. Kan je browser dat niet, zoals sommige Safari-versies, dan meldt de tool dat in plaats van een bestand met een verkeerde extensie te leveren."
+        }
+      ]
+    },
+    {
+      "id": "steps-webp",
+      "h2": "Zo werkt het",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Sleep je .heic- of .heif-foto's in het vak hierboven, of kies bestanden via de knop.",
+            "Controleer dat het uitvoerformaat op WebP staat.",
+            "Voor webfoto's is 75–85% kwaliteit met een maximale afmeting van 1600–2048 px meestal genoeg.",
+            "Klik op converteren en download de bestanden los of samen als ZIP."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality-webp",
+      "h2": "WebP-kwaliteit en afmeting kiezen",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "De kwaliteitschuif van WebP werkt net als bij JPG, maar het bestand is bij hetzelfde getal meestal kleiner. Webfoto's hebben zelden de volledige camerapixels nodig; kwaliteit en afmeting samen verlagen werkt het best."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Blogafbeeldingen: 80% kwaliteit en ongeveer 1600 px aan de lange zijde.",
+            "Grote headerafbeelding: 85% kwaliteit en 2048 px.",
+            "Miniaturen en lijstafbeeldingen: 75% kwaliteit en hooguit 800 px."
+          ]
+        },
+        {
+          "t": "table",
+          "caption": "WebP-instellingen als richtlijn",
+          "head": [
+            "Gebruik",
+            "Kwaliteit",
+            "Maximale afmeting"
+          ],
+          "rows": [
+            [
+              "Blogafbeelding",
+              "80%",
+              "1600 px"
+            ],
+            [
+              "Headerafbeelding",
+              "85%",
+              "2048 px"
+            ],
+            [
+              "Miniatuur",
+              "75%",
+              "800 px"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting-webp",
+      "h2": "Als omzetten niet lukt",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Probeer een actuele versie van Chrome, Edge of Firefox.",
+            "Zet minder foto's tegelijk om of verlaag de maximale afmeting – heel grote foto's kunnen het geheugen van een telefoon overschrijden.",
+            "Meldt de tool dat je browser geen WebP kan opslaan, wissel dan naar Chrome, Edge of Firefox, of kies JPG of PNG.",
+            "Sommige oudere apps openen geen WebP; dat ligt aan de app, niet aan een beschadigd bestand."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Een ander formaat nodig? Probeer [HEIC naar JPG](/nl/heic-to-jpg), of ga terug naar de [HEIC-converter online](/nl) voor alle opties."
+        }
+      ]
+    }
+  ],
+  "/batch-heic-converter": [
+    {
+      "id": "why-batch",
+      "h2": "Waarom HEIC in bulk omzetten",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Tientallen vakantiefoto's één voor één omzetten kost tijd en je slaat er makkelijk een over. In bulk voeg je een hele map toe, stel je formaat, kwaliteit en afmeting één keer in en download je alles als één ZIP. Bestandsnamen blijven gelijk, alleen de extensie verandert, dus je map blijft overzichtelijk."
+        },
+        {
+          "t": "p",
+          "text": "De foto's worden één voor één in een wachtrij omgezet, niet allemaal tegelijk. Een HEIC decoderen kost flink wat geheugen; een wachtrij voorkomt dat het tabblad opnieuw laadt omdat het geheugen vol is. Elk bestand heeft een eigen status en één beschadigd bestand houdt de rest niet tegen. Er is geen vast maximumaantal – het geheugen van je apparaat bepaalt de grens."
+        }
+      ]
+    },
+    {
+      "id": "steps-batch",
+      "h2": "Zo werkt het",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Sleep je .heic- of .heif-foto's in het vak hierboven, of kies bestanden via de knop.",
+            "Kies het formaat en de kwaliteit voor de hele batch; bij veel foto's maakt een maximale afmeting van 2048 px het sneller.",
+            "De foto's worden één voor één in een wachtrij omgezet, elk met een eigen status; één fout stopt de rest niet.",
+            "Klik op converteren en download de bestanden los of samen als ZIP."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality-batch",
+      "h2": "Formaat en instellingen voor een batch",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "De hele batch deelt dezelfde instellingen, dus kies eerst het formaat op basis van het doel en daarna kwaliteit en afmeting. Bij veel foto's bepaalt vooral de maximale afmeting de snelheid en de downloadgrootte."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Delen en back-up: zet de hele batch om naar JPG op 92%.",
+            "Bewerken: zet om naar PNG, maar in kleinere batches omdat de bestanden groot zijn.",
+            "Website: zet om naar WebP op 80% met een maximale afmeting.",
+            "Document nodig: kies PDF en combineer de batch tot één bestand."
+          ]
+        },
+        {
+          "t": "table",
+          "caption": "Formaat kiezen voor een batch",
+          "head": [
+            "Formaat",
+            "Wanneer",
+            "Let op"
+          ],
+          "rows": [
+            [
+              "JPG",
+              "Delen, back-up",
+              "92% is de beste balans"
+            ],
+            [
+              "PNG",
+              "Bewerken",
+              "Grote bestanden, werk in delen"
+            ],
+            [
+              "WebP",
+              "Websiteafbeeldingen",
+              "Niet elke browser kan het opslaan"
+            ],
+            [
+              "PDF",
+              "Documenten, formulieren",
+              "Kan één bestand worden"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting-batch",
+      "h2": "Als omzetten niet lukt",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Probeer een actuele versie van Chrome, Edge of Firefox.",
+            "Zet minder foto's tegelijk om of verlaag de maximale afmeting – heel grote foto's kunnen het geheugen van een telefoon overschrijden.",
+            "Eén mislukte foto houdt de rest niet tegen; probeer dat ene bestand apart opnieuw.",
+            "Breekt de ZIP-download af, verklein dan de batch of stel een maximale afmeting in en zet opnieuw om."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Een ander formaat nodig? Probeer [HEIC naar JPG](/nl/heic-to-jpg), of ga terug naar de [HEIC-converter online](/nl) voor alle opties."
+        }
+      ]
+    }
+  ]
+}

@@ -2,50 +2,25 @@
   "/": {
     "slug": "",
     "path": "/hu",
-    "title": "HEIC-átalakító – HEIC JPG-re, PNG-re, WebP-re, PDF-re | HEIC2",
-    "description": "Alakítsa az iPhone HEIC fényképeit JPG-, PNG-, WebP- vagy PDF-formátumra a böngészőben. A képek nem hagyják el az eszközt. Tömeges átalakítás és ZIP – ingyen.",
-    "h1": "HEIC fényképek átalakítása JPG, PNG, WebP vagy PDF formátumra",
-    "subheading": "Húzza az iPhone-fényképeit az alábbi mezőbe. Az átalakítás az Ön eszközén történik, így semmi sem kerül feltöltésre – fiók és vízjel nélkül.",
+    "title": "HEIC-átalakító online ingyen – JPG, PNG, WebP, PDF | HEIC2",
+    "description": "Alakítsa iPhone HEIC fényképeit online JPG, PNG, WebP vagy PDF formátumra, közvetlenül a böngészőben. A képek nem kerülnek feltöltésre. Tömeges átalakítás, ZIP, fiók nélkül.",
+    "h1": "HEIC fényképek átalakítása online JPG, PNG, WebP vagy PDF formátumra",
+    "subheading": "Húzza iPhone-fényképeit az alábbi mezőbe. Az átalakítás az Ön eszközén fut, így semmi sem kerül elküldésre – fiók, vízjel és fájlonkénti díj nélkül.",
     "badge": "",
     "defaultFormat": "jpeg",
     "keywords": [
-      "heic átalakító",
+      "heic átalakító online",
       "heic jpg",
-      "heic png",
-      "heic pdf",
-      "iphone fénykép jpg"
+      "heic átalakítása jpg-re",
+      "heic to jpg",
+      "iphone fénykép jpg",
+      "heic png"
     ],
     "features": [
-      "Átalakítás az eszközön – a képek nem kerülnek feltöltésre",
-      "JPG, PNG, WebP és PDF kimenet",
-      "Tömeges átalakítás és ZIP-letöltés",
-      "Állítható minőség és maximális méret"
-    ],
-    "faqs": [
-      {
-        "question": "Mi az a HEIC-fájl?",
-        "answer": "A HEIC az a képformátum, amelyet az Apple az iOS 11 óta alapértelmezésként használ. HEVC-tömörítést alkalmaz, ezért hasonló képminőség mellett kisebb, mint a JPG, de kevésbé kompatibilis."
-      },
-      {
-        "question": "Feltöltődnek a fényképeim egy szerverre?",
-        "answer": "Nem. A HEIC-fájl dekódolása és újrakódolása a böngészőjében, WebAssembly segítségével történik. A fejlesztői eszközök Hálózat fülén Ön is láthatja, hogy a fénykép sehová sem kerül elküldésre."
-      },
-      {
-        "question": "Milyen formátumra alakítsam?",
-        "answer": "Ha bizonytalan, válassza a JPG-t – szinte mindenhol megnyílik. A veszteségmentes szerkesztési másolathoz válassza a PNG-t, weboldalakhoz a WebP-t, dokumentumhoz pedig a PDF-et."
-      },
-      {
-        "question": "Rontja az átalakítás a minőséget?",
-        "answer": "A JPG veszteséges formátum, ezért némi részlet elvész. 90–92%-os minőségnél a különbséget nehéz észrevenni. A PNG pontosan megőrzi a dekódolt pixeleket."
-      },
-      {
-        "question": "Megmarad az átalakított fájlokban a helyadat és a kamera adatai?",
-        "answer": "Nem. A fényképet a böngésző újrarajzolja és újrakódolja, ezért az olyan metaadatok, mint a GPS-helyzet és a kameramodell, nem kerülnek át."
-      },
-      {
-        "question": "Hány fényképet alakíthatok át egyszerre?",
-        "answer": "Nem szabunk korlátot; az eszköz memóriája dönt. A számítógép nagy tételeket is elbír, telefonon egyszerre 20–50 fénykép javasolt. Ha elfogy a memória, alakítson át kevesebbet, vagy csökkentse a maximális méretet."
-      }
+      "Átalakítás az eszközön – a képek nem kerülnek szerverre",
+      "JPG, PNG, WebP és PDF kimenet egyetlen eszközből",
+      "Több fénykép egyszerre, letöltés egyetlen ZIP-ként",
+      "50–100%-os minőség és opcionális maximális méret"
     ],
     "tableData": [
       {
@@ -75,6 +50,323 @@
         "transparency": "Nem",
         "compatibility": "Bármely PDF-olvasó",
         "bestFor": "Dokumentumok, űrlapok, nyomtatás"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Mi az a HEIC-fájl?",
+        "answer": "A HEIC az a képformátum, amelyet az Apple az iOS 11 óta alapértelmezésként használ. HEVC-tömörítést alkalmaz, ezért hasonló képminőség mellett kisebb, mint a JPG, de kevésbé kompatibilis."
+      },
+      {
+        "question": "Feltöltődnek a fényképeim egy szerverre?",
+        "answer": "Nem. A HEIC-fájl dekódolása és újrakódolása a böngészőjében, WebAssembly segítségével történik. A fejlesztői eszközök Hálózat fülén Ön is láthatja, hogy a fénykép sehová sem kerül elküldésre."
+      },
+      {
+        "question": "Milyen formátumra alakítsam?",
+        "answer": "Ha bizonytalan, válassza a JPG-t – szinte mindenhol megnyílik. A veszteségmentes szerkesztési másolathoz válassza a PNG-t, weboldalakhoz a WebP-t, dokumentumhoz pedig a PDF-et."
+      },
+      {
+        "question": "Rontja az átalakítás a minőséget?",
+        "answer": "A JPG veszteséges formátum, ezért némi részlet elvész. 90–92%-os minőségnél a különbséget nehéz észrevenni. A PNG pontosan megőrzi a dekódolt pixeleket."
+      },
+      {
+        "question": "Megmarad az átalakított fájlokban a helyadat és a kamera adatai?",
+        "answer": "Nem. A fényképet a böngésző újrarajzolja és újrakódolja, ezért az olyan metaadatok, mint a GPS-helyzet és a kameramodell, nem kerülnek át."
+      },
+      {
+        "question": "Hány fényképet alakíthatok át egyszerre?",
+        "answer": "Nem szabunk korlátot; az eszköz memóriája dönt. A számítógép nagy tételeket is elbír, telefonon egyszerre 20–50 fénykép javasolt. Ha elfogy a memória, alakítson át kevesebbet, vagy csökkentse a maximális méretet."
+      },
+      {
+        "question": "Mi történik a Live Photóval átalakításkor?",
+        "answer": "Csak az állókép mentődik el. A Live Photóhoz tartozó rövid videó nem kerül bele a JPG, PNG, WebP vagy PDF fájlba, ezért őrizze meg az eredetit, ha fontos a mozgás."
+      },
+      {
+        "question": "Beállítható, hogy az iPhone egyből JPG-ben fényképezzen?",
+        "answer": "Igen. Nyissa meg a Beállítások > Kamera > Formátumok menüt, és válassza a Leginkább kompatibilis lehetőséget. Az új képek JPEG-ként mentődnek, a már elkészült HEIC-fényképek viszont maradnak – azokat itt alakíthatja át."
+      }
+    ]
+  },
+  "/heic-to-jpg": {
+    "slug": "heic-to-jpg",
+    "path": "/hu/heic-to-jpg",
+    "title": "HEIC JPG-re online – ingyen, feltöltés nélkül | HEIC2",
+    "description": "Alakítsa a HEIC-et JPG-re online, ingyen a böngészőben – a fényképek sehová sem kerülnek feltöltésre. Válasszon minőséget vagy maximális méretet, alakítson át egy tételt, és töltse le ZIP-ként.",
+    "h1": "HEIC átalakítása JPG-re online",
+    "subheading": "Készítsen az iPhone HEIC fényképeiből JPG fájlokat, amelyek megnyílnak Windowson, Androidon, weboldalakon és nyomtatókon. Az átalakítás az eszközén történik.",
+    "badge": "A legnépszerűbb",
+    "defaultFormat": "jpeg",
+    "keywords": [
+      "heic jpg",
+      "heic átalakítása jpg-re",
+      "heic to jpg",
+      "heic jpeg",
+      "iphone fénykép jpg",
+      "heic jpg online"
+    ],
+    "features": [
+      "JPG, amely gyakorlatilag mindenhol megnyílik",
+      "50–100%-os minőség, alapértelmezés 92%",
+      "Opcionális maximális méret a kisebb fájlokért",
+      "Tömeges átalakítás és ZIP-letöltés"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC (eredeti)",
+        "compression": "HEVC-alapú, nagyon takarékos",
+        "transparency": "A formátum támogatja az átlátszóságot",
+        "compatibility": "Apple-eszközök; máshol gyakran külön szoftver kell",
+        "bestFor": "Fényképek tárolása iPhone-on"
+      },
+      {
+        "formatName": "JPG (átalakított)",
+        "compression": "Veszteséges (minőség 50–100%)",
+        "transparency": "Nem",
+        "compatibility": "Szinte minden eszközön, alkalmazásban és nyomtatón megnyílik",
+        "bestFor": "Megosztás, e-mail, feltöltés, nyomtatás"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hogyan alakíthatom a HEIC-et JPG-re telepítés nélkül?",
+        "answer": "Nyissa meg ezt az oldalt Chrome-ban, Edge-ben, Firefoxban vagy Safariban, húzza a .heic vagy .heif fájlokat a mezőbe, és válassza a JPG-t. Kattintson az Átalakítás gombra, majd töltse le a képeket egyenként vagy mindet ZIP-ként. Semmit sem kell telepíteni."
+      },
+      {
+        "question": "Milyen minőséget válasszak a JPG-hez?",
+        "answer": "Az alapértelmezett 92% a legtöbb helyzetben megfelel. E-mailhez és üzenetekhez a 85% bőven elég, a 100%-ot pedig csak akkor érdemes választani, ha még szerkeszteni fogja a képet – a fájl sokkal nagyobb lesz, a látható nyereség viszont kicsi."
+      },
+      {
+        "question": "Nagyobb lesz a JPG, mint az eredeti HEIC?",
+        "answer": "Általában igen. A HEIC hatékonyabban tömörít, ezért a hasonlóan kinéző JPG jellemzően jóval nagyobb. Ha számít a méret, csökkentse kissé a minőséget, vagy állítson be maximális méretet, például 2048 px-t a hosszabb oldalra."
+      },
+      {
+        "question": "A JPG és a JPEG ugyanaz?",
+        "answer": "Igen. A hárombetűs .jpg kiterjesztés abból az időből származik, amikor a kiterjesztések legfeljebb három karakterből állhattak. Ez az eszköz .jpg kiterjesztéssel menti a fájlokat, amit minden alkalmazás elfogad."
+      },
+      {
+        "question": "Megmarad a JPG-ben a GPS-helyzet és a kamera adatai?",
+        "answer": "Nem. A képet a böngésző újrarajzolja és újrakódolja, ezért az olyan metaadatok, mint a helyzet és a kameramodell, nem kerülnek át. Ez jó az adatvédelemnek; ha szüksége van az adatokra, őrizze meg az eredeti HEIC-fájlt."
+      },
+      {
+        "question": "Mi lesz a Live Photóból JPG-ként?",
+        "answer": "Csak az állókép. A rövid mozgó rész nem kerül bele a JPG fájlba."
+      },
+      {
+        "question": "Elküldődnek a fényképeim valahová átalakítás közben?",
+        "answer": "Nem. A dekódolás és az újrakódolás a böngészőjében történik, WebAssembly segítségével. Ellenőrizheti a fejlesztői eszközök Hálózat (Network) fülén: átalakítás közben a fénykép sehová sem kerül elküldésre."
+      }
+    ]
+  },
+  "/heic-to-png": {
+    "slug": "heic-to-png",
+    "path": "/hu/heic-to-png",
+    "title": "HEIC PNG-re online – veszteségmentes, feltöltés nélkül | HEIC2",
+    "description": "Alakítsa a HEIC-et PNG-re online a fényképek feltöltése nélkül. Veszteségmentes kimenet szerkesztéshez és tervezéshez, tömeges átalakítással és ZIP-letöltéssel.",
+    "h1": "HEIC átalakítása PNG-re online",
+    "subheading": "Mentse az iPhone HEIC fényképeit veszteségmentes PNG fájlként szerkesztő- és tervezőprogramokhoz. Minden a böngészőjében történik.",
+    "badge": "Veszteségmentes",
+    "defaultFormat": "png",
+    "keywords": [
+      "heic png",
+      "heic átalakítása png-re",
+      "heic to png",
+      "heic png veszteségmentes",
+      "iphone fénykép png"
+    ],
+    "features": [
+      "Veszteségmentes PNG – nincs szükség minőségcsúszkára",
+      "Működik a Photoshoppal, a Figmával és a Canvával",
+      "Opcionális maximális méret az óriásfájlok ellen",
+      "Tömeges átalakítás és ZIP-letöltés"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC (eredeti)",
+        "compression": "HEVC-alapú, nagyon takarékos",
+        "transparency": "A formátum támogatja az átlátszóságot",
+        "compatibility": "Apple-eszközök; máshol gyakran külön szoftver kell",
+        "bestFor": "Fényképek tárolása iPhone-on"
+      },
+      {
+        "formatName": "PNG (átalakított)",
+        "compression": "Veszteségmentes (DEFLATE)",
+        "transparency": "Igen (alfa-csatorna)",
+        "compatibility": "Szinte minden eszközön, alkalmazásban és böngészőben megnyílik",
+        "bestFor": "Szerkesztés, grafika, veszteségmentes munkamásolat"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Mikor jobb választás a PNG, mint a JPG?",
+        "answer": "Akkor válassza a PNG-t, ha tovább szerkeszti a képet, veszteségmentes másolatra van szüksége a dekódolt pixelekről, vagy egy program, illetve űrlap kifejezetten PNG-t kér. Egyszerű megosztáshoz a JPG kisebb és ugyanolyan kompatibilis – hasonlítsa össze a [HEIC JPG-re](/hu/heic-to-jpg) oldalon."
+      },
+      {
+        "question": "Miért sokkal nagyobb a PNG, mint a HEIC?",
+        "answer": "A PNG minden pixelt veszteséges tömörítés nélkül tárol, míg a HEIC hatékony veszteséges tömörítést használ. A PNG ezért gyakran többszöröse az eredetinek, és ez nem hiba."
+      },
+      {
+        "question": "Valóban veszteségmentes a HEIC–PNG átalakítás?",
+        "answer": "A PNG pontosan a HEIC-ből dekódolt pixeleket menti el, további veszteség nélkül. A telefon azonban a HEIC-et már fényképezéskor veszteségesen tömörítette, így a PNG nem hozza vissza az akkor elveszett részleteket."
+      },
+      {
+        "question": "Átlátszó háttere lesz a PNG-képemnek?",
+        "answer": "Nem. A szokásos iPhone-fényképeken nincsenek átlátszó területek, ezért a PNG választása nem ad hozzá átlátszóságot – csak veszteségmentesen tartja meg a képet."
+      },
+      {
+        "question": "Van minőségbeállítása a PNG-nek?",
+        "answer": "Nincs, mert a PNG veszteségmentes, és a csúszka elrejtődik. Ha a fájl túl nagy, csökkentse a maximális méret beállításával."
+      },
+      {
+        "question": "Átalakíthatok sok HEIC-fájlt egyszerre PNG-re?",
+        "answer": "Igen. Adjon hozzá annyi fájlt, amennyit az eszköz memóriája elbír, alakítsa át őket, és töltse le ZIP-ként. Mivel a PNG-fájlok nagyok, telefonon érdemes kisebb tételekkel dolgozni."
+      }
+    ]
+  },
+  "/heic-to-webp": {
+    "slug": "heic-to-webp",
+    "path": "/hu/heic-to-webp",
+    "title": "HEIC WebP-re online – könnyebb képek weboldalakra | HEIC2",
+    "description": "Alakítsa a HEIC-et WebP-re online, ingyen a böngészőben, és könnyítse meg a weboldalak és blogok képeit. Feltöltés nélkül, tömeges átalakítással és állítható minőséggel.",
+    "h1": "HEIC átalakítása WebP-re online",
+    "subheading": "Alakítsa az iPhone-fényképeket WebP formátumra a gyorsabb weboldalakért és blogokért. A munka a böngészőben folyik, a képek nem kerülnek feltöltésre.",
+    "badge": "Weboldalakra",
+    "defaultFormat": "webp",
+    "keywords": [
+      "heic webp",
+      "heic átalakítása webp-re",
+      "heic to webp",
+      "heic webp online",
+      "iphone fénykép webp"
+    ],
+    "features": [
+      "Kisebb fájlok, mint JPG-ben, webes használatra",
+      "Állítható minőség és maximális méret",
+      "Működik Chrome-ban, Edge-ben és Firefoxban",
+      "Tömeges átalakítás és ZIP-letöltés"
+    ],
+    "tableData": [
+      {
+        "formatName": "JPG",
+        "compression": "Veszteséges",
+        "transparency": "Nem",
+        "compatibility": "Gyakorlatilag univerzális",
+        "bestFor": "Megosztás bárhová"
+      },
+      {
+        "formatName": "WebP",
+        "compression": "Veszteséges (ez az eszköz így menti)",
+        "transparency": "Igen",
+        "compatibility": "Modern böngészők és sok alkalmazás",
+        "bestFor": "Weboldalak, blogok, webáruházak"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Miért érdemes a HEIC-et WebP-re alakítani?",
+        "answer": "A WebP a webre készült. A Google szerint a WebP-képek azonos minőség mellett körülbelül 25–34%-kal kisebbek a hasonló JPEG-eknél, ami segíti az oldalak gyorsabb betöltését."
+      },
+      {
+        "question": "Mely böngészők tudnak WebP-t menteni?",
+        "answer": "A Chrome, az Edge és a Firefox tud WebP-t kódolni. Egyes böngészők, főleg a Safari, esetleg nem. Ha az Ön böngészője nem tudja, az eszköz ezt jelzi, ahelyett hogy rosszul elnevezett fájlt készítene – váltson böngészőt, vagy válasszon JPG-t, illetve PNG-t."
+      },
+      {
+        "question": "Mindenhol megnyílik a WebP?",
+        "answer": "Minden jelenlegi fő böngésző megjeleníti a WebP-t. Egyes régebbi alkalmazások, levelezőprogramok, nyomdai szolgáltatások és képszerkesztők még nem, ezért tartson meg egy JPG-másolatot, ha a fájlnak mindenhol működnie kell."
+      },
+      {
+        "question": "Milyen WebP-minőség illik a webre?",
+        "answer": "A 75–85% megszokott tartomány a webes fényképeknél, és a hosszabb oldalon 1600–2048 px maximális méret a legtöbb elrendezéshez elég."
+      },
+      {
+        "question": "Veszteséges vagy veszteségmentes WebP a kimenet?",
+        "answer": "Veszteséges, a minőségcsúszka szerint. Ha veszteségmentes másolatra van szüksége, válassza a [PNG-t](/hu/heic-to-png)."
+      },
+      {
+        "question": "Segít a WebP a keresőoptimalizálásban?",
+        "answer": "A kisebb képek felgyorsíthatják az oldalak betöltését, az oldal sebessége pedig az egyik jel, amelyet a Google figyel. A képméret önmagában nem emel fel egy oldalt a keresésben, de megszüntet egy gyakori teljesítményproblémát."
+      }
+    ]
+  },
+  "/batch-heic-converter": {
+    "slug": "batch-heic-converter",
+    "path": "/hu/batch-heic-converter",
+    "title": "Tömeges HEIC-átalakító online – sok fénykép egyszerre | HEIC2",
+    "description": "Alakítson át sok HEIC-fényképet egyszerre online JPG, PNG, WebP vagy PDF formátumra. Minden a böngészőben fut, az eredményeket egyetlen ZIP-ként töltheti le.",
+    "h1": "Tömeges HEIC-átalakító online",
+    "subheading": "Adjon hozzá egy egész mappányi iPhone-fényképet, alakítsa át őket együtt, és töltse le egyetlen ZIP-ként. A fájlok az eszközén maradnak.",
+    "badge": "Tétel és ZIP",
+    "defaultFormat": "jpeg",
+    "keywords": [
+      "tömeges heic átalakító",
+      "sok heic átalakítása",
+      "heic jpg tétel",
+      "batch heic converter",
+      "heic zip"
+    ],
+    "features": [
+      "Sok fájl hozzáadása egyszerre",
+      "Külön állapot minden fájlhoz; egy hiba nem állítja meg a többit",
+      "Minden eredmény egyetlen ZIP-letöltésben",
+      "Ugyanaz a formátum, minőség és méret az egész tételre"
+    ],
+    "tableData": [
+      {
+        "formatName": "JPG",
+        "compression": "Veszteséges (minőség 50–100%)",
+        "transparency": "Nem",
+        "compatibility": "Szinte minden eszközön, alkalmazásban és nyomtatón megnyílik",
+        "bestFor": "Megosztás, e-mail, közösségi média, nyomtatás"
+      },
+      {
+        "formatName": "PNG",
+        "compression": "Veszteségmentes",
+        "transparency": "Igen",
+        "compatibility": "Szinte minden eszközön és alkalmazásban megnyílik",
+        "bestFor": "Szerkesztés, grafika, veszteségmentes másolat"
+      },
+      {
+        "formatName": "WebP",
+        "compression": "Veszteséges (minőség 50–100%)",
+        "transparency": "Igen",
+        "compatibility": "Modern böngészők és sok alkalmazás",
+        "bestFor": "Weboldalak és blogok"
+      },
+      {
+        "formatName": "PDF",
+        "compression": "JPEG-kép egy PDF-oldalon",
+        "transparency": "Nem",
+        "compatibility": "Bármely PDF-olvasó",
+        "bestFor": "Dokumentumok, űrlapok, nyomtatás"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hány HEIC-fényképet alakíthatok át egyszerre?",
+        "answer": "A HEIC2 nem korlátozza a darabszámot. A valódi korlát az eszköz memóriája: egy laptop vagy asztali gép nagy tételeket is elbír, telefonon kényelmesebb egyszerre 20–50 fénykép. Ha a fül lelassul vagy újratöltődik, alakítson át kevesebbet egyszerre."
+      },
+      {
+        "question": "Egyszerre, párhuzamosan alakulnak át a fényképek?",
+        "answer": "Nem, hanem egymás után, sorban. Egyetlen fénykép átalakítása is sok memóriát fogyaszt, ezért a sor stabilan tartja a böngészőt. Minden fájl mutatja a saját állapotát, és egy fájl hibája nem állítja meg a többit."
+      },
+      {
+        "question": "Hogyan választhatok ki egy egész mappát?",
+        "answer": "Kattintson a Fájlok kiválasztása gombra, nyissa meg a mappát, nyomja meg a Ctrl+A billentyűkombinációt (Macen ⌘+A) az összes kijelöléséhez, majd erősítse meg. A kijelölt fájlok csoportját a mezőbe is behúzhatja."
+      },
+      {
+        "question": "Hogyan tölthetem le az összes átalakított fényképet?",
+        "answer": "Az Összes letöltése (ZIP) gombbal. A ZIP minden átalakított fájlt tartalmaz, az eredeti alapnévvel és új kiterjesztéssel. Ha két fénykép neve azonos, a második (2) jelölést kap, hogy semmi se íródjon felül."
+      },
+      {
+        "question": "Egyesíthetem a tételt egyetlen PDF-be?",
+        "answer": "Igen. Válassza formátumnak a PDF-et, és kapcsolja be az összes fénykép egyetlen PDF-be egyesítését. Az oldalak a lista sorrendjét követik."
+      },
+      {
+        "question": "Hogyan készül el gyorsabban egy nagy tétel?",
+        "answer": "Állítson be maximális méretet, például 2048 px-t. A kisebb képek gyorsabban kódolódnak, és a letöltés is könnyebb. Zárja be a többi megterhelő fület, telefonon pedig hagyja ébren a kijelzőt a tétel idejére."
+      },
+      {
+        "question": "Megmarad a helyzet és a kamera adatai tömeges átalakításkor?",
+        "answer": "Nem. Minden fénykép újrakódolódik a böngészőben, ezért a GPS-helyzet és a kameramodell egyik kimenetbe sem kerül át."
       }
     ]
   }

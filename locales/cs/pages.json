@@ -2,50 +2,25 @@
   "/": {
     "slug": "",
     "path": "/cs",
-    "title": "Převodník HEIC – HEIC na JPG, PNG, WebP a PDF zdarma | HEIC2",
-    "description": "Převeďte fotky HEIC z iPhonu na JPG, PNG, WebP nebo PDF přímo v prohlížeči. Fotky neopustí vaše zařízení. Hromadný převod a stažení ZIP – zdarma, bez účtu.",
-    "h1": "Převeďte fotky HEIC na JPG, PNG, WebP nebo PDF",
-    "subheading": "Přetáhněte fotky z iPhonu níže. Převádějí se ve vašem zařízení, takže se nic nenahrává – bez účtu a bez vodoznaku.",
+    "title": "Převodník HEIC online – JPG, PNG, WebP a PDF | HEIC2",
+    "description": "Převeďte fotky HEIC z iPhonu online na JPG, PNG, WebP nebo PDF přímo v prohlížeči. Fotky se nikam nenahrávají. Hromadný převod, ZIP, bez účtu.",
+    "h1": "Převeďte fotky HEIC online na JPG, PNG, WebP nebo PDF",
+    "subheading": "Přetáhněte fotky z iPhonu do pole níže. Převod běží ve vašem zařízení, takže se nic neodesílá – bez účtu, bez vodoznaku a bez poplatků za soubor.",
     "badge": "",
     "defaultFormat": "jpeg",
     "keywords": [
-      "převodník heic",
+      "převodník heic online",
       "heic na jpg",
-      "heic na png",
-      "heic na pdf",
-      "fotka iphone jpg"
+      "převést heic na jpg",
+      "heic to jpg",
+      "fotka iphone jpg",
+      "heic na png"
     ],
     "features": [
-      "Převod ve vašem zařízení – fotky se nenahrávají",
-      "Výstup JPG, PNG, WebP a PDF",
-      "Hromadný převod a stažení ZIP",
-      "Nastavitelná kvalita a maximální velikost"
-    ],
-    "faqs": [
-      {
-        "question": "Co je soubor HEIC?",
-        "answer": "HEIC je obrazový formát, který Apple používá ve výchozím nastavení od iOS 11. Využívá kompresi HEVC, takže při podobné kvalitě obrazu je menší než JPG, ale méně kompatibilní."
-      },
-      {
-        "question": "Nahrávají se moje fotky na server?",
-        "answer": "Ne. Soubor HEIC se dekóduje a znovu kóduje ve vašem prohlížeči pomocí WebAssembly. Na kartě Síť ve vývojářských nástrojích si sami ověříte, že se fotka nikam neposílá."
-      },
-      {
-        "question": "Na jaký formát mám převádět?",
-        "answer": "Pokud si nejste jistí, zvolte JPG – otevře se téměř všude. PNG zvolte pro bezeztrátovou kopii k úpravám, WebP pro weby a PDF, když potřebujete dokument."
-      },
-      {
-        "question": "Snižuje převod kvalitu?",
-        "answer": "JPG je ztrátový formát, takže se část detailů ztratí. Při kvalitě 90–92 % je rozdíl těžké poznat. PNG zachová dekódované pixely přesně."
-      },
-      {
-        "question": "Zachovají převedené soubory polohu a údaje o fotoaparátu?",
-        "answer": "Ne. Fotka se v prohlížeči překreslí a znovu zakóduje, takže metadata jako poloha GPS a model fotoaparátu se nepřenesou."
-      },
-      {
-        "question": "Kolik fotek mohu převést najednou?",
-        "answer": "Nestanovujeme žádný limit; rozhoduje paměť zařízení. Počítač zvládne velké dávky, v telefonu je vhodných 20–50 fotek najednou. Pokud dojde paměť, převádějte méně fotek nebo zmenšete maximální velikost."
-      }
+      "Převod ve vašem zařízení – fotky se nenahrávají na server",
+      "Výstup JPG, PNG, WebP i PDF z jednoho nástroje",
+      "Více fotek najednou, stažení jako jeden ZIP",
+      "Kvalita 50–100 % a volitelná maximální velikost"
     ],
     "tableData": [
       {
@@ -75,6 +50,323 @@
         "transparency": "Ne",
         "compatibility": "Jakákoli čtečka PDF",
         "bestFor": "Dokumenty, formuláře, tisk"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Co je soubor HEIC?",
+        "answer": "HEIC je obrazový formát, který Apple používá ve výchozím nastavení od iOS 11. Využívá kompresi HEVC, takže při podobné kvalitě obrazu je menší než JPG, ale méně kompatibilní."
+      },
+      {
+        "question": "Nahrávají se moje fotky na server?",
+        "answer": "Ne. Soubor HEIC se dekóduje a znovu kóduje ve vašem prohlížeči pomocí WebAssembly. Na kartě Síť ve vývojářských nástrojích si sami ověříte, že se fotka nikam neposílá."
+      },
+      {
+        "question": "Na jaký formát mám převádět?",
+        "answer": "Pokud si nejste jistí, zvolte JPG – otevře se téměř všude. PNG zvolte pro bezeztrátovou kopii k úpravám, WebP pro weby a PDF, když potřebujete dokument."
+      },
+      {
+        "question": "Snižuje převod kvalitu?",
+        "answer": "JPG je ztrátový formát, takže se část detailů ztratí. Při kvalitě 90–92 % je rozdíl těžké poznat. PNG zachová dekódované pixely přesně."
+      },
+      {
+        "question": "Zachovají převedené soubory polohu a údaje o fotoaparátu?",
+        "answer": "Ne. Fotka se v prohlížeči překreslí a znovu zakóduje, takže metadata jako poloha GPS a model fotoaparátu se nepřenesou."
+      },
+      {
+        "question": "Kolik fotek mohu převést najednou?",
+        "answer": "Nestanovujeme žádný limit; rozhoduje paměť zařízení. Počítač zvládne velké dávky, v telefonu je vhodných 20–50 fotek najednou. Pokud dojde paměť, převádějte méně fotek nebo zmenšete maximální velikost."
+      },
+      {
+        "question": "Co se při převodu stane s Live Photo?",
+        "answer": "Uloží se jen statický snímek. Krátké video, které k Live Photo patří, se do JPG, PNG, WebP ani PDF nedostane, takže originál si ponechte, pokud vám na pohybu záleží."
+      },
+      {
+        "question": "Může iPhone fotit rovnou do JPG?",
+        "answer": "Ano. Otevřete Nastavení > Fotoaparát > Formáty a zvolte Nejkompatibilnější. Nové fotky se budou ukládat jako JPEG, ale už pořízené HEIC zůstanou – ty převedete tady."
+      }
+    ]
+  },
+  "/heic-to-jpg": {
+    "slug": "heic-to-jpg",
+    "path": "/cs/heic-to-jpg",
+    "title": "HEIC na JPG online – zdarma, bez nahrávání | HEIC2",
+    "description": "Převeďte HEIC na JPG online zdarma v prohlížeči – fotky se nikam nenahrávají. Zvolte kvalitu nebo maximální velikost, převeďte dávku a stáhněte ZIP.",
+    "h1": "Převod HEIC na JPG online",
+    "subheading": "Proměňte fotky HEIC z iPhonu na JPG, které se otevřou ve Windows, Androidu, na webech i v tiskárnách. Převod probíhá ve vašem zařízení.",
+    "badge": "Nejoblíbenější",
+    "defaultFormat": "jpeg",
+    "keywords": [
+      "heic na jpg",
+      "převést heic na jpg",
+      "heic to jpg",
+      "heic jpeg",
+      "fotka iphone jpg",
+      "heic jpg online"
+    ],
+    "features": [
+      "JPG, které se otevře prakticky všude",
+      "Kvalita 50–100 %, výchozí 92 %",
+      "Volitelná maximální velikost pro menší soubory",
+      "Hromadný převod a stažení ZIP"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC (originál)",
+        "compression": "Založený na HEVC, velmi úsporný",
+        "transparency": "Formát průhlednost podporuje",
+        "compatibility": "Zařízení Apple; jinde často potřeba další software",
+        "bestFor": "Ukládání fotek v iPhonu"
+      },
+      {
+        "formatName": "JPG (převedený)",
+        "compression": "Ztrátová (kvalita 50–100 %)",
+        "transparency": "Ne",
+        "compatibility": "Otevře se téměř na každém zařízení, v aplikaci i tiskárně",
+        "bestFor": "Sdílení, e-mail, nahrávání, tisk"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Jak převedu HEIC na JPG bez instalace čehokoli?",
+        "answer": "Otevřete tuto stránku v Chromu, Edge, Firefoxu nebo Safari, přetáhněte soubory .heic či .heif do pole a zvolte JPG. Klikněte na Převést a stáhněte fotky jednotlivě, nebo všechny jako ZIP. Nic se neinstaluje."
+      },
+      {
+        "question": "Jakou kvalitu pro JPG zvolit?",
+        "answer": "Výchozích 92 % vyhovuje většině situací. Do e-mailu a zpráv bohatě stačí 85 % a 100 % má smysl jen tehdy, když budete fotku dál upravovat – soubor výrazně naroste a viditelný přínos je malý."
+      },
+      {
+        "question": "Bude JPG větší než původní HEIC?",
+        "answer": "Obvykle ano. HEIC komprimuje účinněji, takže podobně vypadající JPG bývá znatelně větší. Pokud záleží na velikosti, trochu snižte kvalitu nebo nastavte maximální velikost, třeba 2048 px na delší straně."
+      },
+      {
+        "question": "Je JPG totéž co JPEG?",
+        "answer": "Ano. Třípísmenná přípona .jpg pochází z doby, kdy přípony směly mít nejvýš tři znaky. Tento nástroj ukládá soubory s příponou .jpg, kterou přijímá každá aplikace."
+      },
+      {
+        "question": "Zachovají se v JPG poloha GPS a údaje o fotoaparátu?",
+        "answer": "Ne. Fotka se v prohlížeči překreslí a znovu zakóduje, takže metadata jako poloha a model fotoaparátu se nepřenesou. Pro soukromí je to dobře; pokud údaje potřebujete, ponechte si původní HEIC."
+      },
+      {
+        "question": "Co vznikne z Live Photo jako JPG?",
+        "answer": "Pouze statický snímek. Krátká pohyblivá část se do souboru JPG nedostane."
+      },
+      {
+        "question": "Odesílají se moje fotky během převodu někam?",
+        "answer": "Ne. Dekódování i nové kódování probíhá ve vašem prohlížeči pomocí WebAssembly. Ověříte si to na kartě Síť (Network) ve vývojářských nástrojích: během převodu se fotka nikam neposílá."
+      }
+    ]
+  },
+  "/heic-to-png": {
+    "slug": "heic-to-png",
+    "path": "/cs/heic-to-png",
+    "title": "HEIC na PNG online – bezeztrátově, bez nahrávání | HEIC2",
+    "description": "Převeďte HEIC na PNG online bez nahrávání fotek. Bezeztrátový výstup pro úpravy a design, hromadný převod a stažení ZIP v ceně.",
+    "h1": "Převod HEIC na PNG online",
+    "subheading": "Uložte fotky HEIC z iPhonu jako bezeztrátové PNG pro editační a grafické programy. Vše se děje ve vašem prohlížeči.",
+    "badge": "Bezeztrátový",
+    "defaultFormat": "png",
+    "keywords": [
+      "heic na png",
+      "převést heic na png",
+      "heic to png",
+      "heic png bezeztrátový",
+      "fotka iphone png"
+    ],
+    "features": [
+      "Bezeztrátové PNG – posuvník kvality není potřeba",
+      "Funguje s Photoshopem, Figmou i Canvou",
+      "Volitelná maximální velikost proti obřím souborům",
+      "Hromadný převod a stažení ZIP"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC (originál)",
+        "compression": "Založený na HEVC, velmi úsporný",
+        "transparency": "Formát průhlednost podporuje",
+        "compatibility": "Zařízení Apple; jinde často potřeba další software",
+        "bestFor": "Ukládání fotek v iPhonu"
+      },
+      {
+        "formatName": "PNG (převedený)",
+        "compression": "Bezeztrátová (DEFLATE)",
+        "transparency": "Ano (alfa kanál)",
+        "compatibility": "Otevře se téměř na každém zařízení, v aplikaci i prohlížeči",
+        "bestFor": "Úpravy, grafika, bezeztrátová pracovní kopie"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Kdy je PNG lepší volba než JPG?",
+        "answer": "PNG zvolte, když budete fotku dál upravovat, potřebujete bezeztrátovou kopii dekódovaných pixelů, nebo když nějaký program či formulář výslovně žádá PNG. Na prosté sdílení je JPG menší a stejně kompatibilní – srovnejte na stránce [HEIC na JPG](/cs/heic-to-jpg)."
+      },
+      {
+        "question": "Proč je PNG o tolik větší než HEIC?",
+        "answer": "PNG ukládá každý pixel bez ztrátové komprese, zatímco HEIC používá účinnou ztrátovou kompresi. PNG proto bývá několikanásobně větší než originál a není to chyba."
+      },
+      {
+        "question": "Je převod HEIC na PNG opravdu bezeztrátový?",
+        "answer": "PNG uloží přesně pixely dekódované z HEIC, bez další ztráty. Telefon ale HEIC při focení už ztrátově zkomprimoval, takže PNG nevrátí detaily, které tehdy zmizely."
+      },
+      {
+        "question": "Bude mít moje PNG průhledné pozadí?",
+        "answer": "Ne. V běžných fotkách z iPhonu žádné průhledné oblasti nejsou, takže volba PNG průhlednost nepřidá – jen udrží fotku bezeztrátovou."
+      },
+      {
+        "question": "Má PNG nastavení kvality?",
+        "answer": "Nemá, protože PNG je bezeztrátový a posuvník se skryje. Pokud je soubor příliš velký, zmenšete ho nastavením maximální velikosti."
+      },
+      {
+        "question": "Mohu převést mnoho souborů HEIC na PNG najednou?",
+        "answer": "Ano. Přidejte tolik souborů, kolik paměť zařízení zvládne, převeďte je a stáhněte ZIP. Protože PNG jsou velké, v telefonu se vyplatí menší dávky."
+      }
+    ]
+  },
+  "/heic-to-webp": {
+    "slug": "heic-to-webp",
+    "path": "/cs/heic-to-webp",
+    "title": "HEIC na WebP online – lehčí fotky pro weby | HEIC2",
+    "description": "Převeďte HEIC na WebP online zdarma v prohlížeči a odlehčete fotky na webech a blozích. Bez nahrávání, s hromadným převodem a nastavitelnou kvalitou.",
+    "h1": "Převod HEIC na WebP online",
+    "subheading": "Převeďte fotky z iPhonu na WebP pro rychlejší weby a blogy. Práce probíhá v prohlížeči, fotky se nenahrávají.",
+    "badge": "Pro weby",
+    "defaultFormat": "webp",
+    "keywords": [
+      "heic na webp",
+      "převést heic na webp",
+      "heic to webp",
+      "heic webp online",
+      "fotka iphone webp"
+    ],
+    "features": [
+      "Menší soubory než JPG pro web",
+      "Nastavitelná kvalita a maximální velikost",
+      "Funguje v Chromu, Edge i Firefoxu",
+      "Hromadný převod a stažení ZIP"
+    ],
+    "tableData": [
+      {
+        "formatName": "JPG",
+        "compression": "Ztrátová",
+        "transparency": "Ne",
+        "compatibility": "Prakticky univerzální",
+        "bestFor": "Sdílení kamkoli"
+      },
+      {
+        "formatName": "WebP",
+        "compression": "Ztrátová (tento nástroj ukládá ztrátově)",
+        "transparency": "Ano",
+        "compatibility": "Moderní prohlížeče a mnoho aplikací",
+        "bestFor": "Weby, blogy, e-shopy"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Proč převádět HEIC na WebP?",
+        "answer": "WebP vznikl pro web. Podle Googlu jsou obrázky WebP při stejné kvalitě asi o 25–34 % menší než srovnatelné JPEG, což pomáhá stránkám načítat se rychleji."
+      },
+      {
+        "question": "Které prohlížeče umějí WebP uložit?",
+        "answer": "Chrome, Edge a Firefox WebP kódovat umějí. Některé prohlížeče, zejména Safari, to možná neumějí. Pokud to váš prohlížeč neumí, nástroj to oznámí, místo aby vytvořil špatně pojmenovaný soubor – vyměňte prohlížeč, nebo zvolte JPG či PNG."
+      },
+      {
+        "question": "Otevře se WebP všude?",
+        "answer": "Všechny současné hlavní prohlížeče WebP zobrazí. Některé starší aplikace, e-mailové programy, tiskové služby a editory zatím ne, takže si nechte kopii v JPG, pokud soubor musí fungovat všude."
+      },
+      {
+        "question": "Jaká kvalita WebP se hodí na web?",
+        "answer": "75–85 % je obvyklé rozmezí pro webové fotky a maximální velikost 1600–2048 px na delší straně stačí většině rozvržení."
+      },
+      {
+        "question": "Je výstup ztrátový, nebo bezeztrátový WebP?",
+        "answer": "Ztrátový, podle posuvníku kvality. Potřebujete-li bezeztrátovou kopii, zvolte [PNG](/cs/heic-to-png)."
+      },
+      {
+        "question": "Pomůže WebP SEO?",
+        "answer": "Menší obrázky mohou zrychlit načítání stránek a rychlost stránky je jeden ze signálů, které Google sleduje. Samotná velikost obrázku stránku v hledání neposune, ale odstraní častý výkonnostní problém."
+      }
+    ]
+  },
+  "/batch-heic-converter": {
+    "slug": "batch-heic-converter",
+    "path": "/cs/batch-heic-converter",
+    "title": "Hromadný převodník HEIC online – mnoho fotek | HEIC2",
+    "description": "Převeďte mnoho fotek HEIC najednou online na JPG, PNG, WebP nebo PDF. Vše běží v prohlížeči a výsledky stáhnete jako jeden ZIP.",
+    "h1": "Hromadný převodník HEIC online",
+    "subheading": "Přidejte celou složku fotek z iPhonu, převeďte je společně a stáhněte jeden ZIP. Soubory zůstávají ve vašem zařízení.",
+    "badge": "Dávka a ZIP",
+    "defaultFormat": "jpeg",
+    "keywords": [
+      "hromadný převodník heic",
+      "převést mnoho heic",
+      "heic jpg dávka",
+      "batch heic converter",
+      "heic zip"
+    ],
+    "features": [
+      "Přidání mnoha souborů najednou",
+      "Vlastní stav pro každý soubor; jedna chyba ostatní nezastaví",
+      "Všechny výsledky v jednom stažení ZIP",
+      "Stejný formát, kvalita i velikost pro celou dávku"
+    ],
+    "tableData": [
+      {
+        "formatName": "JPG",
+        "compression": "Ztrátová (kvalita 50–100 %)",
+        "transparency": "Ne",
+        "compatibility": "Otevře se téměř na každém zařízení, v aplikaci i tiskárně",
+        "bestFor": "Sdílení, e-mail, sociální sítě, tisk"
+      },
+      {
+        "formatName": "PNG",
+        "compression": "Bezeztrátová",
+        "transparency": "Ano",
+        "compatibility": "Otevře se téměř na každém zařízení a v aplikaci",
+        "bestFor": "Úpravy, grafika, bezeztrátová kopie"
+      },
+      {
+        "formatName": "WebP",
+        "compression": "Ztrátová (kvalita 50–100 %)",
+        "transparency": "Ano",
+        "compatibility": "Moderní prohlížeče a mnoho aplikací",
+        "bestFor": "Weby a blogy"
+      },
+      {
+        "formatName": "PDF",
+        "compression": "Obrázek JPEG na stránce PDF",
+        "transparency": "Ne",
+        "compatibility": "Jakákoli čtečka PDF",
+        "bestFor": "Dokumenty, formuláře, tisk"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Kolik fotek HEIC mohu převést najednou?",
+        "answer": "HEIC2 počet neomezuje. Skutečným limitem je paměť zařízení: notebook nebo stolní počítač zvládne velké dávky, v telefonu je příjemnějších 20–50 fotek najednou. Pokud se karta zpomalí nebo znovu načte, převádějte méně najednou."
+      },
+      {
+        "question": "Převádějí se fotky souběžně?",
+        "answer": "Ne, jedna po druhé ve frontě. Převod jediné fotky spotřebuje hodně paměti, takže fronta drží prohlížeč stabilní. Každý soubor ukazuje svůj stav a selhání jednoho ostatní nezastaví."
+      },
+      {
+        "question": "Jak vyberu celou složku?",
+        "answer": "Klikněte na Vybrat soubory, otevřete složku, stiskněte Ctrl+A (na Macu ⌘+A) pro výběr všeho a potvrďte. Skupinu vybraných souborů můžete také přetáhnout do pole."
+      },
+      {
+        "question": "Jak stáhnu všechny převedené fotky?",
+        "answer": "Tlačítkem Stáhnout vše (ZIP). ZIP obsahuje každý převedený soubor s původním základním názvem a novou příponou. Mají-li dvě fotky stejný název, ke druhé se přidá (2), aby se nic nepřepsalo."
+      },
+      {
+        "question": "Mohu dávku spojit do jednoho PDF?",
+        "answer": "Ano. Zvolte jako formát PDF a zapněte možnost spojit všechny fotky do jednoho PDF. Stránky následují pořadí seznamu."
+      },
+      {
+        "question": "Jak bude velká dávka hotová rychleji?",
+        "answer": "Nastavte maximální velikost, například 2048 px. Menší fotky se kódují rychleji a stahování je lehčí. Zavřete ostatní náročné karty a v telefonu nechte během dávky svítit displej."
+      },
+      {
+        "question": "Zachovají se při hromadném převodu poloha a údaje o fotoaparátu?",
+        "answer": "Ne. Každá fotka se v prohlížeči znovu zakóduje, takže poloha GPS ani model fotoaparátu se do žádného výstupu nedostanou."
       }
     ]
   }

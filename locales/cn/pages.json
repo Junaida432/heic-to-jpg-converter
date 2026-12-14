@@ -2,189 +2,378 @@
   "/": {
     "slug": "",
     "path": "/cn",
-    "title": "HEIC 转 JPG、PNG 与 WebP 在线转换器 – 100% 免费本地隐私 | HEIC2",
-    "description": "极速将 iPhone HEIC/HEIF 照片在浏览器内转换为 JPG、PNG 和 WebP。支持批量转换、画质调节与 ZIP 打包下载，零服务器上传，保护隐私。",
-    "h1": "秒速将 HEIC 照片转换为 JPG、PNG 或 WebP",
-    "subheading": "将苹果 iPhone 照片拖放至下方。所有图片均通过 WebAssembly 在浏览器本地转换，无需上传至任何云端服务器，保护个人隐私。",
-    "badge": "极速、免费且 100% 浏览器本地私密转换",
+    "title": "HEIC 在线转换器 – 转 JPG、PNG、WebP 与 PDF | HEIC2",
+    "description": "在浏览器里把 iPhone 的 HEIC 照片在线转成 JPG、PNG、WebP 或 PDF，照片不上传。支持批量转换、调整画质和尺寸，打包 ZIP 下载，免费免注册。",
+    "h1": "在线把 HEIC 照片转成 JPG、PNG、WebP 或 PDF",
+    "subheading": "把 iPhone 照片拖到下面就行。转换在您自己的设备上完成，不上传、不加水印，也不用注册账号。",
+    "badge": "浏览器本地转换",
     "defaultFormat": "jpeg",
     "keywords": [
+      "heic在线转换",
       "heic转jpg",
       "heic转png",
       "heic转webp",
-      "heic在线转换",
+      "heic转pdf",
       "苹果照片格式转换"
     ],
     "features": [
-      "100% 本地隐私保障（照片绝不离开您的手机或电脑）",
-      "多线程并行批量快速处理",
-      "一键将所有转换好的图片打包为单个 ZIP 文件下载",
-      "支持 50% 至 100% 自定义画质与压缩率调节",
-      "广泛兼容 Windows、安卓设备以及各大网络平台"
+      "在您的设备上转换，照片不上传",
+      "可输出 JPG、PNG、WebP 和 PDF",
+      "批量转换，一次下载 ZIP 压缩包",
+      "画质和最大边长都能调"
     ],
     "tableData": [
       {
-        "formatName": "JPG / JPEG",
-        "compression": "有损压缩（50%-100% 可调）",
+        "formatName": "JPG",
+        "compression": "有损压缩（画质 50–100）",
         "transparency": "不支持",
-        "compatibility": "99.9%（所有系统、手机与打印机）",
-        "bestFor": "日常拍摄照片、社交媒体分享、常规备份"
+        "compatibility": "几乎所有设备、应用和打印机都能打开",
+        "bestFor": "分享、邮件、社交平台、打印"
       },
       {
         "formatName": "PNG",
-        "compression": "高保真无损压缩",
-        "transparency": "完美支持（透明 Alpha 通道）",
-        "compatibility": "99%（各大主流桌面与移动平台）",
-        "bestFor": "截图、设计图稿、带有透明背景的素材"
+        "compression": "无损压缩",
+        "transparency": "支持",
+        "compatibility": "几乎所有设备和应用都能打开",
+        "bestFor": "修图、设计、留一份无损副本"
       },
       {
         "formatName": "WebP",
-        "compression": "现代下一代网页格式（有损/无损）",
+        "compression": "有损压缩（画质 50–100）",
         "transparency": "支持",
-        "compatibility": "97%（现代主流浏览器及移动端）",
-        "bestFor": "网站搭建、博客图片加速、极致节省存储空间"
+        "compatibility": "现代浏览器和不少应用",
+        "bestFor": "网站和博客配图"
+      },
+      {
+        "formatName": "PDF",
+        "compression": "PDF 页面内嵌 JPEG 图片",
+        "transparency": "不支持",
+        "compatibility": "任何 PDF 阅读器",
+        "bestFor": "文档、表单、打印"
       }
     ],
     "faqs": [
       {
-        "question": "为什么 iPhone 拍摄的照片格式是 HEIC？",
-        "answer": "从 iOS 11 开始，苹果采用了基于 HEVC 编码的 HEIC（高效图像容器）格式。相比传统 JPG，它能在保持 16 位高色深画质的同时将文件体积缩小近 50%。但许多 Windows 电脑、旧款安卓机和网站无法直接打开 HEIC，因此需要转换为 JPG 或 PNG。"
+        "question": "HEIC 是什么文件？",
+        "answer": "HEIC 是 iPhone 和 iPad 自 iOS 11 起默认使用的照片格式，属于 HEIF 容器，内部用 HEVC 编码压缩。同样观感下文件比 JPG 小，但不少 Windows 电脑、安卓手机、网站和打印店打不开，需要先转换。"
       },
       {
-        "question": "转换过程中我的照片会上传到你们的服务器吗？",
-        "answer": "绝对不会！与传统的云端转换网站不同，HEIC2 Tools 的解码与重编码完全在您的浏览器本地执行。照片数据绝不经过任何外部服务器，真正实现 100% 本地私密与安全。"
+        "question": "照片会上传到服务器吗？",
+        "answer": "不会。解码和重新编码都在您的浏览器里通过 WebAssembly 完成。想亲眼确认的话，打开浏览器开发者工具的“网络（Network）”面板再转换一张照片，您不会看到照片被发出去。"
       },
       {
-        "question": "可以一次性批量转换几十甚至上百张照片吗？",
-        "answer": "当然可以！您可以一次性选中或拖入几十张照片，我们的多核处理引擎会并行转换，并支持一键下载全部转换完成的 ZIP 压缩包。"
+        "question": "该转成哪种格式？",
+        "answer": "拿不准就选 JPG，哪里都能打开。还要继续修图选 PNG；要发到网站或博客选 WebP；对方要文档或需要打印成文件时选 PDF。"
       },
       {
-        "question": "什么是 HEIC 文件？",
-        "answer": "HEIC 是苹果从 iOS 11 起默认使用的图片格式，采用 HEVC 编码，在相近画质下文件比 JPG 更小，但兼容性不如 JPG。"
+        "question": "转换需要安装软件吗？",
+        "answer": "不用。打开页面、拖入照片、选好格式就能转，Chrome、Edge、Firefox 和 Safari 等现代浏览器都可以。"
       },
       {
-        "question": "转换后的文件会保留位置和拍摄信息吗？",
-        "answer": "不会。照片在浏览器中重新绘制并编码，GPS 位置和相机型号等元数据不会保留。"
+        "question": "张数或文件大小有限制吗？",
+        "answer": "我们没有设上限，真正的限制是设备内存。电脑处理大批量通常没问题，手机上建议分批来；标签页卡住或重载时，减少一次转换的张数，或把最大边长调小。"
       },
       {
-        "question": "可以一次转换多少张？",
-        "answer": "我们不设限制，实际取决于设备内存。电脑可处理大批量，手机建议每次 20–50 张；内存不足时请减少数量或缩小最大边长。"
+        "question": "转换后还保留定位和拍摄信息吗？",
+        "answer": "不保留。照片在浏览器里被重新绘制、重新编码，GPS 位置、相机型号等元数据不会带过去。这对隐私是好事；如果需要这些信息，请留好原始 HEIC。"
+      },
+      {
+        "question": "实况照片（Live Photo）会怎样？",
+        "answer": "只转换其中的静态画面，附带的那段短视频不会出现在 JPG、PNG、WebP 或 PDF 里。"
+      },
+      {
+        "question": "为什么 iPhone 要存 HEIC？",
+        "answer": "苹果从 iOS 11 开始支持 HEIF/HEVC，因为在观感相近时比 JPEG 更省空间。想改回 JPG，可在“设置 > 相机 > 格式”里选“兼容性最佳”，之后拍的照片就是 JPEG 了；已经拍好的仍是 HEIC，可以在这里转。"
       }
     ]
   },
   "/heic-to-jpg": {
     "slug": "heic-to-jpg",
     "path": "/cn/heic-to-jpg",
-    "title": "HEIC 转 JPG 在线免费转换 – 快速批量转换 iPhone 照片 | HEIC2",
-    "description": "轻松在线将苹果 HEIC 照片转换为通用 JPG 格式。本地极速批量转换，自由调节 JPEG 压缩画质，无文件大小限制且零数据上传。",
-    "h1": "HEIC 转 JPG 在线免费转换",
-    "subheading": "将苹果 iPhone 的 HEIC 照片瞬间转换为全球通用的 JPG 格式。享受无损级画质与疾速的本地批量转换体验。",
-    "badge": "最受欢迎 • 全平台通用 JPG 格式",
+    "title": "HEIC 转 JPG 在线转换器 – 免费批量转换免上传 | HEIC2",
+    "description": "在线免费把 HEIC 转成 JPG，全程在浏览器里完成，照片不上传。支持批量转换、调整画质与尺寸，转换完打包成 ZIP 一次下载，文件名保留原名只换扩展名。",
+    "h1": "HEIC 转 JPG 在线转换器",
+    "subheading": "把 iPhone 的 HEIC 照片变成 Windows、安卓、网站和打印机都能打开的 JPG。转换在您的设备上进行，不上传。",
+    "badge": "最常用",
     "defaultFormat": "jpeg",
     "keywords": [
       "heic转jpg",
+      "heic转jpeg",
       "iphone照片转jpg",
-      "苹果heic转换器",
-      "在线批量heic转jpg"
+      "在线批量heic转jpg",
+      "heic to jpg"
     ],
     "features": [
-      "完美兼容 Windows 照片查看器、安卓及各类智能电视",
-      "灵活的有损画质调节控制，在清晰度与文件体积间取得最佳平衡",
-      "支持并行批量转换并一键打包为 ZIP 下载",
-      "无需安装任何 App，无文件大小限制，免注册使用"
+      "输出的 JPG 几乎哪里都能打开",
+      "画质 50–100 可调，默认 92%",
+      "可设最大边长，让文件更小",
+      "批量转换并打包 ZIP 下载"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC（您的照片）",
+        "compression": "HEVC 编码，体积小",
+        "transparency": "格式本身支持",
+        "compatibility": "苹果设备；其他系统常需额外软件",
+        "bestFor": "在 iPhone 上存照片"
+      },
+      {
+        "formatName": "JPG（转换后）",
+        "compression": "有损压缩（画质 50–100）",
+        "transparency": "不支持",
+        "compatibility": "几乎所有设备、应用和打印机都能打开",
+        "bestFor": "分享、邮件、上传网站、打印"
+      }
     ],
     "faqs": [
       {
-        "question": "转换为 JPG 会损失照片画质吗？",
-        "answer": "默认情况下，我们将输出画质设定为 92%，肉眼几乎无法察觉任何画质衰减。如果您追求极致清晰度，可以拖动滑块至 100% 进行高画质导出。"
+        "question": "不装软件怎么把 HEIC 转成 JPG？",
+        "answer": "用 Chrome、Edge、Firefox 或 Safari 打开本页，把 .heic 或 .heif 文件拖进框里，格式选 JPG，点转换后逐张下载或打包 ZIP。全程不用安装任何东西。"
       },
       {
-        "question": "转换后的 JPG 可以在 Windows 电脑和安卓手机上打开吗？",
-        "answer": "完全可以！JPG 是目前全球兼容性最广泛的图片格式，几乎所有操作系统、社交软件和打印设备均原生支持。"
+        "question": "JPG 画质设多少合适？",
+        "answer": "默认 92% 对日常使用足够均衡。发邮件、微信传图可以降到 85% 左右；只有打算之后再修图时才值得拉到最高档，那样文件会大很多，肉眼差别却很小。"
+      },
+      {
+        "question": "转出来的 JPG 会比 HEIC 大吗？",
+        "answer": "通常会。HEIC 的压缩效率比 JPG 高，观感相近时 JPG 往往明显更大。在意体积的话，稍微降一点画质，或设置最大边长。"
+      },
+      {
+        "question": "JPG 和 JPEG 是一回事吗？",
+        "answer": "是同一种格式。三个字母的扩展名是早期系统限制长度留下的习惯，本工具保存为 .jpg，各类应用都认。"
+      },
+      {
+        "question": "转换后定位信息还在吗？",
+        "answer": "不在。GPS 位置、拍摄设备等元数据不会带进 JPG。需要保留这些信息的话，请同时留存原始 HEIC 文件。"
+      },
+      {
+        "question": "实况照片转 JPG 会保留动态效果吗？",
+        "answer": "不会，只保存静态的那一帧，短视频部分不会包含在 JPG 里。"
+      },
+      {
+        "question": "怎么确认照片没有被上传？",
+        "answer": "打开浏览器开发者工具，切到“网络（Network）”面板，再转换一张照片：您不会看到照片数据被发送。转换用的解码器是在您打开页面后才加载到浏览器里的。"
       }
     ]
   },
   "/heic-to-png": {
     "slug": "heic-to-png",
     "path": "/cn/heic-to-png",
-    "title": "HEIC 转 PNG 在线无损转换 – 支持透明通道高保真导出 | HEIC2",
-    "description": "在线将 HEIC 照片转换为无损 PNG 格式。保留完整图像细节与透明通道，100% 浏览器本地私密转换，设计师与摄影爱好者的理想工具。",
-    "h1": "HEIC 转 PNG 在线无损转换",
-    "subheading": "将苹果 HEIC 照片转换为清晰细腻的高保真 PNG 图像。全面支持透明背景，适用于图形设计、二次修图与高标准档案保存。",
-    "badge": "无损画质 • 透明通道支持",
+    "title": "HEIC 转 PNG 在线转换器 – 无损批量转换免上传 | HEIC2",
+    "description": "在线免费把 HEIC 转成无损 PNG，照片不上传。适合修图和设计软件继续加工，支持批量转换，转换完打包成 ZIP 一次下载，文件名保留原名只换扩展名。",
+    "h1": "HEIC 转 PNG 在线转换器",
+    "subheading": "把 iPhone 的 HEIC 照片存成无损 PNG，方便在修图和设计工具里继续加工。转换在浏览器里完成，不上传。",
+    "badge": "无损输出",
     "defaultFormat": "png",
     "keywords": [
       "heic转png",
       "heic无损转换",
       "苹果照片转png",
-      "heic透明背景"
+      "heic to png",
+      "批量heic转png"
     ],
     "features": [
-      "100% 像素级无损输出，绝不模糊",
-      "原生支持 Alpha 透明通道",
-      "适用于 Photoshop、Figma 等专业设计软件直接编辑",
-      "零云端上传，完全保护商业素材机密"
+      "无损 PNG 输出，不需要调画质",
+      "Photoshop、Figma、Canva 等都能直接打开",
+      "可设最大边长控制文件体积",
+      "批量转换并打包 ZIP 下载"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC（您的照片）",
+        "compression": "HEVC 编码，体积小",
+        "transparency": "格式本身支持",
+        "compatibility": "苹果设备；其他系统常需额外软件",
+        "bestFor": "在 iPhone 上存照片"
+      },
+      {
+        "formatName": "PNG（转换后）",
+        "compression": "无损压缩（DEFLATE）",
+        "transparency": "支持（Alpha 通道）",
+        "compatibility": "几乎所有设备、应用和浏览器都能打开",
+        "bestFor": "修图、设计、留无损工作副本"
+      }
     ],
     "faqs": [
       {
-        "question": "为什么要将 HEIC 转换为 PNG 而不是 JPG？",
-        "answer": "PNG 属于完全无损的压缩格式，不仅不会丢失任何像素细节，还支持透明通道，非常适合需要后期修图、设计合成或文字截图等场景。"
+        "question": "什么时候选 PNG 而不是 JPG？",
+        "answer": "还要继续修图、需要一份像素不打折的副本，或设计流程明确要求 PNG 时选它。只是发给别人看的话，JPG 更小，兼容性也不差。"
+      },
+      {
+        "question": "为什么 PNG 比 HEIC 大这么多？",
+        "answer": "PNG 是无损存储，每个像素都完整保留；HEIC 用的是高效的有损压缩。一张照片存成 PNG，体积常常是 HEIC 或 JPG 的好几倍。"
+      },
+      {
+        "question": "HEIC 转 PNG 真的无损吗？",
+        "answer": "PNG 会原样保存从 HEIC 解码出来的像素，不再有额外损失。但 HEIC 本身在拍摄时已经压缩过，PNG 没法把当时丢掉的细节找回来。"
+      },
+      {
+        "question": "转出的 PNG 会有透明背景吗？",
+        "answer": "普通 iPhone 照片本身没有透明区域，选 PNG 不会凭空变出透明背景，它只是无损保存画面。"
+      },
+      {
+        "question": "PNG 有画质设置吗？",
+        "answer": "没有。PNG 是无损格式，所以画质滑杆会隐藏。想减小体积，可以用“最大边长”把照片缩小。"
+      },
+      {
+        "question": "定位和拍摄信息会保留吗？",
+        "answer": "不会，GPS 位置和相机型号等元数据不带入 PNG。实况照片也只转换静态画面，短视频不包含在内。"
+      },
+      {
+        "question": "能一次转很多张吗？",
+        "answer": "可以，把文件加进来一起转，再打包 ZIP 下载。PNG 文件偏大，在手机上建议分小批处理，避免内存吃紧。"
       }
     ]
   },
   "/heic-to-webp": {
     "slug": "heic-to-webp",
     "path": "/cn/heic-to-webp",
-    "title": "HEIC 转 WebP 在线转换 – 现代轻量级下一代网页图片格式 | HEIC2",
-    "description": "将 iPhone HEIC 照片转换为现代高效的 WebP 格式。相比 JPG 节省高达 35% 体积，加载极速，完美提升网站打开速度与 SEO 评分。",
-    "h1": "HEIC 转 WebP 在线转换",
-    "subheading": "把 iPhone HEIC 照片转换为轻巧高效的现代 WebP 图片。显著提升网页加载速度，大幅降低带宽消耗，同时保持出色视觉画质。",
-    "badge": "下一代网页标准 • 极致小体积",
+    "title": "HEIC 转 WebP 在线转换器 – 让网站图片体积更小 | HEIC2",
+    "description": "在线免费把 HEIC 转成 WebP，在浏览器里完成转换，给网站和博客配图减负。照片不上传，支持批量转换和画质、尺寸调整，文件名保留原名只换扩展名。",
+    "h1": "HEIC 转 WebP 在线转换器",
+    "subheading": "把 iPhone 的 HEIC 照片转成 WebP，让网站和博客加载更快。转换在您的浏览器里进行，不上传。",
+    "badge": "适合网站配图",
     "defaultFormat": "webp",
     "keywords": [
       "heic转webp",
       "在线heic转webp",
       "webp转换器",
-      "网站图片优化"
+      "网站图片优化",
+      "heic to webp"
     ],
     "features": [
-      "比普通 JPG 文件平均缩小 25% - 35% 存储体积",
-      "Google 官方推荐用于加速网页性能与 SEO 得分",
-      "所有现代浏览器（Chrome、Safari、Edge、Firefox）均原生支持",
-      "支持批量并行输出，适合站长与开发者"
+      "比 JPG 文件更小，适合网页",
+      "画质和最大边长都可调",
+      "Chrome、Edge、Firefox 可用",
+      "批量转换并打包 ZIP 下载"
+    ],
+    "tableData": [
+      {
+        "formatName": "JPG",
+        "compression": "有损压缩",
+        "transparency": "不支持",
+        "compatibility": "通用性最强",
+        "bestFor": "随处分享"
+      },
+      {
+        "formatName": "WebP（转换后）",
+        "compression": "有损压缩（本工具保存有损）",
+        "transparency": "支持",
+        "compatibility": "现代浏览器和不少应用",
+        "bestFor": "网站、博客、网店配图"
+      }
     ],
     "faqs": [
       {
-        "question": "什么是 WebP 格式？它有什么优势？",
-        "answer": "WebP 是 Google 开发的一种专为互联网优化的现代图像格式。在相同的视觉质量下，WebP 的文件体积比传统 JPG 小 25% 至 34%，大幅加快网页加载时间。"
+        "question": "为什么把 HEIC 转成 WebP？",
+        "answer": "WebP 是为网页设计的格式。据 Google 的数据，观感相近时 WebP 比 JPEG 小约 25–34%，页面加载能快一截。"
+      },
+      {
+        "question": "哪些浏览器能保存 WebP？",
+        "answer": "Chrome、Edge 和 Firefox 可以编码 WebP；Safari 等部分浏览器可能不行。如果当前浏览器不支持，转换器会明确提示，而不是给您一个名不副实的文件——换个浏览器，或改选 JPG、PNG 即可。"
+      },
+      {
+        "question": "WebP 哪里都能打开吗？",
+        "answer": "主流现代浏览器都能显示。但一些老应用、邮件客户端、打印服务和修图软件还打不开；文件必须处处通用时，建议同时留一份 JPG。"
+      },
+      {
+        "question": "网站配图画质设多少？",
+        "answer": "75–85% 是常见的网页照片区间，长边最大 1600–2048 像素对多数版式已经足够，再大只是白占带宽。"
+      },
+      {
+        "question": "这是有损还是无损 WebP？",
+        "answer": "有损，使用画质滑杆控制。需要无损副本时请改选 PNG。"
+      },
+      {
+        "question": "元数据和实况照片怎么处理？",
+        "answer": "GPS 位置、相机型号等元数据不会带入 WebP；实况照片只转换静态画面。"
+      },
+      {
+        "question": "WebP 对 SEO 有帮助吗？",
+        "answer": "图片更小能让页面加载更快，加载速度是 Google 参考的信号之一。光靠图片体积不会让页面排名靠前，但它能去掉一个常见的性能短板。"
       }
     ]
   },
   "/batch-heic-converter": {
     "slug": "batch-heic-converter",
     "path": "/cn/batch-heic-converter",
-    "title": "批量 HEIC 转换器 – 一次性批量转换数十张 iPhone 照片 | HEIC2",
-    "description": "在浏览器中同时转换多张 HEIC 照片。快速多线程批量转为 JPG、PNG 或 WebP，一键秒下 ZIP 压缩包，完全免费且零云端上传。",
-    "h1": "批量 HEIC 照片转换器",
-    "subheading": "一次性导入大量苹果 iPhone 照片进行批量极速转换。本地硬件并行加速，转换完毕后可一键下载打包的 ZIP 压缩文件。",
-    "badge": "大容量并行处理 • 一键 ZIP 导出",
+    "title": "批量 HEIC 在线转换器 – 一次转换多张 iPhone 照片 | HEIC2",
+    "description": "一次添加多张 HEIC 照片，批量转成 JPG、PNG、WebP 或 PDF，全程在浏览器里完成、不上传。转换完打包成一个 ZIP 下载，文件名保留原名只换扩展名。",
+    "h1": "批量 HEIC 在线转换器",
+    "subheading": "把一整个文件夹的 iPhone 照片加进来，一起转换，再下载一个 ZIP。文件始终留在您的设备上。",
+    "badge": "批量与 ZIP",
     "defaultFormat": "jpeg",
     "keywords": [
       "批量heic转换器",
       "多张heic转jpg",
       "iphone相册批量转换",
-      "heic压缩包打包下载"
+      "heic打包下载",
+      "batch heic converter"
     ],
     "features": [
-      "支持一次性拖入整个文件夹或数十张照片",
-      "浏览器多线程并行处理，速度飞快",
-      "一键生成并下载 ZIP 压缩归档文件",
-      "完全在本地完成，不消耗手机网络流量与流量费"
+      "一次添加多张照片",
+      "逐张显示进度，一张失败不影响其余",
+      "转换结果打包成一个 ZIP 下载",
+      "整批共用同一格式、画质和尺寸设置"
+    ],
+    "tableData": [
+      {
+        "formatName": "JPG",
+        "compression": "有损压缩",
+        "transparency": "不支持",
+        "compatibility": "通用性最强",
+        "bestFor": "大多数批量转换"
+      },
+      {
+        "formatName": "PNG",
+        "compression": "无损压缩",
+        "transparency": "支持",
+        "compatibility": "通用性强",
+        "bestFor": "修图用（文件较大）"
+      },
+      {
+        "formatName": "WebP",
+        "compression": "有损压缩",
+        "transparency": "支持",
+        "compatibility": "现代浏览器",
+        "bestFor": "网站配图批量处理"
+      },
+      {
+        "formatName": "PDF",
+        "compression": "PDF 内嵌 JPEG",
+        "transparency": "不支持",
+        "compatibility": "任何 PDF 阅读器",
+        "bestFor": "合并成一份文档"
+      }
     ],
     "faqs": [
       {
-        "question": "批量转换是否有图片张数限制？",
-        "answer": "没有硬性张数限制！因为所有计算都在您本机的内存和 CPU 中进行，您可以随心批量转换 50 张、100 张或更多照片。"
+        "question": "一次能转多少张？",
+        "answer": "我们没有设张数上限，设备内存才是真正的限制。笔记本和台式机处理大批量通常没问题，手机上一次 20–50 张更稳妥。标签页变慢或重载时，就减少每批的张数。"
+      },
+      {
+        "question": "照片是同时转换的吗？",
+        "answer": "不是，是一张接一张排队转换。解码一张照片要占不少内存，排队能让浏览器保持稳定。每张文件都有自己的状态，一张失败也不会中断其余的。"
+      },
+      {
+        "question": "怎么选中整个文件夹？",
+        "answer": "点“选择文件”，打开文件夹后按 Ctrl+A（Mac 上是 ⌘+A）全选再确认；也可以把选中的一组文件直接拖进框里。"
+      },
+      {
+        "question": "转换完怎么一次下载？",
+        "answer": "用“全部下载（ZIP）”按钮，ZIP 里包含所有转换好的文件。如果两张照片同名，第二张会自动加上 (2)，不会互相覆盖。"
+      },
+      {
+        "question": "能把一批照片合并成一个 PDF 吗？",
+        "answer": "可以。格式选 PDF，并打开“将所有照片合并为一个 PDF”，页面顺序与列表顺序一致。"
+      },
+      {
+        "question": "大批量怎么转得快一点？",
+        "answer": "把最大边长设为 2048 像素左右，照片小了编码更快、下载也更小。再关掉其他占资源的标签页；用手机时让屏幕保持亮着直到转完。"
+      },
+      {
+        "question": "批量转换时照片会上传吗？",
+        "answer": "不会，每张都在您的浏览器里处理。可以打开开发者工具的“网络（Network）”面板验证，转换过程中没有照片被发送出去。"
       }
     ]
   },
@@ -192,10 +381,10 @@
     "slug": "privacy-policy",
     "path": "/cn/privacy-policy",
     "title": "隐私政策 – HEIC2",
-    "description": "您的照片永远不会离开您的设备。HEIC2 Tools 100% 在您的浏览器本地完成所有图像格式转换。",
+    "description": "您的照片永远不会离开您的设备。HEIC2 Tools 在您的浏览器本地完成所有图像格式转换。",
     "h1": "隐私政策",
-    "subheading": "您的照片永远不会离开您的设备。HEIC2 Tools 100% 在您的浏览器本地完成所有图像格式转换。",
-    "badge": "零上传纯本地隐私架构",
+    "subheading": "您的照片永远不会离开您的设备。HEIC2 Tools 在您的浏览器本地完成所有图像格式转换。",
+    "badge": "本地处理，不上传照片",
     "defaultFormat": "jpeg",
     "keywords": [
       "privacy policy",
@@ -203,7 +392,7 @@
       "zero upload privacy"
     ],
     "features": [
-      "100% Client-Side Processing",
+      "Client-Side Processing",
       "Zero Server Uploads",
       "No Account Required"
     ],

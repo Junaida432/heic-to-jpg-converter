@@ -1,0 +1,411 @@
+{
+  "/heic-to-jpg": [
+    {
+      "id": "why",
+      "h2": "Miért érdemes a HEIC-fényképet JPG-re alakítani",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Az iPhone HEIC formátumban menti a fényképeket, hogy helyet takarítson meg, de a mindennapok gyorsan beleütköznek ebbe: a Windowsos gép kiegészítők nélkül nem nyitja meg a fájlt, egy webes űrlap elutasítja, a nyomdai szolgáltatás pedig JPG-t kér. A JPG régi és unalmas formátum – és éppen ezért működik szinte mindenhol."
+        },
+        {
+          "t": "p",
+          "text": "Ezen az oldalon az átalakítás a böngészőjében fut, egy libheif-dekóderrel, amely csak akkor töltődik be, amikor szükség van rá. A fénykép nem kerül szerverre, így családi képeket és dokumentumokról készült fotókat is nyugodtan átalakíthat. Bizonyítékot szeretne? Nyissa meg a fejlesztői eszközök Hálózat (Network) fülét, és alakítson át egy képet – nem fog kimenő feltöltést látni."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "Így alakítsa a HEIC-et JPG-re",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Húzza a .heic vagy .heif fájlokat a mezőbe, vagy válassza ki őket az eszközéről.",
+            "A JPG előre ki van választva; szükség szerint állítsa a minőséget (alapértelmezés 92%) vagy a maximális méretet.",
+            "Kattintson az Átalakítás gombra, és kövesse minden fájl állapotát a listában.",
+            "Töltse le a képeket egyenként vagy mindet ZIP-ként."
+          ]
+        },
+        {
+          "t": "note",
+          "text": "A fájlnév megmarad, csak a kiterjesztés változik .jpg-re – az IMG_2041.HEIC-ből IMG_2041.jpg lesz."
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "Minőségbeállítás: a 92% szinte mindig elég",
+      "blocks": [
+        {
+          "t": "h3",
+          "text": "Mit csinál valójában a csúszka"
+        },
+        {
+          "t": "p",
+          "text": "A JPG veszteségesen tömörít, vagyis a finom részletek egy részét elhagyja. 92%-nál a különbség az eredetihez képest gyakorlatilag láthatatlan, a fájl mégis ésszerű méretű marad. 100%-nál a fájl látható nyereség nélkül jelentősen megnő, 80% alatt pedig az égen és a bőrön megjelennek a tömörítés nyomai."
+        },
+        {
+          "t": "table",
+          "caption": "Minőségválasztás felhasználás szerint",
+          "head": [
+            "Felhasználás",
+            "Minőség",
+            "Megjegyzés"
+          ],
+          "rows": [
+            [
+              "E-mail és üzenetek",
+              "85%",
+              "Kis fájl, elegendő élesség"
+            ],
+            [
+              "Megosztás és nyomtatás",
+              "92% (alapértelmezés)",
+              "Jó egyensúly"
+            ],
+            [
+              "További szerkesztés",
+              "95–100%",
+              "Nagy fájl; fontolja meg a PNG-t"
+            ]
+          ]
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Ha sokat szerkeszti majd a képet, a [PNG](/hu/heic-to-png) veszteségmentesen őrzi a pixeleket.",
+            "A 2048 px maximális méret gyakran jobban könnyíti a fájlt, mint a minőség csökkentése.",
+            "A GPS-helyzet és a kamera adatai nem kerülnek át a JPG-be."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Ha az átalakítás nem sikerül",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Próbáljon ki egy friss Chrome-ot, Edge-et vagy Firefoxot; egy nagyon régi böngészőből hiányozhat a szükséges támogatás.",
+            "Alakítson át kevesebb képet egyszerre, vagy csökkentse a maximális méretet – telefonon a memória a leggyakoribb oka az összeomlásnak.",
+            "Ellenőrizze, hogy a fájl valóban HEIC-e, és nem például átnevezett JPG vagy félbemaradt másolat."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Könnyebb képekre van szüksége weboldalhoz? Próbálja ki a [HEIC WebP-re](/hu/heic-to-webp) átalakítót. Minden formátum megtalálható a [főoldalon](/hu)."
+        }
+      ]
+    }
+  ],
+  "/heic-to-png": [
+    {
+      "id": "why",
+      "h2": "Mikor jó választás a PNG egy HEIC-fényképhez",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A PNG nem mindennapi megosztóformátum – munkamásolat. Ha a kép Photoshopba, Figmába vagy Canvába megy, vagy további veszteséges tömörítés nélkül szeretné archiválni a dekódolt pixeleket, a PNG a helyes kiterjesztés. Cserébe a fájl gyakran többszöröse a HEIC-nek."
+        },
+        {
+          "t": "p",
+          "text": "Az átalakítás a böngészőjében történik: a libheif dekódolja a HEIC-et, a böngésző pedig PNG-ként menti a pixeleket. A fénykép sehová sem kerül elküldésre, amit átalakítás közben a fejlesztői eszközök Hálózat fülén ellenőrizhet."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "Így alakítsa a HEIC-et PNG-re",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Húzza a .heic vagy .heif fájlokat a mezőbe, vagy válassza ki őket az eszközéről.",
+            "A PNG előre ki van választva. Minőségcsúszka nincs, mert a PNG veszteségmentes.",
+            "Állítson be maximális méretet, ha a fájlok túl nagyra sikerülnek.",
+            "Kattintson az Átalakítás gombra, és töltse le az eredményeket egyenként vagy ZIP-ként."
+          ]
+        },
+        {
+          "t": "note",
+          "text": "A Live Photóból csak az állókép kerül a PNG-be; a mozgó rész kimarad."
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "Veszteségmentes – de mit jelent ez a gyakorlatban",
+      "blocks": [
+        {
+          "t": "h3",
+          "text": "A PNG nem hozza vissza, ami elveszett"
+        },
+        {
+          "t": "p",
+          "text": "A telefon a képet már fényképezéskor veszteségesen tömörítette HEIC formátumba. A PNG pontosan azt menti el, ami a HEIC-ből dekódolódik, de nem találja ki újra a részleteket, amelyek már nincsenek ott. A PNG tehát az eredeti lehető legjobb másolata, nem jobb magánál az eredetinél."
+        },
+        {
+          "t": "table",
+          "caption": "PNG vagy JPG?",
+          "head": [
+            "",
+            "PNG",
+            "JPG"
+          ],
+          "rows": [
+            [
+              "Tömörítés",
+              "Veszteségmentes",
+              "Veszteséges (50–100%)"
+            ],
+            [
+              "Fájlméret",
+              "Gyakran többszörös",
+              "Ésszerű"
+            ],
+            [
+              "Mire jó",
+              "Szerkesztés és grafika",
+              "Megosztás és nyomtatás"
+            ]
+          ]
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Átlátszóság nem keletkezik a semmiből: egy szokásos iPhone-fényképen nincsenek átlátszó területek.",
+            "Ebben az eszközben a maximális méret az egyetlen módja a PNG csökkentésének.",
+            "Az olyan metaadatok, mint a GPS-helyzet, a PNG-kimenetbe sem kerülnek át."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Ha a PNG-átalakítás akadozik",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "A nagy PNG sok memóriát fogyaszt: telefonon egyszerre csak néhány képet alakítson át.",
+            "Ha lassú a letöltés, általában a fájlméretről van szó – próbálja ki a 2048 px maximális méretet.",
+            "Ellenőrizze, hogy a forrásfájl valódi HEIC-e, és nem részleges másolat."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Ha a PNG túl nagy lett a megosztáshoz, a [JPG-átalakító](/hu/heic-to-jpg) könnyebb változatot készít. További formátumok a [főoldalon](/hu) találhatók."
+        }
+      ]
+    }
+  ],
+  "/heic-to-webp": [
+    {
+      "id": "why",
+      "h2": "Miért illik a WebP a weboldalak képeihez",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Egy iPhone-fénykép úgy, ahogy van, weboldalhoz általában rossz formátumú és túl nagy is. A WebP a Google formátuma, amely a képet jellemzően jóval kisebb fájlba tömöríti, mint a JPG, azonos látható minőség mellett – és minden jelenlegi fő böngésző meg tudja jeleníteni."
+        },
+        {
+          "t": "p",
+          "text": "Ebben az eszközben a WebP a böngészőjében kódolódik, és a fénykép nem kerül szerverre. Ez hasznos például ügyfélképek feldolgozásakor. A fejlesztői eszközök Hálózat (Network) füle megmutatja, hogy a fájl sehová sem indul el."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "Így alakítsa a HEIC-et WebP-re",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Húzza a .heic vagy .heif fájlokat a mezőbe, vagy válassza ki őket az eszközéről.",
+            "A WebP előre ki van választva; állítsa be a minőséget, például 80%-ra, és a maximális méretet az oldal elrendezése szerint.",
+            "Kattintson az Átalakítás gombra, és ellenőrizze az eredmények méretét a listában.",
+            "Töltse le a képeket egyenként vagy mindet ZIP-ként, és töltse fel őket az oldalára."
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Ha a böngészője nem tud WebP-t menteni (ez Safariban előfordulhat), az eszköz jelzi – használjon ilyenkor Chrome-ot, Edge-et vagy Firefoxot."
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "Minőség és méret webes használatra",
+      "blocks": [
+        {
+          "t": "h3",
+          "text": "Jó kiindulópont a legtöbb weboldalhoz"
+        },
+        {
+          "t": "p",
+          "text": "A 75–85%-os minőség és a hosszabb oldalon 1600–2048 px maximális méret a legtöbb blog- és termékképhez elég. A kis előnézeti képeket érdemes külön, kisebb méretben átalakítani, ahelyett hogy a böngésző kicsinyítene egy nagy képet."
+        },
+        {
+          "t": "table",
+          "caption": "Példaértékek felhasználás szerint",
+          "head": [
+            "Felhasználás",
+            "Minőség",
+            "Maximális méret"
+          ],
+          "rows": [
+            [
+              "Blogkép",
+              "80%",
+              "1600 px"
+            ],
+            [
+              "Termékkép webáruházba",
+              "85%",
+              "2048 px"
+            ],
+            [
+              "Kis előnézet",
+              "75%",
+              "800 px"
+            ]
+          ]
+        },
+        {
+          "t": "ul",
+          "items": [
+            "A kimenet veszteséges WebP; veszteségmentes másolathoz válassza a [PNG-t](/hu/heic-to-png).",
+            "Tartson meg egy tartalék JPG-másolatot, ha a kép e-mailbe vagy nyomtatásba is megy.",
+            "A GPS- és kameraadatok nem kerülnek át a WebP-fájlba."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Ha a WebP nem mentődik el",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Váltson Chrome-ra, Edge-re vagy Firefoxra – nem minden böngésző tud WebP-t kódolni.",
+            "Ha egy régi program nem nyitja meg a WebP-t, alakítsa ugyanazt a képet [JPG-re](/hu/heic-to-jpg).",
+            "Ha elfogy a memória, alakítson át kevesebb képet egyszerre, vagy csökkentse a maximális méretet."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Minden átalakítási formátum és a tömeges eszköz is a [főoldalon](/hu) található."
+        }
+      ]
+    }
+  ],
+  "/batch-heic-converter": [
+    {
+      "id": "why",
+      "h2": "Egy egész mappa egyszerre, feltöltés nélkül",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Egy fényképet átalakítani könnyű, de egy nyaralási mappánál vagy termékképsorozatnál lassú az egyenkénti kattintgatás. A tömeges átalakító fogadja az egész csoportot, a képeket egymás után, sorban alakítja át, és az eredményeket egyetlen ZIP-be csomagolja."
+        },
+        {
+          "t": "p",
+          "text": "A sor nem a lassúság, hanem a memória miatt van: egyetlen HEIC-fénykép dekódolása is sok munkamemóriát fogyaszt, és az egyenkénti munka telefonon is stabilan tartja a fület. A fényképek nem hagyják el az eszközt – ellenőrizze a fejlesztői eszközök Hálózat fülén."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "Így alakítson át egy tételt",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Válassza ki a fájlokat a mappából (a Ctrl+A vagy ⌘+A mindent kijelöl), vagy húzza be a csoportot a mezőbe.",
+            "Válasszon az egész tételre formátumot, minőséget és szükség esetén maximális méretet.",
+            "Kattintson az Átalakítás gombra, és kövesse a haladást fájlonként; egy hiba nem állítja meg a többit.",
+            "Töltse le az összes eredményt egyetlen ZIP-ként."
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Az azonos nevű fényképek nem írják felül egymást: a második (2) jelölést kap a neve végére."
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "Beállítások nagy tételhez",
+      "blocks": [
+        {
+          "t": "h3",
+          "text": "Formátum cél szerint"
+        },
+        {
+          "t": "p",
+          "text": "A legtöbb tételhez a 92%-os minőségű JPG biztonságos választás. A weboldalra szánt tételt érdemes WebP-ként, a szerkesztésre szántat PNG-ként elkészíteni, de a PNG-tétel gyorsan gigabájtokra nő. A PDF akkor jó, ha a képeket egyetlen dokumentumként szeretné."
+        },
+        {
+          "t": "table",
+          "caption": "Formátumválasztás tételhez",
+          "head": [
+            "Formátum",
+            "Mire jó",
+            "Megjegyzés"
+          ],
+          "rows": [
+            [
+              "JPG",
+              "Megosztás és nyomtatás",
+              "Alapértelmezett minőség 92%"
+            ],
+            [
+              "PNG",
+              "Szerkesztés",
+              "Nagyon nagy fájlok"
+            ],
+            [
+              "WebP",
+              "Weboldalak",
+              "Egyes böngészők nem mentik"
+            ],
+            [
+              "PDF",
+              "Egyetlen dokumentum",
+              "Az egyesítés opcionális"
+            ]
+          ]
+        },
+        {
+          "t": "ul",
+          "items": [
+            "A 2048 px maximális méret észrevehetően felgyorsítja a nagy tételt.",
+            "Darabszámkorlát nincs beállítva; az eszköz memóriája dönt, telefonon 20–50 fénykép jó tétel.",
+            "A metaadatok és a GPS-helyzet egyik kimenetbe sem kerülnek át."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Ha a tétel félúton megáll",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Ossza a tételt kisebb részekre – a memória kimerülése a fül újratöltődésének leggyakoribb oka.",
+            "Csökkentse a maximális méretet, és zárja be a többi megterhelő fület.",
+            "Ellenőrizze külön a sikertelen fájlokat; lehet, hogy csak részben másolódtak át."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Egyedi fényképekhez a [JPG-](/hu/heic-to-jpg) és a [PNG-átalakító](/hu/heic-to-png) is megfelel. Minden eszköz a [főoldalon](/hu) található."
+        }
+      ]
+    }
+  ]
+}

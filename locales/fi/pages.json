@@ -2,50 +2,25 @@
   "/": {
     "slug": "",
     "path": "/fi",
-    "title": "HEIC-muunnin – HEIC JPG-, PNG-, WebP- ja PDF-muotoon | HEIC2",
-    "description": "Muunna iPhonen HEIC-kuvat JPG-, PNG-, WebP- tai PDF-muotoon selaimessa. Kuvat eivät poistu laitteeltasi. Erämuunnos ja ZIP-lataus – ilmainen, ei tiliä.",
-    "h1": "Muunna HEIC-kuvat JPG-, PNG-, WebP- tai PDF-muotoon",
-    "subheading": "Pudota iPhone-kuvasi alle. Ne muunnetaan laitteellasi, joten mitään ei lähetetä – ei tiliä eikä vesileimaa.",
+    "title": "HEIC-muunnin verkossa – JPG, PNG, WebP ja PDF | HEIC2",
+    "description": "Muunna iPhonen HEIC-kuvat verkossa JPG-, PNG-, WebP- tai PDF-muotoon suoraan selaimessa. Kuvia ei lähetetä palvelimelle. Erämuunnos, ZIP-lataus, ei tiliä.",
+    "h1": "Muunna HEIC-kuvat verkossa JPG-, PNG-, WebP- tai PDF-muotoon",
+    "subheading": "Pudota iPhone-kuvasi alla olevaan kenttään. Muunnos tehdään omalla laitteellasi, joten kuvat eivät lähde minnekään – ei tiliä, ei vesileimaa eikä maksua tiedostoa kohden.",
     "badge": "",
     "defaultFormat": "jpeg",
     "keywords": [
-      "heic muunnin",
+      "heic muunnin verkossa",
       "heic jpg",
-      "heic png",
-      "heic pdf",
-      "iphone kuva jpg"
+      "muunna heic jpg",
+      "heic to jpg",
+      "iphone kuva jpg",
+      "heic png"
     ],
     "features": [
-      "Muunnetaan laitteellasi – kuvia ei lähetetä",
-      "JPG-, PNG-, WebP- ja PDF-tulosteet",
-      "Erämuunnos ja ZIP-lataus",
-      "Säädettävä laatu ja enimmäiskoko"
-    ],
-    "faqs": [
-      {
-        "question": "Mikä on HEIC-tiedosto?",
-        "answer": "HEIC on kuvamuoto, jota Apple on käyttänyt oletuksena iOS 11:stä lähtien. Se käyttää HEVC-pakkausta, joten samalla kuvanlaadulla se on JPG:tä pienempi mutta huonommin yhteensopiva."
-      },
-      {
-        "question": "Lähetetäänkö kuvani palvelimelle?",
-        "answer": "Ei. HEIC-tiedosto puretaan ja koodataan uudelleen selaimessasi WebAssemblyn avulla. Kehittäjätyökalujen Verkko-välilehdellä näet itse, ettei kuvaa lähetetä minnekään."
-      },
-      {
-        "question": "Mihin muotoon minun kannattaa muuntaa?",
-        "answer": "Jos et ole varma, valitse JPG – se aukeaa lähes kaikkialla. Valitse PNG häviöttömään muokkauskopioon, WebP verkkosivuille ja PDF, kun tarvitset asiakirjan."
-      },
-      {
-        "question": "Heikentääkö muuntaminen laatua?",
-        "answer": "JPG on häviöllinen muoto, joten pieni osa yksityiskohdista menetetään. 90–92 %:n laadulla eron huomaa tuskin. PNG säilyttää puretut pikselit tarkasti."
-      },
-      {
-        "question": "Säilyvätkö sijainti ja kameran tiedot muunnetuissa tiedostoissa?",
-        "answer": "Eivät. Kuva piirretään ja koodataan selaimessa uudelleen, joten metatiedot, kuten GPS-sijainti ja kameramalli, eivät siirry mukana."
-      },
-      {
-        "question": "Montako kuvaa voin muuntaa kerralla?",
-        "answer": "Emme aseta rajaa; laitteesi muisti ratkaisee. Tietokone selviää suurista eristä, puhelimella 20–50 kuvaa kerrallaan on sopiva. Jos muisti loppuu, muunna vähemmän kuvia tai pienennä enimmäiskokoa."
-      }
+      "Muunnos omalla laitteella – kuvia ei lähetetä palvelimelle",
+      "JPG-, PNG-, WebP- ja PDF-tulosteet samasta työkalusta",
+      "Monta kuvaa kerralla, lataus yhtenä ZIP-tiedostona",
+      "Laatu 50–100 % ja valinnainen enimmäiskoko"
     ],
     "tableData": [
       {
@@ -75,6 +50,323 @@
         "transparency": "Ei",
         "compatibility": "Kaikki PDF-lukijat",
         "bestFor": "Asiakirjat, lomakkeet, tulostus"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Mikä on HEIC-tiedosto?",
+        "answer": "HEIC on kuvamuoto, jota Apple on käyttänyt oletuksena iOS 11:stä lähtien. Se käyttää HEVC-pakkausta, joten samalla kuvanlaadulla se on JPG:tä pienempi mutta huonommin yhteensopiva."
+      },
+      {
+        "question": "Lähetetäänkö kuvani palvelimelle?",
+        "answer": "Ei. HEIC-tiedosto puretaan ja koodataan uudelleen selaimessasi WebAssemblyn avulla. Kehittäjätyökalujen Verkko-välilehdellä näet itse, ettei kuvaa lähetetä minnekään."
+      },
+      {
+        "question": "Mihin muotoon minun kannattaa muuntaa?",
+        "answer": "Jos et ole varma, valitse JPG – se aukeaa lähes kaikkialla. Valitse PNG häviöttömään muokkauskopioon, WebP verkkosivuille ja PDF, kun tarvitset asiakirjan."
+      },
+      {
+        "question": "Heikentääkö muuntaminen laatua?",
+        "answer": "JPG on häviöllinen muoto, joten pieni osa yksityiskohdista menetetään. 90–92 %:n laadulla eron huomaa tuskin. PNG säilyttää puretut pikselit tarkasti."
+      },
+      {
+        "question": "Säilyvätkö sijainti ja kameran tiedot muunnetuissa tiedostoissa?",
+        "answer": "Eivät. Kuva piirretään ja koodataan selaimessa uudelleen, joten metatiedot, kuten GPS-sijainti ja kameramalli, eivät siirry mukana."
+      },
+      {
+        "question": "Montako kuvaa voin muuntaa kerralla?",
+        "answer": "Emme aseta rajaa; laitteesi muisti ratkaisee. Tietokone selviää suurista eristä, puhelimella 20–50 kuvaa kerrallaan on sopiva. Jos muisti loppuu, muunna vähemmän kuvia tai pienennä enimmäiskokoa."
+      },
+      {
+        "question": "Mitä Live Photolle tapahtuu muunnoksessa?",
+        "answer": "Vain still-kuva tallennetaan. Live Photon lyhyt video-osa ei tule mukaan JPG-, PNG-, WebP- eikä PDF-tiedostoon, joten säilytä alkuperäinen, jos liike on sinulle tärkeä."
+      },
+      {
+        "question": "Voiko iPhonen saada kuvaamaan suoraan JPG-muodossa?",
+        "answer": "Kyllä. Avaa Asetukset > Kamera > Muodot ja valitse Yhteensopivin. Uudet kuvat tallentuvat JPEG-muodossa, mutta jo otetut HEIC-kuvat pysyvät ennallaan – ne voit muuntaa täällä."
+      }
+    ]
+  },
+  "/heic-to-jpg": {
+    "slug": "heic-to-jpg",
+    "path": "/fi/heic-to-jpg",
+    "title": "HEIC JPG:ksi verkossa – ilmainen, ei latausta | HEIC2",
+    "description": "Muunna HEIC JPG:ksi verkossa ilmaiseksi selaimessasi – kuvia ei lähetetä palvelimelle. Valitse laatu tai enimmäiskoko, muunna erässä ja lataa ZIP.",
+    "h1": "Muunna HEIC JPG:ksi verkossa",
+    "subheading": "Tee iPhone-kuvista JPG-tiedostoja, jotka aukeavat Windowsissa, Androidissa, verkkosivuilla ja tulostimilla. Muunnos tapahtuu laitteellasi.",
+    "badge": "Suosituin",
+    "defaultFormat": "jpeg",
+    "keywords": [
+      "heic jpg",
+      "muunna heic jpg",
+      "heic to jpg",
+      "heic jpeg",
+      "iphone kuva jpg",
+      "heic jpg verkossa"
+    ],
+    "features": [
+      "JPG aukeaa käytännössä kaikkialla",
+      "Laatu 50–100 %, oletus 92 %",
+      "Valinnainen enimmäiskoko pienemmille tiedostoille",
+      "Erämuunnos ja ZIP-lataus"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC (alkuperäinen)",
+        "compression": "HEVC-pohjainen, hyvin tehokas",
+        "transparency": "Muoto tukee läpinäkyvyyttä",
+        "compatibility": "Apple-laitteet; muualla usein tarvitaan lisäohjelma",
+        "bestFor": "Kuvien säilytys iPhonessa"
+      },
+      {
+        "formatName": "JPG (muunnettu)",
+        "compression": "Häviöllinen (laatu 50–100 %)",
+        "transparency": "Ei",
+        "compatibility": "Aukeaa lähes kaikilla laitteilla, sovelluksilla ja tulostimilla",
+        "bestFor": "Jakaminen, sähköposti, lataukset, tulostus"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Miten muunnan HEIC:n JPG:ksi asentamatta mitään?",
+        "answer": "Avaa tämä sivu Chromessa, Edgessä, Firefoxissa tai Safarissa, pudota .heic- tai .heif-tiedostot kenttään ja valitse JPG. Paina Muunna ja lataa kuvat yksitellen tai kaikki ZIP-pakettina. Mitään ei tarvitse asentaa."
+      },
+      {
+        "question": "Mikä laatuasetus JPG:lle kannattaa valita?",
+        "answer": "Oletus 92 % sopii useimpiin tilanteisiin. Sähköpostiin ja viesteihin 85 % riittää hyvin, ja 100 % kannattaa valita vain, jos aiot muokata kuvaa vielä – tiedosto kasvaa paljon, mutta näkyvä hyöty jää pieneksi."
+      },
+      {
+        "question": "Onko JPG suurempi kuin alkuperäinen HEIC?",
+        "answer": "Yleensä kyllä. HEIC pakkaa tehokkaammin, joten samannäköinen JPG on tyypillisesti selvästi isompi. Jos koko painaa, laske laatua hieman tai aseta enimmäiskoko, esimerkiksi 2048 px pidemmälle sivulle."
+      },
+      {
+        "question": "Ovatko JPG ja JPEG sama asia?",
+        "answer": "Ovat. Kolmikirjaiminen .jpg on peräisin ajoilta, jolloin tiedostopäätteet olivat enintään kolmen merkin mittaisia. Tämä työkalu tallentaa tiedostot .jpg-päätteellä, jonka kaikki sovellukset hyväksyvät."
+      },
+      {
+        "question": "Säilyvätkö GPS-sijainti ja kameran tiedot JPG:ssä?",
+        "answer": "Eivät. Kuva piirretään ja koodataan selaimessa uudelleen, joten metatiedot kuten sijainti ja kameramalli jäävät pois. Se on hyvä yksityisyyden kannalta; jos tarvitset tietoja, pidä alkuperäinen HEIC tallessa."
+      },
+      {
+        "question": "Mitä Live Photosta tulee JPG:nä?",
+        "answer": "Pelkkä still-kuva. Lyhyt liikkuva osa ei siirry JPG-tiedostoon."
+      },
+      {
+        "question": "Lähetetäänkö kuvani jonnekin muunnoksen aikana?",
+        "answer": "Ei. Dekoodaus ja uudelleenkoodaus tehdään selaimessasi WebAssemblylla. Voit todeta sen itse kehittäjätyökalujen Verkko (Network) -välilehdeltä: muunnoksen aikana kuvaa ei lähetetä ulos."
+      }
+    ]
+  },
+  "/heic-to-png": {
+    "slug": "heic-to-png",
+    "path": "/fi/heic-to-png",
+    "title": "HEIC PNG:ksi verkossa – häviötön, ei latausta | HEIC2",
+    "description": "Muunna HEIC PNG:ksi verkossa ilman kuvien lähettämistä. Häviötön tuloste muokkaukseen ja suunnitteluun, erämuunnos ja ZIP-lataus mukana.",
+    "h1": "Muunna HEIC PNG:ksi verkossa",
+    "subheading": "Tallenna iPhonen HEIC-kuvat häviöttöminä PNG-tiedostoina muokkaus- ja suunnitteluohjelmia varten. Kaikki tapahtuu selaimessasi.",
+    "badge": "Häviötön",
+    "defaultFormat": "png",
+    "keywords": [
+      "heic png",
+      "muunna heic png",
+      "heic to png",
+      "heic png häviötön",
+      "iphone kuva png"
+    ],
+    "features": [
+      "Häviötön PNG – laatusäädintä ei tarvita",
+      "Toimii Photoshopin, Figman ja Canvan kanssa",
+      "Valinnainen enimmäiskoko tiedostojen hillitsemiseksi",
+      "Erämuunnos ja ZIP-lataus"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC (alkuperäinen)",
+        "compression": "HEVC-pohjainen, hyvin tehokas",
+        "transparency": "Muoto tukee läpinäkyvyyttä",
+        "compatibility": "Apple-laitteet; muualla usein tarvitaan lisäohjelma",
+        "bestFor": "Kuvien säilytys iPhonessa"
+      },
+      {
+        "formatName": "PNG (muunnettu)",
+        "compression": "Häviötön (DEFLATE)",
+        "transparency": "Kyllä (alfakanava)",
+        "compatibility": "Aukeaa lähes kaikilla laitteilla, sovelluksilla ja selaimilla",
+        "bestFor": "Muokkaus, grafiikka, häviötön työkopio"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Milloin PNG on parempi valinta kuin JPG?",
+        "answer": "Valitse PNG, jos aiot muokata kuvaa edelleen, tarvitset häviöttömän kopion puretuista pikseleistä tai jokin ohjelma tai lomake nimenomaan pyytää PNG:tä. Pelkkään jakamiseen JPG on pienempi ja yhtä yhteensopiva – vertaa [HEIC JPG:ksi](/fi/heic-to-jpg) -sivulla."
+      },
+      {
+        "question": "Miksi PNG on niin paljon HEIC:tä suurempi?",
+        "answer": "PNG tallentaa jokaisen pikselin ilman häviöllistä pakkausta, kun taas HEIC käyttää tehokasta häviöllistä pakkausta. Siksi PNG on usein moninkertainen alkuperäiseen verrattuna, eikä se ole virhe."
+      },
+      {
+        "question": "Onko HEIC–PNG-muunnos todella häviötön?",
+        "answer": "PNG tallentaa täsmälleen HEIC:stä puretut pikselit ilman lisämenetystä. Puhelin on kuitenkin jo pakannut HEIC:n häviöllisesti, joten PNG ei palauta siinä vaiheessa kadonnutta yksityiskohtaa."
+      },
+      {
+        "question": "Tuleeko PNG-kuvaani läpinäkyvä tausta?",
+        "answer": "Ei. Tavallisissa iPhone-kuvissa ei ole läpinäkyviä alueita, joten PNG-valinta ei lisää läpinäkyvyyttä – se vain pitää kuvan häviöttömänä."
+      },
+      {
+        "question": "Onko PNG:lle laatuasetusta?",
+        "answer": "Ei ole, koska PNG on häviötön ja laatusäädin piilotetaan. Jos tiedosto on liian iso, pienennä sitä enimmäiskokoasetuksella."
+      },
+      {
+        "question": "Voinko muuntaa monta HEIC-tiedostoa PNG:ksi kerralla?",
+        "answer": "Kyllä. Lisää niin monta kuin laitteesi muisti kestää, muunna ja lataa ZIP. Koska PNG-tiedostot ovat isoja, puhelimella kannattaa tehdä pienempiä eriä kerrallaan."
+      }
+    ]
+  },
+  "/heic-to-webp": {
+    "slug": "heic-to-webp",
+    "path": "/fi/heic-to-webp",
+    "title": "HEIC WebP:ksi verkossa – kevyet kuvat sivuille | HEIC2",
+    "description": "Muunna HEIC WebP:ksi verkossa ilmaiseksi selaimessa ja kevennä verkkosivujen ja blogien kuvia. Ei latausta, erämuunnos ja säädettävä laatu.",
+    "h1": "Muunna HEIC WebP:ksi verkossa",
+    "subheading": "Muunna iPhone-kuvat WebP-muotoon nopeampia verkkosivuja ja blogeja varten. Työ tehdään selaimessasi, kuvia ei lähetetä.",
+    "badge": "Verkkosivuille",
+    "defaultFormat": "webp",
+    "keywords": [
+      "heic webp",
+      "muunna heic webp",
+      "heic to webp",
+      "heic webp verkossa",
+      "iphone kuva webp"
+    ],
+    "features": [
+      "JPG:tä pienemmät tiedostot verkkoon",
+      "Säädettävä laatu ja enimmäiskoko",
+      "Toimii Chromessa, Edgessä ja Firefoxissa",
+      "Erämuunnos ja ZIP-lataus"
+    ],
+    "tableData": [
+      {
+        "formatName": "JPG",
+        "compression": "Häviöllinen",
+        "transparency": "Ei",
+        "compatibility": "Käytännössä universaali",
+        "bestFor": "Jakaminen mihin tahansa"
+      },
+      {
+        "formatName": "WebP",
+        "compression": "Häviöllinen (tämä työkalu tallentaa häviöllisenä)",
+        "transparency": "Kyllä",
+        "compatibility": "Nykyaikaiset selaimet ja monet sovellukset",
+        "bestFor": "Verkkosivut, blogit, verkkokaupat"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Miksi HEIC kannattaa muuntaa WebP:ksi?",
+        "answer": "WebP on suunniteltu verkkoa varten. Googlen mukaan WebP-kuvat ovat samalla laadulla noin 25–34 % vastaavia JPEG-kuvia pienempiä, mikä auttaa sivuja latautumaan nopeammin."
+      },
+      {
+        "question": "Mitkä selaimet osaavat tallentaa WebP:tä?",
+        "answer": "Chrome, Edge ja Firefox osaavat koodata WebP:tä. Jotkin selaimet, etenkin Safari, eivät välttämättä osaa. Jos selaimesi ei osaa, työkalu kertoo sen sen sijaan, että tekisi väärin nimetyn tiedoston – vaihda selainta tai valitse JPG tai PNG."
+      },
+      {
+        "question": "Aukeako WebP kaikkialla?",
+        "answer": "Kaikki nykyiset pääselaimet näyttävät WebP:n. Jotkin vanhemmat sovellukset, sähköpostiohjelmat, painopalvelut ja kuvankäsittelyohjelmat eivät vielä osaa, joten pidä JPG-kopio, jos tiedoston on toimittava joka paikassa."
+      },
+      {
+        "question": "Mikä laatu WebP:lle sopii verkossa?",
+        "answer": "75–85 % on yleinen haarukka verkkokuville, ja enimmäiskoko 1600–2048 px pidemmällä sivulla riittää useimpiin taittoihin."
+      },
+      {
+        "question": "Onko tuloste häviöllinen vai häviötön WebP?",
+        "answer": "Häviöllinen, laatusäätimen mukaan. Jos tarvitset häviöttömän kopion, valitse sen sijaan [PNG](/fi/heic-to-png)."
+      },
+      {
+        "question": "Auttaako WebP hakukoneoptimoinnissa?",
+        "answer": "Pienemmät kuvat voivat nopeuttaa sivujen latautumista, ja sivunopeus on yksi Googlen tarkastelemista signaaleista. Pelkkä kuvakoko ei nosta sivua hakutuloksissa, mutta se poistaa yleisen suorituskykyongelman."
+      }
+    ]
+  },
+  "/batch-heic-converter": {
+    "slug": "batch-heic-converter",
+    "path": "/fi/batch-heic-converter",
+    "title": "HEIC-erämuunnin verkossa – monta kuvaa kerralla | HEIC2",
+    "description": "Muunna monta HEIC-kuvaa kerralla JPG-, PNG-, WebP- tai PDF-muotoon verkossa. Kaikki tapahtuu selaimessasi, tulokset yhtenä ZIP-tiedostona.",
+    "h1": "HEIC-erämuunnin verkossa",
+    "subheading": "Lisää kokonainen kansiollinen iPhone-kuvia, muunna ne yhdellä kertaa ja lataa yksi ZIP. Tiedostot pysyvät laitteellasi.",
+    "badge": "Erä ja ZIP",
+    "defaultFormat": "jpeg",
+    "keywords": [
+      "heic erämuunnin",
+      "muunna monta heic",
+      "heic jpg erä",
+      "batch heic converter",
+      "heic zip"
+    ],
+    "features": [
+      "Lisää monta tiedostoa kerralla",
+      "Jokaisella tiedostolla oma tila; yksi virhe ei pysäytä muita",
+      "Kaikki tulokset yhtenä ZIP-latauksena",
+      "Sama muoto, laatu ja koko koko erälle"
+    ],
+    "tableData": [
+      {
+        "formatName": "JPG",
+        "compression": "Häviöllinen (laatu 50–100 %)",
+        "transparency": "Ei",
+        "compatibility": "Aukeaa lähes kaikilla laitteilla, sovelluksilla ja tulostimilla",
+        "bestFor": "Jakaminen, sähköposti, sosiaalinen media, tulostus"
+      },
+      {
+        "formatName": "PNG",
+        "compression": "Häviötön",
+        "transparency": "Kyllä",
+        "compatibility": "Aukeaa lähes kaikilla laitteilla ja sovelluksilla",
+        "bestFor": "Muokkaus, grafiikka, häviötön kopio"
+      },
+      {
+        "formatName": "WebP",
+        "compression": "Häviöllinen (laatu 50–100 %)",
+        "transparency": "Kyllä",
+        "compatibility": "Nykyaikaiset selaimet ja monet sovellukset",
+        "bestFor": "Verkkosivut ja blogit"
+      },
+      {
+        "formatName": "PDF",
+        "compression": "JPEG-kuva PDF-sivulla",
+        "transparency": "Ei",
+        "compatibility": "Kaikki PDF-lukijat",
+        "bestFor": "Asiakirjat, lomakkeet, tulostus"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Montako HEIC-kuvaa voin muuntaa kerralla?",
+        "answer": "HEIC2 ei aseta määrärajaa. Laitteesi muisti on todellinen raja: kannettava tai pöytäkone kestää suuria eriä, puhelimella 20–50 kuvaa kerrallaan on mukavampi. Jos välilehti hidastuu tai latautuu uudelleen, muunna vähemmän kerralla."
+      },
+      {
+        "question": "Muunnetaanko kuvat samanaikaisesti?",
+        "answer": "Ei, vaan yksi kerrallaan jonossa. Yhdenkin kuvan muunnos vie paljon muistia, joten jono pitää selaimen vakaana. Jokainen tiedosto näyttää oman tilansa, eikä yhden epäonnistuminen pysäytä loppuja."
+      },
+      {
+        "question": "Miten valitsen kokonaisen kansion?",
+        "answer": "Paina Valitse tiedostot, avaa kansio, paina Ctrl+A (Macilla ⌘+A) valitaksesi kaiken ja vahvista. Voit myös raahata valitun tiedostoryhmän kenttään."
+      },
+      {
+        "question": "Miten lataan kaikki muunnetut kuvat?",
+        "answer": "Käytä Lataa kaikki (ZIP) -painiketta. ZIP sisältää jokaisen muunnetun tiedoston alkuperäisellä perusnimellä ja uudella päätteellä. Jos kahdella kuvalla on sama nimi, toiseen lisätään (2), jottei mikään korvaudu."
+      },
+      {
+        "question": "Voinko yhdistää erän yhdeksi PDF:ksi?",
+        "answer": "Kyllä. Valitse muodoksi PDF ja kytke Yhdistä kaikki kuvat yhdeksi PDF:ksi päälle. Sivut seuraavat listan järjestystä."
+      },
+      {
+        "question": "Miten iso erä valmistuu nopeammin?",
+        "answer": "Aseta enimmäiskooksi esimerkiksi 2048 px. Pienemmät kuvat koodautuvat nopeammin ja lataukset kevenevät. Sulje muut raskaat välilehdet ja pidä puhelimen näyttö hereillä erän ajan."
+      },
+      {
+        "question": "Säilyvätkö sijainti- ja kameratiedot erämuunnoksessa?",
+        "answer": "Eivät. Jokainen kuva koodataan selaimessa uudelleen, joten GPS-sijainti ja kameramalli jäävät pois kaikista tulosteista."
       }
     ]
   }

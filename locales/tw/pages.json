@@ -2,62 +2,25 @@
   "/": {
     "slug": "",
     "path": "/tw",
-    "title": "HEIC 轉換器 – HEIC 轉 JPG、PNG、WebP、PDF 免費 | HEIC2",
-    "description": "在瀏覽器中將 iPhone 的 HEIC 照片轉成 JPG、PNG、WebP 或 PDF，照片不會離開您的裝置。支援批次轉換與 ZIP 下載，免費、免註冊。",
-    "h1": "將 HEIC 照片轉換為 JPG、PNG、WebP 或 PDF",
+    "title": "HEIC 線上轉換器 – HEIC 轉 JPG、PNG、WebP | HEIC2",
+    "description": "線上將 iPhone 的 HEIC 照片轉成 JPG、PNG、WebP 或 PDF，轉換就在瀏覽器裡完成，照片不上傳。支援批次轉換、調整品質與 ZIP 下載，免費免註冊。",
+    "h1": "HEIC 線上轉換：轉成 JPG、PNG、WebP 或 PDF",
     "subheading": "把 iPhone 照片拖放到下方即可。轉換在您的裝置上進行，不會上傳，也不需要帳號或浮水印。",
     "badge": "",
     "defaultFormat": "jpeg",
     "keywords": [
       "heic 轉 jpg",
-      "heic 轉換",
+      "heic 線上轉換",
+      "heic to jpg",
       "heic 轉 png",
-      "heic 轉 pdf",
-      "iphone 照片 jpg"
+      "heic 轉 webp",
+      "iphone 照片轉 jpg"
     ],
     "features": [
       "在裝置上轉換，照片不上傳",
       "輸出 JPG、PNG、WebP 與 PDF",
       "批次轉換並下載 ZIP",
       "可調整品質與最大尺寸"
-    ],
-    "faqs": [
-      {
-        "question": "HEIC 檔案是什麼？",
-        "answer": "HEIC 是 Apple 自 iOS 11 起預設使用的影像格式。它採用 HEVC 壓縮，在畫質相近時檔案比 JPG 小，但相容性較低。"
-      },
-      {
-        "question": "我的照片會上傳到伺服器嗎？",
-        "answer": "不會。HEIC 檔案是在您的瀏覽器中以 WebAssembly 解碼並重新編碼。您可以在開發者工具的 Network 分頁自行確認，照片不會被傳送到任何地方。"
-      },
-      {
-        "question": "我應該轉成哪種格式？",
-        "answer": "不確定的話就選 JPG，幾乎到處都能開啟。需要可再編輯的無損副本請選 PNG，用於網站選 WebP，需要文件時選 PDF。"
-      },
-      {
-        "question": "轉換會降低畫質嗎？",
-        "answer": "JPG 是有損格式，因此會損失一些細節；在 90–92% 品質下很難看出差異。PNG 則完整保留解碼後的像素。"
-      },
-      {
-        "question": "轉換後的檔案會保留位置與相機資訊嗎？",
-        "answer": "不會。照片會在瀏覽器中重新繪製並編碼，因此 GPS 位置、相機型號等中繼資料不會被保留。"
-      },
-      {
-        "question": "一次可以轉換多少張？",
-        "answer": "我們不設上限，實際取決於裝置記憶體。電腦可處理大量照片，手機建議一次 20–50 張。若記憶體不足，請減少張數或縮小最大尺寸。"
-      },
-      {
-        "question": "為什麼 Windows 電腦打不開 HEIC 照片？",
-        "answer": "Windows 需要另外從 Microsoft Store 安裝 HEIF 與 HEVC 影像擴充功能才能顯示 HEIC，其中 HEVC 擴充功能通常需要付費。直接轉成 JPG 最省事，也不必安裝任何軟體。"
-      },
-      {
-        "question": "可以讓 iPhone 直接拍成 JPG 嗎？",
-        "answer": "可以。前往「設定」>「相機」>「格式」，選擇「最相容」，之後拍的照片就會以 JPEG 儲存；已經拍好的 HEIC 照片則可以用這個工具轉換。"
-      },
-      {
-        "question": "Live Photo 會怎麼處理？",
-        "answer": "只會轉換其中的靜態影像，短片部分不會包含在 JPG、PNG、WebP 或 PDF 輸出中。"
-      }
     ],
     "tableData": [
       {
@@ -87,6 +50,323 @@
         "transparency": "否",
         "compatibility": "任何 PDF 閱讀器",
         "bestFor": "文件、表單、列印"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "HEIC 檔案是什麼？",
+        "answer": "HEIC 是 Apple 自 iOS 11 起預設使用的影像格式。它採用 HEVC 壓縮，在畫質相近時檔案比 JPG 小，但相容性較低。"
+      },
+      {
+        "question": "我的照片會上傳到伺服器嗎？",
+        "answer": "不會。HEIC 檔案是在您的瀏覽器中以 WebAssembly 解碼並重新編碼。您可以在開發者工具的 Network 分頁自行確認，照片不會被傳送到任何地方。"
+      },
+      {
+        "question": "我應該轉成哪種格式？",
+        "answer": "不確定的話就選 JPG，幾乎到處都能開啟。需要可再編輯的無損副本請選 PNG，用於網站選 WebP，需要文件時選 PDF。"
+      },
+      {
+        "question": "轉換會降低畫質嗎？",
+        "answer": "JPG 是有損格式，因此會損失一些細節；在 90–92% 品質下很難看出差異。PNG 則完整保留解碼後的像素。"
+      },
+      {
+        "question": "轉換後的檔案會保留位置與相機資訊嗎？",
+        "answer": "不會。照片會在瀏覽器中重新繪製並編碼，因此 GPS 位置、相機型號等中繼資料不會被保留。"
+      },
+      {
+        "question": "一次可以轉換多少張？",
+        "answer": "我們不設上限，實際取決於裝置記憶體。電腦可處理大量照片，手機建議一次 20–50 張。若記憶體不足，請減少張數或縮小最大尺寸。"
+      },
+      {
+        "question": "可以讓 iPhone 直接拍成 JPG 嗎？",
+        "answer": "可以。前往「設定」>「相機」>「格式」，選擇「最相容」，之後拍的照片就會以 JPEG 儲存；已經拍好的 HEIC 照片則可以用這個工具轉換。"
+      },
+      {
+        "question": "Live Photo 會怎麼處理？",
+        "answer": "只會轉換其中的靜態影像，短片部分不會包含在 JPG、PNG、WebP 或 PDF 輸出中。"
+      }
+    ]
+  },
+  "/heic-to-jpg": {
+    "slug": "heic-to-jpg",
+    "path": "/tw/heic-to-jpg",
+    "title": "HEIC 轉 JPG 線上轉換 – 免費、免上傳 | HEIC2",
+    "description": "線上把 HEIC 轉成 JPG，免費且不用上傳照片，轉換在瀏覽器中完成。可批次轉換、調整品質或尺寸，並打包 ZIP 下載。",
+    "h1": "HEIC 轉 JPG 線上轉換器",
+    "subheading": "把 iPhone 的 HEIC 照片變成 Windows、Android、網站和印表機都打得開的 JPG。轉換在您的裝置上進行，照片不會上傳。",
+    "badge": "最多人用",
+    "defaultFormat": "jpeg",
+    "keywords": [
+      "heic 轉 jpg",
+      "heic to jpg",
+      "heic 轉 jpeg",
+      "iphone 照片轉 jpg",
+      "批次 heic 轉 jpg",
+      "heic jpg 線上"
+    ],
+    "features": [
+      "JPG 輸出，幾乎到處都能開啟",
+      "品質 50–100% 可調，預設 92%",
+      "可設定最大尺寸，縮小檔案",
+      "批次轉換並打包 ZIP 下載"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC（原始照片）",
+        "compression": "HEVC 壓縮，效率很高",
+        "transparency": "格式本身支援",
+        "compatibility": "Apple 裝置可開，其他系統常需額外軟體",
+        "bestFor": "在 iPhone 上儲存照片"
+      },
+      {
+        "formatName": "JPG（轉換後）",
+        "compression": "有損（品質 50–100%）",
+        "transparency": "否",
+        "compatibility": "幾乎所有裝置、應用程式與印表機都能開啟",
+        "bestFor": "分享、電子郵件、上傳、列印"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "不用安裝軟體，要怎麼把 HEIC 轉成 JPG？",
+        "answer": "用 Chrome、Edge、Firefox 或 Safari 開啟這個頁面，把 .heic 或 .heif 檔案拖進框框，選 JPG 後按下轉換，再逐張下載或打包成 ZIP。不需要安裝任何程式，也不用註冊帳號。"
+      },
+      {
+        "question": "JPG 品質要設多少？",
+        "answer": "預設的 92% 對日常使用很剛好。用電子郵件或通訊軟體傳送可以降到 85% 左右；只有打算再修圖時才考慮 100%，因為檔案會大很多，肉眼卻幾乎看不出差別。"
+      },
+      {
+        "question": "轉出的 JPG 會比 HEIC 大嗎？",
+        "answer": "通常會。HEIC 的壓縮效率比 JPG 好，所以畫質相近時 JPG 往往明顯較大。如果在意檔案大小，可以把品質稍微調低，或設定最大尺寸。"
+      },
+      {
+        "question": "JPG 和 JPEG 是同一種格式嗎？",
+        "answer": "是的，兩者是同一種格式，三個字母的副檔名是早期系統的限制。這個工具會存成 .jpg，幾乎所有應用程式都接受。"
+      },
+      {
+        "question": "可以讓 iPhone 直接拍 JPG 嗎？",
+        "answer": "可以。前往「設定」>「相機」>「格式」，選擇「最相容」，之後拍的照片就會以 JPEG 儲存。已經拍好的 HEIC 照片還是可以在這裡轉換。"
+      },
+      {
+        "question": "傳照片給別人之前一定要先轉嗎？",
+        "answer": "不一定。從 iPhone 用許多應用程式分享時，iOS 會自動送出相容版本。真正需要轉換的情況，是把原始檔案複製到電腦，或上傳到不接受 HEIC 的網站時。"
+      },
+      {
+        "question": "照片會被上傳嗎？轉換後還留有定位資訊嗎？",
+        "answer": "不會上傳，轉換在瀏覽器裡完成。您可以開啟開發者工具的 Network 分頁自行確認。轉出的 JPG 也不會帶 GPS 位置和相機型號等中繼資料；需要這些資訊的話，請保留原始 HEIC。"
+      }
+    ]
+  },
+  "/heic-to-png": {
+    "slug": "heic-to-png",
+    "path": "/tw/heic-to-png",
+    "title": "HEIC 轉 PNG 線上轉換 – 無損、免上傳 | HEIC2",
+    "description": "線上把 HEIC 轉成 PNG，免費且不用上傳照片。無損輸出適合修圖與設計，支援批次轉換與 ZIP 下載。",
+    "h1": "HEIC 轉 PNG 線上轉換器",
+    "subheading": "把 iPhone 的 HEIC 照片存成無損 PNG，方便後續修圖或放進設計工具。轉換在瀏覽器中完成，不會上傳。",
+    "badge": "無損輸出",
+    "defaultFormat": "png",
+    "keywords": [
+      "heic 轉 png",
+      "heic to png",
+      "heic png 無損",
+      "iphone 照片轉 png",
+      "批次 heic 轉 png"
+    ],
+    "features": [
+      "無損 PNG 輸出，不需要品質滑桿",
+      "可搭配 Photoshop、Figma、Canva 等工具",
+      "可設定最大尺寸控制檔案大小",
+      "批次轉換並打包 ZIP 下載"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC（原始照片）",
+        "compression": "HEVC 壓縮，效率很高",
+        "transparency": "格式本身支援",
+        "compatibility": "Apple 裝置可開，其他系統常需額外軟體",
+        "bestFor": "在 iPhone 上儲存照片"
+      },
+      {
+        "formatName": "PNG（轉換後）",
+        "compression": "無損（DEFLATE）",
+        "transparency": "是（Alpha 通道）",
+        "compatibility": "幾乎所有裝置、應用程式與瀏覽器都能開啟",
+        "bestFor": "修圖、設計、無損工作副本"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "什麼時候該選 PNG 而不是 JPG？",
+        "answer": "要繼續修圖、需要一份無損的解碼副本，或設計流程指定要 PNG 時，選 PNG。如果只是分享照片，JPG 檔案小得多，相容性也一樣好。"
+      },
+      {
+        "question": "為什麼 PNG 比 HEIC 大這麼多？",
+        "answer": "PNG 不做有損壓縮，每個像素都完整保留；HEIC 則用先進的有損壓縮省空間。同一張照片存成 PNG，常常是 HEIC 或 JPG 的好幾倍大。"
+      },
+      {
+        "question": "HEIC 轉 PNG 真的完全無損嗎？",
+        "answer": "PNG 會完整保留從 HEIC 解碼出來的像素，不再有額外損失。但 HEIC 本身在手機儲存時就已經壓縮過，PNG 無法還原當時捨棄的細節。"
+      },
+      {
+        "question": "轉出的 PNG 會有透明背景嗎？",
+        "answer": "一般 iPhone 照片沒有透明區域，選 PNG 不會憑空多出透明背景，它只是讓畫面無損保存。"
+      },
+      {
+        "question": "PNG 有品質設定嗎？",
+        "answer": "沒有。PNG 是無損格式，所以品質滑桿會隱藏。想縮小檔案，請用「最大尺寸」把照片縮小。"
+      },
+      {
+        "question": "可以一次轉很多張 HEIC 成 PNG 嗎？",
+        "answer": "可以，加入裝置負荷得了的數量，轉完打包成一個 ZIP 下載。因為 PNG 檔案偏大，用手機時建議分小批處理，以免記憶體不足。"
+      }
+    ]
+  },
+  "/heic-to-webp": {
+    "slug": "heic-to-webp",
+    "path": "/tw/heic-to-webp",
+    "title": "HEIC 轉 WebP 線上轉換 – 網站圖片更小 | HEIC2",
+    "description": "線上把 HEIC 轉成 WebP，免費、在瀏覽器中完成，不用上傳照片。縮小網站與部落格圖片檔案，可批次轉換並調整品質。",
+    "h1": "HEIC 轉 WebP 線上轉換器",
+    "subheading": "把 iPhone 的 HEIC 照片轉成 WebP，讓網站和部落格載入更快。轉換在瀏覽器中進行，照片不會上傳。",
+    "badge": "適合網站",
+    "defaultFormat": "webp",
+    "keywords": [
+      "heic 轉 webp",
+      "heic to webp",
+      "heic webp 線上",
+      "批次 heic 轉 webp",
+      "iphone 照片轉 webp"
+    ],
+    "features": [
+      "比 JPG 更小的檔案，適合網站使用",
+      "品質與最大尺寸都可調整",
+      "Chrome、Edge、Firefox 都可儲存",
+      "批次轉換並打包 ZIP 下載"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC（原始照片）",
+        "compression": "HEVC 壓縮，效率很高",
+        "transparency": "格式本身支援",
+        "compatibility": "Apple 裝置可開，其他系統常需額外軟體",
+        "bestFor": "在 iPhone 上儲存照片"
+      },
+      {
+        "formatName": "WebP（轉換後）",
+        "compression": "有損（品質 50–100%）",
+        "transparency": "是",
+        "compatibility": "新版瀏覽器與許多應用程式",
+        "bestFor": "網站、部落格、網路商店"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "為什麼要把 HEIC 轉成 WebP？",
+        "answer": "WebP 是為網路設計的格式。Google 表示，在畫質相同時 WebP 比 JPEG 小約 25–34%，頁面載入會更快，訪客也不用等太久。"
+      },
+      {
+        "question": "哪些瀏覽器可以儲存 WebP？",
+        "answer": "Chrome、Edge 和 Firefox 可以編碼 WebP；Safari 等部分瀏覽器可能不行。如果瀏覽器不支援，工具會直接告訴您，不會產生副檔名騙人的檔案，換個瀏覽器或改選 JPG、PNG 即可。"
+      },
+      {
+        "question": "所有網站和應用程式都打得開 WebP 嗎？",
+        "answer": "目前主流瀏覽器都能顯示 WebP，但一些較舊的應用程式、郵件軟體、沖印服務和修圖工具還不行。檔案需要在任何地方都能用時，建議另外留一份 JPG。"
+      },
+      {
+        "question": "網站用 WebP 品質要設多少？",
+        "answer": "照片通常設 75–85% 就很夠，最大尺寸抓長邊 1600–2048 px，多數版面都綽綽有餘，檔案也會小很多。"
+      },
+      {
+        "question": "這裡轉出的是有損還是無損 WebP？",
+        "answer": "有損 WebP，依品質滑桿決定。需要無損副本時請改選 PNG。"
+      },
+      {
+        "question": "WebP 對 SEO 有幫助嗎？",
+        "answer": "圖片變小能讓頁面載入更快，而速度是 Google 考量的訊號之一。光靠圖片大小不會讓排名往前，但它能消除一個常見的效能問題。"
+      }
+    ]
+  },
+  "/batch-heic-converter": {
+    "slug": "batch-heic-converter",
+    "path": "/tw/batch-heic-converter",
+    "title": "批次 HEIC 線上轉換器 – 一次轉多張照片 | HEIC2",
+    "description": "一次把多張 HEIC 照片轉成 JPG、PNG、WebP 或 PDF，全部在瀏覽器中完成，不用上傳。轉完打包成一個 ZIP 下載。",
+    "h1": "批次 HEIC 線上轉換器",
+    "subheading": "把一整個資料夾的 iPhone 照片加進來，一起轉換，再下載一個 ZIP。檔案全程留在您的裝置上。",
+    "badge": "大量轉換與 ZIP",
+    "defaultFormat": "jpeg",
+    "keywords": [
+      "批次 heic 轉換",
+      "heic 批次轉 jpg",
+      "多張 heic 轉換",
+      "bulk heic converter",
+      "heic 轉換 zip"
+    ],
+    "features": [
+      "一次加入多張照片",
+      "每張都有進度，單張失敗不影響其他張",
+      "轉完一次打包 ZIP 下載",
+      "整批共用格式、品質與尺寸設定"
+    ],
+    "tableData": [
+      {
+        "formatName": "JPG",
+        "compression": "有損（品質 50–100%）",
+        "transparency": "否",
+        "compatibility": "幾乎所有裝置、應用程式與印表機都能開啟",
+        "bestFor": "分享、電子郵件、社群、列印"
+      },
+      {
+        "formatName": "PNG",
+        "compression": "無損",
+        "transparency": "是",
+        "compatibility": "幾乎所有裝置與應用程式都能開啟",
+        "bestFor": "編輯、圖像設計、無損副本"
+      },
+      {
+        "formatName": "WebP",
+        "compression": "有損（品質 50–100%）",
+        "transparency": "是",
+        "compatibility": "新版瀏覽器與許多應用程式",
+        "bestFor": "網站與部落格"
+      },
+      {
+        "formatName": "PDF",
+        "compression": "PDF 頁面中的 JPEG 影像",
+        "transparency": "否",
+        "compatibility": "任何 PDF 閱讀器",
+        "bestFor": "文件、表單、列印"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "一次可以轉換多少張 HEIC 照片？",
+        "answer": "這裡不設上限，實際由裝置記憶體決定。筆電或桌機可以處理大批照片，手機建議一次 20–50 張。如果分頁變慢或重新載入，就減少每批張數。"
+      },
+      {
+        "question": "照片是同時平行轉換的嗎？",
+        "answer": "不是，是一張接一張排隊轉。轉換一張照片需要不少記憶體，排隊進行能讓瀏覽器保持穩定。每張都有自己的狀態，某張失敗也不會中斷整批。"
+      },
+      {
+        "question": "要怎麼選取整個資料夾的照片？",
+        "answer": "點選挑選檔案，開啟資料夾後按 Ctrl+A（Mac 是 ⌘+A）全選再確認，也可以把選好的多張檔案一起拖進框框。"
+      },
+      {
+        "question": "轉好的照片要怎麼一次下載？",
+        "answer": "使用「全部下載（ZIP）」按鈕，ZIP 裡會包含所有轉換完成的檔案。如果兩張照片同名，第二張會加上 (2)，不會互相覆蓋。"
+      },
+      {
+        "question": "可以把整批照片合併成一個 PDF 嗎？",
+        "answer": "可以。格式選 PDF，再開啟「將所有照片合併成一個 PDF」，頁面順序會照列表排列。"
+      },
+      {
+        "question": "怎麼讓大批轉換快一點？",
+        "answer": "把最大尺寸設成 2048 px 之類的數值，照片變小後編碼更快、下載也更輕。關閉其他吃資源的分頁，用手機時讓螢幕保持喚醒。"
+      },
+      {
+        "question": "批次轉換時照片會上傳嗎？中繼資料還在嗎？",
+        "answer": "不會上傳，每張都在瀏覽器裡轉換，您可以用開發者工具的 Network 分頁驗證。轉出的檔案不帶 GPS 位置與相機資訊，Live Photo 只保留靜態影像。"
       }
     ]
   }

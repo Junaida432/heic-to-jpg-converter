@@ -1,0 +1,304 @@
+{
+  "/heic-to-jpg": [
+    {
+      "id": "perche-jpg",
+      "h2": "Perché passare da HEIC a JPG",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "L'HEIC fa risparmiare spazio sull'iPhone, ma appena la foto esce da lì iniziano i guai: un PC Windows che chiede di installare un'estensione, un modulo che rifiuta il file, una tipografia che non lo accetta. Il JPG è il formato che tutti questi capiscono senza fare domande, ed è per questo che resta l'uscita più pratica per le foto da condividere."
+        },
+        {
+          "t": "p",
+          "text": "Convertire qui non significa caricare la foto da qualche parte. Il decodificatore HEIC viene caricato nel browser solo quando serve e lavora sul file nel tuo dispositivo, così puoi convertire foto personali con la stessa tranquillità con cui le copi su un disco esterno."
+        }
+      ]
+    },
+    {
+      "id": "passaggi",
+      "h2": "Come convertire HEIC in JPG, passo dopo passo",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Trascina i file .heic o .heif nel riquadro qui sopra, oppure selezionali dalla cartella delle foto.",
+            "Lascia il formato su JPG e, se vuoi, regola la qualità (92% predefinita) o una dimensione massima.",
+            "Premi Converti e aspetta che ogni foto finisca: vanno una a una, in coda.",
+            "Scarica i JPG uno a uno o tutti insieme in uno ZIP. Il nome resta, cambia solo l'estensione."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qualita",
+      "h2": "Qualità, peso e compatibilità",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**92%** è il punto giusto per la maggior parte delle foto: si vede come l'originale e il file non esplode.",
+            "Per e-mail e messaggi, **85%** taglia peso senza che sullo schermo si noti.",
+            "Il **100%** ha senso solo se continuerai a ritoccare: il file cresce molto in cambio di quasi nulla di visibile.",
+            "Se la foto va su un sito o in un modulo con limite di peso, imposta una **dimensione massima** di 2048 px sul lato lungo.",
+            "I metadati (GPS, modello della fotocamera) non passano al JPG e di una Live Photo resta solo l'immagine fissa.",
+            "Il JPG risultante si apre su Windows, Android, TV e stampanti senza installare nulla."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problemi",
+      "h2": "Se qualcosa non va come previsto",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Il JPG pesa più dell'HEIC? È normale: l'HEIC comprime meglio. Abbassa la qualità a 85–90% o riduci la dimensione massima.",
+            "La scheda si ricarica con tante foto? È la memoria del dispositivo: converti in gruppi più piccoli.",
+            "Ti serve una copia senza perdita da modificare? Prova [HEIC in PNG](/it/heic-to-png). La foto va su un sito? [HEIC in WebP](/it/heic-to-webp) peserà meno.",
+            "Hai un'intera cartella? Il [convertitore in batch](/it/batch-heic-converter) ti fa scaricare tutto in uno ZIP, e dalla [pagina principale](/it) puoi scegliere qualsiasi formato."
+          ]
+        }
+      ]
+    }
+  ],
+  "/heic-to-png": [
+    {
+      "id": "perche-png",
+      "h2": "Quando il PNG vale la pena",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Il PNG non è fatto per mandare foto su WhatsApp: pesa troppo. È fatto per quando la foto deve continuare a lavorare — un ritocco in Photoshop, un ritaglio in Figma, una composizione in Canva — e non vuoi che ogni salvataggio degradi l'immagine come fa il JPG."
+        },
+        {
+          "t": "p",
+          "text": "Convertendo da HEIC a PNG, i pixel decodificati dall'HEIC vengono salvati così come sono, senza un altro giro di compressione con perdita. Onestà vuole però che l'HEIC era già compresso dal telefono: il PNG conserva ciò che c'è, non recupera ciò che si è perso allo scatto."
+        }
+      ]
+    },
+    {
+      "id": "passaggi",
+      "h2": "Come convertire HEIC in PNG, passo dopo passo",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Lascia cadere i file .heic o .heif nel riquadro, oppure selezionali dal file manager.",
+            "Controlla che il formato di uscita sia PNG: non c'è un cursore della qualità, perché non c'è perdita da regolare.",
+            "Se il peso ti preoccupa, imposta una dimensione massima prima di convertire.",
+            "Premi Converti e scarica i PNG uno a uno o in uno ZIP, con il nome originale."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qualita",
+      "h2": "Peso, trasparenza e metadati",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Aspetto",
+            "Cosa aspettarsi"
+          ],
+          "rows": [
+            [
+              "Peso del file",
+              "Diverse volte quello dell'HEIC o di un JPG: è il prezzo di non perdere pixel"
+            ],
+            [
+              "Qualità",
+              "Senza perdita rispetto a quanto decodificato dall'HEIC; nessun cursore"
+            ],
+            [
+              "Trasparenza",
+              "Il PNG supporta il canale alfa, ma una normale foto iPhone non ha zone trasparenti da conservare"
+            ],
+            [
+              "Metadati",
+              "GPS e dati della fotocamera non passano al PNG"
+            ],
+            [
+              "Live Photo",
+              "Viene salvata solo l'immagine fissa, senza il breve video"
+            ],
+            [
+              "Compatibilità",
+              "Si apre su Windows, Android, browser e praticamente ogni editor"
+            ]
+          ],
+          "caption": "Cosa ottieni convertendo HEIC in PNG"
+        },
+        {
+          "t": "note",
+          "text": "Se il PNG finirà su un sito, probabilmente ti conviene un JPG o un WebP: la differenza di peso si sente nei tempi di caricamento."
+        }
+      ]
+    },
+    {
+      "id": "problemi",
+      "h2": "Problemi frequenti con il PNG",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Il file è enorme? Riduci la dimensione massima a 2048 px o chiediti se il PNG serve davvero: per condividere basta [HEIC in JPG](/it/heic-to-jpg).",
+            "Il batch si interrompe sul telefono? I PNG occupano molta memoria mentre vengono generati: converti poche foto alla volta.",
+            "Ti aspettavi lo sfondo trasparente? Convertire non scontorna il soggetto: quello lo fa un editor, non un cambio di formato.",
+            "Per le immagini web prova [HEIC in WebP](/it/heic-to-webp), per intere cartelle il [convertitore in batch](/it/batch-heic-converter), e nella [pagina principale](/it) trovi tutti i formati."
+          ]
+        }
+      ]
+    }
+  ],
+  "/heic-to-webp": [
+    {
+      "id": "perche-webp",
+      "h2": "Da HEIC a WebP: pensato per pubblicare",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Se le foto dell'iPhone finiranno su un blog, un negozio o il sito della tua attività, il formato che rende meglio non è il JPG ma WebP. Google, che l'ha creato, quantifica il risparmio nel 25–34% rispetto a JPEG di qualità comparabile, e in una pagina con venti foto questo si traduce in un caricamento sensibilmente più rapido."
+        },
+        {
+          "t": "p",
+          "text": "Il rovescio è la compatibilità: i browser attuali lo mostrano senza problemi, ma alcuni editor datati, client e-mail e servizi di stampa ancora si inceppano su WebP. Per pubblicare sul web è ideale; per mandare foto ai parenti, meglio JPG."
+        }
+      ]
+    },
+    {
+      "id": "passaggi",
+      "h2": "Come convertire HEIC in WebP, passo dopo passo",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Trascina le foto .heic o .heif nel riquadro qui sopra.",
+            "Scegli WebP e regola la qualità: tra il 75 e l'85% di solito basta per il web.",
+            "Imposta una dimensione massima coerente con il layout, per esempio 1600 o 2048 px sul lato lungo.",
+            "Converti e scarica i WebP uno a uno o in uno ZIP, pronti da caricare sul sito."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qualita",
+      "h2": "Impostazioni che funzionano sul web",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**Qualità 75–85%**: la fascia abituale per le foto web; sopra il 90% il peso sale in fretta.",
+            "**Dimensione massima 1600–2048 px**: più che sufficiente per la maggior parte di colonne e intestazioni.",
+            "Il WebP generato qui è con perdita; se ti serve senza perdita, usa PNG.",
+            "Chrome, Edge e Firefox sanno salvare WebP; alcuni browser, come Safari, potrebbero non riuscirci, e il convertitore te lo segnalerà.",
+            "I metadati GPS non passano al file, cosa gradita se pubblichi foto scattate a casa.",
+            "Di una Live Photo viene convertita solo l'immagine fissa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problemi",
+      "h2": "Se WebP ti crea problemi",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Il browser non riesce a salvare WebP? Prova Chrome o Edge, oppure nel frattempo converti in [JPG](/it/heic-to-jpg).",
+            "Un'app o una tipografia rifiuta il file? È la compatibilità di WebP fuori dal browser: in quei casi usa [HEIC in JPG](/it/heic-to-jpg).",
+            "Devi modificare senza perdita prima di pubblicare? Passa prima da [HEIC in PNG](/it/heic-to-png).",
+            "Per convertire l'intera cartella di un articolo, il [convertitore in batch](/it/batch-heic-converter) e la [pagina principale](/it) ti evitano di andare foto per foto."
+          ]
+        }
+      ]
+    }
+  ],
+  "/batch-heic-converter": [
+    {
+      "id": "perche-batch",
+      "h2": "Convertire l'intera cartella in una volta",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Dopo un viaggio, o svuotando l'iPhone sul computer, è normale ritrovarsi con decine o centinaia di file .heic che Windows non apre. Andare foto per foto sarebbe una tortura: qui li aggiungi tutti, scegli il formato una sola volta e scarichi uno ZIP con tutto convertito."
+        },
+        {
+          "t": "p",
+          "text": "Le foto vengono elaborate una a una, in coda, non tutte insieme. Suona meno spettacolare, ma ogni conversione consuma molta memoria ed è la coda a evitare che la scheda crolli a metà batch. Ogni file mostra il suo stato e se uno fallisce, gli altri continuano."
+        }
+      ]
+    },
+    {
+      "id": "passaggi",
+      "h2": "Come convertire in batch, passo dopo passo",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Seleziona i file: apri la cartella e premi Ctrl+A (⌘+A su Mac), oppure trascina il gruppo nel riquadro.",
+            "Scegli il formato di uscita e, se vuoi, qualità e dimensione massima per tutto il batch.",
+            "Premi Converti e lascia che la coda avanzi; sul telefono tieni lo schermo acceso.",
+            "Scarica lo ZIP con tutti i risultati. I nomi restano e i duplicati ricevono (2) per non sovrascriversi."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qualita",
+      "h2": "Scegliere formato e dimensione per un batch",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Formato",
+            "Per quale batch è adatto"
+          ],
+          "rows": [
+            [
+              "JPG",
+              "Il tuttofare: condividere, archiviare, stampare. Qualità 92% predefinita"
+            ],
+            [
+              "PNG",
+              "Solo se continuerai a modificare: file pesanti e batch più lento"
+            ],
+            [
+              "WebP",
+              "Immagini per un sito o blog, con qualità 75–85%"
+            ],
+            [
+              "PDF",
+              "Riunire le foto in un documento, volendo in un unico PDF"
+            ]
+          ],
+          "caption": "Formato in base alla destinazione del batch"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Una dimensione massima di **2048 px** accelera il batch e alleggerisce lo ZIP senza che a schermo si noti.",
+            "Lo strumento non impone un limite di file: decide la memoria del tuo dispositivo.",
+            "I metadati GPS non passano in nessun file del batch e le Live Photo restano immagini fisse."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problemi",
+      "h2": "Se il batch si blocca",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "La scheda si ricarica? Dividi il batch: sul telefono gruppi da 20–50 foto vanno meglio di uno da duecento.",
+            "Una foto precisa fallisce sempre? Potrebbe essere copiata a metà o non essere un vero HEIC: il resto del batch non ne risente.",
+            "Ti serve un formato specifico? Ci sono pagine dedicate a [HEIC in JPG](/it/heic-to-jpg), [HEIC in PNG](/it/heic-to-png) e [HEIC in WebP](/it/heic-to-webp).",
+            "Dalla [pagina principale](/it) puoi convertire singole foto in qualsiasi formato, PDF compreso."
+          ]
+        }
+      ]
+    }
+  ]
+}

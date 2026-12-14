@@ -2,50 +2,25 @@
   "/": {
     "slug": "",
     "path": "/nl",
-    "title": "HEIC-converter – HEIC naar JPG, PNG, WebP en PDF, gratis | HEIC2",
-    "description": "Zet iPhone-foto’s in HEIC om naar JPG, PNG, WebP of PDF in je browser. Je foto’s verlaten je apparaat niet. Bulkconversie en ZIP-download – gratis, zonder account.",
-    "h1": "HEIC-foto’s converteren naar JPG, PNG, WebP of PDF",
+    "title": "HEIC-converter online – HEIC naar JPG, PNG en WebP | HEIC2",
+    "description": "Zet HEIC-foto's van je iPhone online om naar JPG, PNG, WebP of PDF in je browser. Foto's worden niet geüpload. Bulkconversie en ZIP-download – gratis.",
+    "h1": "HEIC online converteren naar JPG, PNG, WebP of PDF",
     "subheading": "Zet je iPhone-foto’s hieronder neer. Ze worden op je apparaat geconverteerd, dus er wordt niets geüpload – geen account, geen watermerk.",
     "badge": "",
     "defaultFormat": "jpeg",
     "keywords": [
-      "heic converter",
       "heic naar jpg",
+      "heic converter online",
+      "heic to jpg",
       "heic naar png",
-      "heic naar pdf",
-      "iphone foto jpg"
+      "heic naar webp",
+      "iphone foto naar jpg"
     ],
     "features": [
       "Geconverteerd op je apparaat – foto’s worden niet geüpload",
       "Uitvoer in JPG, PNG, WebP en PDF",
       "Bulkconversie met ZIP-download",
       "Instelbare kwaliteit en maximale afmeting"
-    ],
-    "faqs": [
-      {
-        "question": "Wat is een HEIC-bestand?",
-        "answer": "HEIC is het beeldformaat dat Apple sinds iOS 11 standaard gebruikt. Het gebruikt HEVC-compressie en is bij vergelijkbare beeldkwaliteit kleiner dan JPG, maar minder compatibel."
-      },
-      {
-        "question": "Worden mijn foto’s naar een server geüpload?",
-        "answer": "Nee. Het HEIC-bestand wordt in je browser met WebAssembly gedecodeerd en opnieuw gecodeerd. Op het tabblad Netwerk van de ontwikkelaarstools zie je zelf dat de foto nergens naartoe wordt gestuurd."
-      },
-      {
-        "question": "Naar welk formaat moet ik converteren?",
-        "answer": "Twijfel je, kies dan JPG: dat opent vrijwel overal. Kies PNG voor een verliesvrije kopie om te bewerken, WebP voor websites en PDF als je een document nodig hebt."
-      },
-      {
-        "question": "Verlaagt converteren de kwaliteit?",
-        "answer": "JPG is een formaat met verlies, dus er gaat wat detail verloren. Bij 90–92% kwaliteit is het verschil nauwelijks te zien. PNG bewaart de gedecodeerde pixels precies."
-      },
-      {
-        "question": "Behouden geconverteerde bestanden locatie en cameragegevens?",
-        "answer": "Nee. De foto wordt in je browser opnieuw getekend en gecodeerd, dus metagegevens zoals gps-locatie en cameramodel blijven niet behouden."
-      },
-      {
-        "question": "Hoeveel foto’s kan ik tegelijk converteren?",
-        "answer": "We stellen geen limiet in; het geheugen van je apparaat bepaalt het. Een computer verwerkt grote reeksen, op een telefoon zijn 20–50 foto’s per keer verstandig. Is het geheugen krap, converteer dan minder foto’s of verklein de maximale afmeting."
-      }
     ],
     "tableData": [
       {
@@ -75,6 +50,323 @@
         "transparency": "Nee",
         "compatibility": "Elke pdf-lezer",
         "bestFor": "Documenten, formulieren, afdrukken"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wat is een HEIC-bestand?",
+        "answer": "HEIC is het beeldformaat dat Apple sinds iOS 11 standaard gebruikt. Het gebruikt HEVC-compressie en is bij vergelijkbare beeldkwaliteit kleiner dan JPG, maar minder compatibel."
+      },
+      {
+        "question": "Worden mijn foto’s naar een server geüpload?",
+        "answer": "Nee. Het HEIC-bestand wordt in je browser met WebAssembly gedecodeerd en opnieuw gecodeerd. Op het tabblad Netwerk van de ontwikkelaarstools zie je zelf dat de foto nergens naartoe wordt gestuurd."
+      },
+      {
+        "question": "Naar welk formaat moet ik converteren?",
+        "answer": "Twijfel je, kies dan JPG: dat opent vrijwel overal. Kies PNG voor een verliesvrije kopie om te bewerken, WebP voor websites en PDF als je een document nodig hebt."
+      },
+      {
+        "question": "Verlaagt converteren de kwaliteit?",
+        "answer": "JPG is een formaat met verlies, dus er gaat wat detail verloren. Bij 90–92% kwaliteit is het verschil nauwelijks te zien. PNG bewaart de gedecodeerde pixels precies."
+      },
+      {
+        "question": "Behouden geconverteerde bestanden locatie en cameragegevens?",
+        "answer": "Nee. De foto wordt in je browser opnieuw getekend en gecodeerd, dus metagegevens zoals gps-locatie en cameramodel blijven niet behouden."
+      },
+      {
+        "question": "Hoeveel foto’s kan ik tegelijk converteren?",
+        "answer": "We stellen geen limiet in; het geheugen van je apparaat bepaalt het. Een computer verwerkt grote reeksen, op een telefoon zijn 20–50 foto’s per keer verstandig. Is het geheugen krap, converteer dan minder foto’s of verklein de maximale afmeting."
+      },
+      {
+        "question": "Wat gebeurt er met Live Photos?",
+        "answer": "Alleen het stilstaande beeld van een Live Photo wordt omgezet. Het korte filmpje dat erbij hoort, zit niet in de JPG-, PNG-, WebP- of PDF-uitvoer."
+      },
+      {
+        "question": "Kan ik mijn iPhone direct JPG laten opslaan?",
+        "answer": "Ja. Ga naar Instellingen > Camera > Structuren en kies Meest compatibel. Nieuwe foto's worden dan als JPEG opgeslagen; foto's die je al hebt gemaakt, blijven HEIC en kun je hier omzetten."
+      }
+    ]
+  },
+  "/heic-to-jpg": {
+    "slug": "heic-to-jpg",
+    "path": "/nl/heic-to-jpg",
+    "title": "HEIC naar JPG converteren online – gratis, geen upload | HEIC2",
+    "description": "Zet HEIC online gratis om naar JPG, direct in je browser – je foto's worden niet geüpload. Bulkconversie, kwaliteit of afmeting instellen en downloaden als ZIP.",
+    "h1": "HEIC naar JPG converteren online",
+    "subheading": "Maak van HEIC-foto's van je iPhone JPG-bestanden die openen op Windows, Android, websites en printers. Omgezet op je apparaat, nooit geüpload.",
+    "badge": "Meest gebruikt",
+    "defaultFormat": "jpeg",
+    "keywords": [
+      "heic naar jpg",
+      "heic to jpg",
+      "heic naar jpeg",
+      "iphone foto naar jpg",
+      "heic jpg bulk",
+      "heic omzetten naar jpg"
+    ],
+    "features": [
+      "JPG-uitvoer die vrijwel overal opent",
+      "Kwaliteit van 50% tot 100%, standaard 92%",
+      "Optionele maximale afmeting voor kleinere bestanden",
+      "Bulkconversie met ZIP-download"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC (je foto)",
+        "compression": "HEVC-compressie, zeer efficiënt",
+        "transparency": "Door het formaat ondersteund",
+        "compatibility": "Apple-apparaten; andere systemen hebben vaak extra software nodig",
+        "bestFor": "Foto's bewaren op een iPhone"
+      },
+      {
+        "formatName": "JPG (omgezet)",
+        "compression": "Verliesgevend (kwaliteit 50–100%)",
+        "transparency": "Nee",
+        "compatibility": "Opent op vrijwel elk apparaat, elke app en printer",
+        "bestFor": "Delen, e-mail, uploads, printen"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hoe zet ik HEIC om naar JPG zonder software te installeren?",
+        "answer": "Open deze pagina in Chrome, Edge, Firefox of Safari, sleep je .heic- of .heif-bestanden in het vak en kies JPG. Klik op converteren en download de bestanden los of als ZIP. Er hoeft niets geïnstalleerd te worden en je hebt geen account nodig."
+      },
+      {
+        "question": "Welke kwaliteit moet ik voor JPG kiezen?",
+        "answer": "De standaard van 92% is voor dagelijks gebruik een goede balans. Voor e-mail en berichten is 85% genoeg; 100% is alleen zinvol als je het bestand nog gaat bewerken, want het wordt dan veel groter zonder zichtbaar verschil."
+      },
+      {
+        "question": "Wordt de JPG groter dan de HEIC?",
+        "answer": "Meestal wel. HEIC comprimeert efficiënter dan JPG, dus een JPG van vergelijkbare kwaliteit is doorgaans merkbaar groter. Verlaag de kwaliteit iets of stel een maximale afmeting in als de bestandsgrootte telt."
+      },
+      {
+        "question": "Is JPG hetzelfde als JPEG?",
+        "answer": "Ja, JPG en JPEG zijn hetzelfde formaat; de extensie van drie letters komt uit oudere systemen. Deze tool slaat bestanden op als .jpg, wat vrijwel elke app accepteert."
+      },
+      {
+        "question": "Kan mijn iPhone direct JPG opslaan in plaats van HEIC?",
+        "answer": "Ja. Ga naar Instellingen > Camera > Structuren en kies Meest compatibel. Nieuwe foto's worden dan JPEG. Foto's die je al hebt, blijven HEIC en kun je hier omzetten."
+      },
+      {
+        "question": "Moet ik foto's omzetten voordat ik ze naar iemand stuur?",
+        "answer": "Vaak niet. Als je een foto vanaf je iPhone deelt via veel apps, kan iOS automatisch een compatibele versie sturen. Omzetten is vooral nodig als je originele bestanden naar een computer kopieert of uploadt naar een website die HEIC weigert."
+      },
+      {
+        "question": "Worden mijn foto's geüpload? Blijft de locatie in het bestand staan?",
+        "answer": "Nee, de conversie gebeurt in je browser. Je kunt het zelf controleren via het tabblad Network in de ontwikkelaarstools. De JPG bevat ook geen GPS-locatie of cameramodel; bewaar het originele HEIC-bestand als je die gegevens nodig hebt."
+      }
+    ]
+  },
+  "/heic-to-png": {
+    "slug": "heic-to-png",
+    "path": "/nl/heic-to-png",
+    "title": "HEIC naar PNG converteren online – verliesvrij | HEIC2",
+    "description": "Zet HEIC online gratis om naar PNG zonder je foto's te uploaden. Verliesvrije uitvoer voor bewerking en ontwerp, met bulkconversie en ZIP-download.",
+    "h1": "HEIC naar PNG converteren online",
+    "subheading": "Bewaar HEIC-foto's van je iPhone als verliesvrije PNG voor bewerkings- en ontwerpprogramma's. Omgezet in je browser – niets wordt geüpload.",
+    "badge": "Verliesvrij",
+    "defaultFormat": "png",
+    "keywords": [
+      "heic naar png",
+      "heic to png",
+      "heic png verliesvrij",
+      "iphone foto naar png",
+      "heic png bulk"
+    ],
+    "features": [
+      "Verliesvrije PNG-uitvoer, geen kwaliteitschuif nodig",
+      "Werkt met Photoshop, Figma, Canva en andere editors",
+      "Optionele maximale afmeting om bestanden beheersbaar te houden",
+      "Bulkconversie met ZIP-download"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC (je foto)",
+        "compression": "HEVC-compressie, zeer efficiënt",
+        "transparency": "Door het formaat ondersteund",
+        "compatibility": "Apple-apparaten; andere systemen hebben vaak extra software nodig",
+        "bestFor": "Foto's bewaren op een iPhone"
+      },
+      {
+        "formatName": "PNG (omgezet)",
+        "compression": "Verliesvrij (DEFLATE)",
+        "transparency": "Ja (alfakanaal)",
+        "compatibility": "Opent op vrijwel elk apparaat, elke app en browser",
+        "bestFor": "Bewerken, ontwerp, verliesvrije werkkopieën"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Wanneer kies ik PNG in plaats van JPG?",
+        "answer": "Kies PNG als je de afbeelding verder gaat bewerken, een verliesvrije kopie van de gedecodeerde pixels wilt, of als een ontwerpprogramma specifiek om PNG vraagt. Om foto's gewoon te delen is JPG kleiner en net zo compatibel."
+      },
+      {
+        "question": "Waarom is de PNG zoveel groter dan de HEIC?",
+        "answer": "PNG bewaart elke pixel zonder verliesgevende compressie, terwijl HEIC geavanceerde verliesgevende compressie gebruikt. Een foto als PNG is vaak meerdere keren groter dan dezelfde foto als HEIC of JPG."
+      },
+      {
+        "question": "Is HEIC naar PNG echt verliesvrij?",
+        "answer": "De PNG bewaart precies de pixels die uit de HEIC zijn gedecodeerd, zonder extra verlies. Maar de HEIC zelf was door de telefoon al gecomprimeerd, dus detail dat toen verdween, komt niet terug."
+      },
+      {
+        "question": "Krijgt mijn PNG een transparante achtergrond?",
+        "answer": "Gewone iPhone-foto's hebben geen transparante delen, dus PNG voegt geen transparantie toe. Het formaat bewaart het beeld alleen verliesvrij."
+      },
+      {
+        "question": "Is er een kwaliteitsinstelling voor PNG?",
+        "answer": "Nee. PNG is verliesvrij, dus de kwaliteitschuif blijft verborgen. Om het bestand kleiner te maken gebruik je de maximale afmeting om de foto te verkleinen."
+      },
+      {
+        "question": "Kan ik veel HEIC-bestanden tegelijk naar PNG omzetten?",
+        "answer": "Ja, voeg zoveel bestanden toe als je apparaat aankan en download het resultaat als één ZIP. Omdat PNG-bestanden groot zijn, kun je op een telefoon beter in kleinere batches werken."
+      }
+    ]
+  },
+  "/heic-to-webp": {
+    "slug": "heic-to-webp",
+    "path": "/nl/heic-to-webp",
+    "title": "HEIC naar WebP converteren online – kleiner voor web | HEIC2",
+    "description": "Zet HEIC online gratis om naar WebP in je browser en maak afbeeldingen voor websites en blogs kleiner. Geen upload, bulkconversie en instelbare kwaliteit.",
+    "h1": "HEIC naar WebP converteren online",
+    "subheading": "Zet HEIC-foto's van je iPhone om naar WebP voor snellere websites en blogs. Gebeurt in je browser – niets wordt geüpload.",
+    "badge": "Voor websites",
+    "defaultFormat": "webp",
+    "keywords": [
+      "heic naar webp",
+      "heic to webp",
+      "heic webp online",
+      "heic webp bulk",
+      "iphone foto naar webp"
+    ],
+    "features": [
+      "Kleinere bestanden dan JPG voor webgebruik",
+      "Kwaliteit en maximale afmeting instelbaar",
+      "Werkt in Chrome, Edge en Firefox",
+      "Bulkconversie met ZIP-download"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC (je foto)",
+        "compression": "HEVC-compressie, zeer efficiënt",
+        "transparency": "Door het formaat ondersteund",
+        "compatibility": "Apple-apparaten; andere systemen hebben vaak extra software nodig",
+        "bestFor": "Foto's bewaren op een iPhone"
+      },
+      {
+        "formatName": "WebP (omgezet)",
+        "compression": "Verliesgevend (kwaliteit 50–100%)",
+        "transparency": "Ja",
+        "compatibility": "Moderne browsers en veel apps",
+        "bestFor": "Websites, blogs, webshops"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Waarom HEIC omzetten naar WebP?",
+        "answer": "WebP is gemaakt voor het web. Volgens Google zijn WebP-afbeeldingen bij gelijke kwaliteit 25–34% kleiner dan vergelijkbare JPEG's, waardoor pagina's sneller laden."
+      },
+      {
+        "question": "Welke browsers kunnen WebP opslaan?",
+        "answer": "Chrome, Edge en Firefox kunnen WebP coderen. Sommige browsers, waaronder Safari, kunnen dat mogelijk niet. Als je browser het niet kan, zegt de converter dat eerlijk in plaats van een verkeerd gelabeld bestand te maken – wissel van browser of kies JPG of PNG."
+      },
+      {
+        "question": "Kan elke website en app WebP openen?",
+        "answer": "Alle huidige grote browsers tonen WebP. Sommige oudere apps, e-mailprogramma's, printdiensten en editors nog niet, dus bewaar een JPG-kopie als het bestand overal moet werken."
+      },
+      {
+        "question": "Welke WebP-kwaliteit kies ik voor het web?",
+        "answer": "Een kwaliteit van 75–85% is gebruikelijk voor webfoto's, en een maximale afmeting van 1600–2048 pixels aan de lange zijde is voor de meeste lay-outs genoeg."
+      },
+      {
+        "question": "Maakt dit verliesgevende of verliesvrije WebP?",
+        "answer": "Verliesgevende WebP, volgens de kwaliteitschuif. Heb je een verliesvrije kopie nodig, kies dan PNG."
+      },
+      {
+        "question": "Helpt WebP mijn SEO?",
+        "answer": "Kleinere afbeeldingen laten pagina's sneller laden, en snelheid is een van de signalen waar Google naar kijkt. Afbeeldingsgrootte alleen laat een pagina niet stijgen, maar het lost wel een veelvoorkomend prestatieprobleem op."
+      }
+    ]
+  },
+  "/batch-heic-converter": {
+    "slug": "batch-heic-converter",
+    "path": "/nl/batch-heic-converter",
+    "title": "Bulk-HEIC-converter online – veel foto's tegelijk | HEIC2",
+    "description": "Zet veel HEIC-foto's in één keer om naar JPG, PNG, WebP of PDF. Alles draait in je browser – niets wordt geüpload. Download het resultaat als één ZIP.",
+    "h1": "Bulk-HEIC-converter online",
+    "subheading": "Voeg een hele map iPhone-foto's toe, zet ze samen om en download één ZIP. De bestanden blijven op je apparaat.",
+    "badge": "Bulk & ZIP",
+    "defaultFormat": "jpeg",
+    "keywords": [
+      "bulk heic converter",
+      "heic bulk naar jpg",
+      "meerdere heic bestanden omzetten",
+      "heic naar jpg bulk",
+      "heic converter zip"
+    ],
+    "features": [
+      "Veel bestanden in één keer toevoegen",
+      "Voortgang per bestand; één fout stopt de rest niet",
+      "Eén ZIP-download met alle resultaten",
+      "Dezelfde indeling, kwaliteit en afmeting voor de hele batch"
+    ],
+    "tableData": [
+      {
+        "formatName": "JPG",
+        "compression": "Met verlies (kwaliteit 50–100%)",
+        "transparency": "Nee",
+        "compatibility": "Opent op vrijwel elk apparaat, elke app en printer",
+        "bestFor": "Delen, e-mail, sociale media, afdrukken"
+      },
+      {
+        "formatName": "PNG",
+        "compression": "Verliesvrij",
+        "transparency": "Ja",
+        "compatibility": "Opent op vrijwel elk apparaat en elke app",
+        "bestFor": "Bewerken, afbeeldingen, verliesvrije kopie"
+      },
+      {
+        "formatName": "WebP",
+        "compression": "Met verlies (kwaliteit 50–100%)",
+        "transparency": "Ja",
+        "compatibility": "Moderne browsers en veel apps",
+        "bestFor": "Websites en blogs"
+      },
+      {
+        "formatName": "PDF",
+        "compression": "JPEG-afbeelding in een pdf-pagina",
+        "transparency": "Nee",
+        "compatibility": "Elke pdf-lezer",
+        "bestFor": "Documenten, formulieren, afdrukken"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hoeveel HEIC-foto's kan ik tegelijk omzetten?",
+        "answer": "Er is geen vast maximum. Het geheugen van je apparaat is de echte grens: een laptop of desktop verwerkt grote batches, een telefoon voelt zich beter bij 20–50 foto's per keer. Wordt een tabblad traag of laadt het opnieuw, zet dan minder foto's per batch om."
+      },
+      {
+        "question": "Worden foto's parallel omgezet?",
+        "answer": "Eén voor één, in een wachtrij. Een foto omzetten kost veel geheugen, dus een wachtrij houdt je browser stabiel. Elk bestand toont een eigen status en één mislukt bestand stopt de rest niet."
+      },
+      {
+        "question": "Hoe selecteer ik een hele map?",
+        "answer": "Klik op bestanden kiezen, open de map, druk op Ctrl+A (⌘+A op een Mac) om alles te selecteren en bevestig. Je kunt een groep geselecteerde bestanden ook in het vak slepen."
+      },
+      {
+        "question": "Hoe download ik alle omgezette foto's?",
+        "answer": "Gebruik de knop om alles als ZIP te downloaden. De ZIP bevat elk omgezet bestand. Hebben twee foto's dezelfde naam, dan krijgt de tweede (2) erachter, zodat niets wordt overschreven."
+      },
+      {
+        "question": "Kan ik een batch samenvoegen tot één PDF?",
+        "answer": "Ja. Kies PDF als formaat en zet de optie aan om alle foto's in één PDF te combineren. De pagina's volgen de volgorde van de lijst."
+      },
+      {
+        "question": "Hoe maak ik een grote batch sneller?",
+        "answer": "Stel een maximale afmeting in, bijvoorbeeld 2048 px. Kleinere foto's coderen sneller en geven kleinere downloads. Sluit andere zware tabbladen en houd op een telefoon het scherm wakker terwijl de batch loopt."
+      },
+      {
+        "question": "Worden foto's bij bulkconversie geüpload? Blijven gegevens behouden?",
+        "answer": "Nee, elke foto wordt in je browser omgezet; controleer het gerust via het tabblad Network in de ontwikkelaarstools. GPS-locatie en cameragegevens gaan niet mee, en van een Live Photo blijft alleen het stilstaande beeld over."
       }
     ]
   }

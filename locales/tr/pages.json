@@ -2,16 +2,17 @@
   "/": {
     "slug": "",
     "path": "/tr",
-    "title": "HEIC Dönüştürücü – HEIC’i JPG, PNG, WebP, PDF’e Çevirin | HEIC2",
-    "description": "iPhone HEIC fotoğraflarını tarayıcıda JPG, PNG, WebP veya PDF’e dönüştürün. Fotoğraflar cihazınızdan çıkmaz. Toplu dönüştürme ve ZIP indirme – ücretsiz.",
-    "h1": "HEIC fotoğrafları JPG, PNG, WebP veya PDF’e dönüştürün",
+    "title": "HEIC Dönüştürücü Online: JPG, PNG, WebP, PDF'e Çevirin | HEIC2",
+    "description": "iPhone HEIC fotoğraflarını online olarak JPG, PNG, WebP veya PDF'e dönüştürün. Program kurmadan, tarayıcıda çalışır; fotoğraflar yüklenmez. Toplu dönüştürme ve ZIP indirme de var.",
+    "h1": "HEIC fotoğrafları online JPG, PNG, WebP veya PDF'e dönüştürün",
     "subheading": "iPhone fotoğraflarınızı aşağıya bırakın. Dönüştürme cihazınızda yapılır, hiçbir şey yüklenmez; hesap da filigran da yok.",
     "badge": "",
     "defaultFormat": "jpeg",
     "keywords": [
-      "heic dönüştürücü",
+      "heic dönüştürücü online",
       "heic jpg çevir",
-      "heic png",
+      "heic png çevir",
+      "heic webp",
       "heic pdf",
       "iphone fotoğraf jpg"
     ],
@@ -20,32 +21,6 @@
       "JPG, PNG, WebP ve PDF çıktısı",
       "Toplu dönüştürme ve ZIP indirme",
       "Ayarlanabilir kalite ve en büyük boyut"
-    ],
-    "faqs": [
-      {
-        "question": "HEIC dosyası nedir?",
-        "answer": "HEIC, Apple’ın iOS 11’den beri varsayılan olarak kullandığı görüntü biçimidir. HEVC sıkıştırması kullandığı için benzer görüntü kalitesinde JPG’den küçüktür ama uyumluluğu daha düşüktür."
-      },
-      {
-        "question": "Fotoğraflarım sunucuya yükleniyor mu?",
-        "answer": "Hayır. HEIC dosyası tarayıcınızın içinde WebAssembly ile çözülüp yeniden kodlanır. Geliştirici araçlarının Ağ sekmesinde fotoğrafın hiçbir yere gönderilmediğini kendiniz görebilirsiniz."
-      },
-      {
-        "question": "Hangi biçime dönüştürmeliyim?",
-        "answer": "Emin değilseniz JPG seçin; hemen her yerde açılır. Düzenleme için kayıpsız kopya gerekiyorsa PNG, web siteleri için WebP, belge gerektiğinde PDF seçin."
-      },
-      {
-        "question": "Dönüştürmek kaliteyi düşürür mü?",
-        "answer": "JPG kayıplı bir biçimdir, bu yüzden bir miktar ayrıntı atılır. %90–92 kalitede fark çok zor fark edilir. PNG ise çözülen pikselleri olduğu gibi korur."
-      },
-      {
-        "question": "Dönüştürülen dosyalar konumu ve kamera bilgisini korur mu?",
-        "answer": "Hayır. Fotoğraf tarayıcıda yeniden çizilip kodlandığı için GPS konumu ve kamera modeli gibi meta veriler taşınmaz."
-      },
-      {
-        "question": "Aynı anda kaç fotoğraf dönüştürebilirim?",
-        "answer": "Bir sınır koymuyoruz; belirleyici olan cihazınızın belleğidir. Bilgisayar büyük gruplarla başa çıkar, telefonda bir seferde 20–50 fotoğraf önerilir. Bellek yetmezse daha az fotoğraf dönüştürün veya en büyük boyutu küçültün."
-      }
     ],
     "tableData": [
       {
@@ -75,6 +50,334 @@
         "transparency": "Hayır",
         "compatibility": "Her PDF okuyucu",
         "bestFor": "Belgeler, formlar, baskı"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "HEIC dosyası nedir?",
+        "answer": "HEIC, Apple’ın iOS 11’den beri varsayılan olarak kullandığı görüntü biçimidir. HEVC sıkıştırması kullandığı için benzer görüntü kalitesinde JPG’den küçüktür ama uyumluluğu daha düşüktür."
+      },
+      {
+        "question": "Fotoğraflarım sunucuya yükleniyor mu?",
+        "answer": "Hayır. HEIC dosyası tarayıcınızın içinde WebAssembly ile çözülüp yeniden kodlanır. Geliştirici araçlarının Ağ sekmesinde fotoğrafın hiçbir yere gönderilmediğini kendiniz görebilirsiniz."
+      },
+      {
+        "question": "Hangi biçime dönüştürmeliyim?",
+        "answer": "Emin değilseniz JPG seçin; hemen her yerde açılır. Düzenleme için kayıpsız kopya gerekiyorsa PNG, web siteleri için WebP, belge gerektiğinde PDF seçin."
+      },
+      {
+        "question": "Dönüştürmek kaliteyi düşürür mü?",
+        "answer": "JPG kayıplı bir biçimdir, bu yüzden bir miktar ayrıntı atılır. %90–92 kalitede fark çok zor fark edilir. PNG ise çözülen pikselleri olduğu gibi korur."
+      },
+      {
+        "question": "Dönüştürülen dosyalar konumu ve kamera bilgisini korur mu?",
+        "answer": "Hayır. Fotoğraf tarayıcıda yeniden çizilip kodlandığı için GPS konumu ve kamera modeli gibi meta veriler taşınmaz."
+      },
+      {
+        "question": "Aynı anda kaç fotoğraf dönüştürebilirim?",
+        "answer": "Bir sınır koymuyoruz; belirleyici olan cihazınızın belleğidir. Bilgisayar büyük gruplarla başa çıkar, telefonda bir seferde 20–50 fotoğraf önerilir. Bellek yetmezse daha az fotoğraf dönüştürün veya en büyük boyutu küçültün."
+      },
+      {
+        "question": "Live Photo'lara ne oluyor?",
+        "answer": "Yalnızca sabit görüntü dönüştürülür. Yanındaki kısa video JPG, PNG, WebP veya PDF çıktısının hiçbirine dahil değildir; video gerekiyorsa özgün Live Photo'yu saklayın."
+      },
+      {
+        "question": "iPhone'umun doğrudan JPG çekmesini sağlayabilir miyim?",
+        "answer": "Evet. Ayarlar > Kamera > Biçimler bölümünde En Uyumlu seçeneğini işaretleyin; yeni fotoğraflar JPEG kaydedilir. HEIC'den daha çok yer kaplar, zaten çekilmiş fotoğrafları burada dönüştürmek daha pratiktir."
+      }
+    ]
+  },
+  "/heic-to-jpg": {
+    "slug": "heic-to-jpg",
+    "path": "/tr/heic-to-jpg",
+    "title": "HEIC'den JPG'ye Online Dönüştür – Ücretsiz, Yüklemesiz | HEIC2",
+    "description": "HEIC'i online ve ücretsiz JPG'ye dönüştürün. Fotoğraflar tarayıcıda işlenir, sunucuya yüklenmez. Varsayılan kalite %92; toplu dönüştürme ve ZIP indirme desteklenir.",
+    "h1": "HEIC'den JPG'ye online dönüştürün",
+    "subheading": "Windows ve Android'de, web sitesi yükleme alanlarında ve baskı hizmetlerinde sorunsuz açılan JPG dosyaları elde edin. Dönüştürme cihazınızda yapılır, fotoğraflar dışarı çıkmaz.",
+    "badge": "En popüler",
+    "defaultFormat": "jpeg",
+    "keywords": [
+      "heic jpg çevir",
+      "heic jpg dönüştür",
+      "heic jpeg çevir",
+      "iphone fotoğraf jpg",
+      "toplu heic jpg",
+      "heic to jpg"
+    ],
+    "features": [
+      "Hemen her yerde açılan JPG çıktısı",
+      "Kalite %50–100 (varsayılan %92)",
+      "En büyük boyut ayarıyla daha hafif dosyalar",
+      "Toplu dönüştürüp ZIP ile kaydetme"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC (özgün fotoğraf)",
+        "compression": "HEVC tabanlı, çok verimli",
+        "transparency": "Biçim destekliyor",
+        "compatibility": "Apple cihazları ağırlıklı; başka ortamlarda ek yazılım gerekebilir",
+        "bestFor": "iPhone'da saklama"
+      },
+      {
+        "formatName": "JPG (dönüştürülmüş)",
+        "compression": "Kayıplı (kalite %50–100)",
+        "transparency": "Hayır",
+        "compatibility": "Hemen her cihaz, uygulama ve yazıcıda açılır",
+        "bestFor": "Paylaşım, e-posta, yükleme, baskı"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Program kurmadan HEIC'i JPG'ye çevirebilir miyim?",
+        "answer": "Evet. Chrome, Edge, Firefox veya Safari'de bu sayfayı açın, .heic / .heif dosyalarını bırakın ve JPG'yi seçin. Kurulum da üyelik de gerekmez."
+      },
+      {
+        "question": "JPG kalitesi kaç olmalı?",
+        "answer": "Varsayılan %92 günlük kullanım için dengeli bir seçimdir. E-posta ve mesajlaşma için %85 yeterlidir; %100'ü yalnızca düzenlemeye devam edecekseniz kullanın, dosya belirgin biçimde büyür."
+      },
+      {
+        "question": "JPG, özgün HEIC'den büyük mü olur?",
+        "answer": "Genellikle evet. HEIC daha verimli sıkıştırdığı için benzer görüntü kalitesinde JPG gözle görülür biçimde daha ağırdır. Boyut önemliyse kaliteyi biraz düşürün veya en büyük boyut belirleyin."
+      },
+      {
+        "question": "JPG ile JPEG farklı biçimler mi?",
+        "answer": "Aynı biçimdir. Uzantıların üç harfle sınırlı olduğu dönemden kalma .jpg ve .jpeg birlikte kullanılır. Bu araç .jpg olarak kaydeder ve her uygulama açar."
+      },
+      {
+        "question": "iPhone'umun doğrudan JPG kaydetmesini sağlayabilir miyim?",
+        "answer": "Ayarlar > Kamera > Biçimler bölümünde En Uyumlu'yu seçin; yeni fotoğraflar JPEG olur. Daha önce çekilmiş HEIC fotoğraflar değişmez, onları burada dönüştürün."
+      },
+      {
+        "question": "Birine göndermeden önce her zaman dönüştürmek gerekir mi?",
+        "answer": "Her zaman değil. iPhone'dan uygulamayla paylaşırken iOS çoğu zaman uyumlu bir sürüm gönderir. Dönüştürme asıl, özgün dosyaları bilgisayara kopyaladığınızda veya HEIC kabul etmeyen bir siteye yüklediğinizde gerekir."
+      },
+      {
+        "question": "Fotoğrafların yüklenmediğini kendim görebilir miyim?",
+        "answer": "Evet. Tarayıcının geliştirici araçlarında Ağ (Network) sekmesini açık bırakıp bir fotoğraf dönüştürün; fotoğrafın bir yere gönderildiğini görmezsiniz. İşlemin tamamı sekmenin içinde biter."
+      }
+    ]
+  },
+  "/heic-to-png": {
+    "slug": "heic-to-png",
+    "path": "/tr/heic-to-png",
+    "title": "HEIC'den PNG'ye Online Dönüştür – Kayıpsız, Yüklemesiz | HEIC2",
+    "description": "HEIC'i online ve ücretsiz PNG'ye dönüştürün. Fotoğraflar yüklenmez, tarayıcıda işlenir. Düzenleme ve tasarım için kayıpsız çıktı; toplu dönüştürme ve ZIP indirme desteklenir.",
+    "h1": "HEIC'den PNG'ye online dönüştürün",
+    "subheading": "iPhone HEIC fotoğraflarını düzenleme ve tasarım işlerinde doğrudan kullanabileceğiniz kayıpsız PNG dosyalarına çevirin. Dönüştürme tarayıcıda biter, fotoğraflar gönderilmez.",
+    "badge": "Kayıpsız",
+    "defaultFormat": "png",
+    "keywords": [
+      "heic png çevir",
+      "heic png dönüştür",
+      "heic png kayıpsız",
+      "iphone fotoğraf png",
+      "toplu heic png",
+      "heic to png"
+    ],
+    "features": [
+      "Kayıpsız PNG çıktısı (kalite kaydırıcısı gerekmez)",
+      "Photoshop, Figma, Canva ve benzerlerinde doğrudan kullanım",
+      "En büyük boyut ayarıyla boyut denetimi",
+      "Toplu dönüştürüp ZIP ile kaydetme"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC (özgün fotoğraf)",
+        "compression": "HEVC tabanlı, çok verimli",
+        "transparency": "Biçim destekliyor",
+        "compatibility": "Apple cihazları ağırlıklı; başka ortamlarda ek yazılım gerekebilir",
+        "bestFor": "iPhone'da saklama"
+      },
+      {
+        "formatName": "PNG (dönüştürülmüş)",
+        "compression": "Kayıpsız (DEFLATE)",
+        "transparency": "Evet (alfa kanalı)",
+        "compatibility": "Hemen her cihaz, uygulama ve tarayıcıda açılır",
+        "bestFor": "Düzenleme, grafik, kayıpsız çalışma kopyası"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "JPG yerine PNG'yi ne zaman seçmeliyim?",
+        "answer": "Düzenlemeye devam edecekseniz, çözülen pikselleri kayıpsız saklamak istiyorsanız ya da tasarım iş akışınız PNG istiyorsa. Yalnızca fotoğraf paylaşacaksanız JPG daha hafiftir ve uyumluluğu yeterlidir."
+      },
+      {
+        "question": "PNG neden HEIC'den çok daha büyük?",
+        "answer": "PNG pikselleri kayıpsız saklar, HEIC ise gelişmiş kayıplı sıkıştırma kullanır. Bir fotoğraf PNG olduğunda HEIC veya JPG'nin birkaç katına çıkması olağandır."
+      },
+      {
+        "question": "HEIC'den PNG'ye dönüşüm gerçekten kayıpsız mı?",
+        "answer": "PNG, HEIC'den çözülen pikselleri aynen saklar; ek kayıp olmaz. Ancak HEIC'in kendisi çekim anında sıkıştırılmıştır, o aşamada atılan ayrıntı geri gelmez."
+      },
+      {
+        "question": "PNG yapınca arka plan saydamlaşır mı?",
+        "answer": "Hayır. Olağan iPhone fotoğraflarında saydam alan yoktur, PNG'ye çevirmek arka planı değiştirmez. PNG'nin üstünlüğü saydamlık değil, kayıpsız saklamasıdır."
+      },
+      {
+        "question": "PNG için kalite ayarı var mı?",
+        "answer": "Yok. Kayıpsız olduğu için kalite kaydırıcısı gösterilmez. Boyutu azaltmak için En büyük boyut ile fotoğrafın kendisini küçültün."
+      },
+      {
+        "question": "Çok sayıda HEIC'i birden PNG yapabilir miyim?",
+        "answer": "Evet. Cihazınızın kaldırabildiği kadar dosya ekleyip dönüştürdükten sonra ZIP ile topluca indirebilirsiniz. PNG dosyaları büyük olduğundan telefonda daha küçük gruplar hâlinde dönüştürmek iyidir."
+      },
+      {
+        "question": "Dönüştürülmüş PNG'de konum bilgisi kalır mı?",
+        "answer": "Kalmaz. Fotoğraf tarayıcıda yeniden çizilip kodlandığı için GPS konumu ve kamera modeli gibi meta veriler taşınmaz. Gerekiyorsa özgün HEIC'i saklayın."
+      }
+    ]
+  },
+  "/heic-to-webp": {
+    "slug": "heic-to-webp",
+    "path": "/tr/heic-to-webp",
+    "title": "HEIC'den WebP'ye Online Dönüştür – Web İçin Hafifletin | HEIC2",
+    "description": "HEIC'i online ve ücretsiz WebP'ye dönüştürerek web sitenizin ve blogunuzun görsellerini hafifletin. Fotoğraflar yüklenmez, tarayıcıda işlenir. Toplu dönüştürme ve kalite ayarı var.",
+    "h1": "HEIC'den WebP'ye online dönüştürün",
+    "subheading": "iPhone HEIC fotoğraflarını web sitenizin ve blogunuzun açılışını hızlandıran WebP'ye çevirin. Dönüştürme tarayıcıda yapılır, fotoğraflar gönderilmez.",
+    "badge": "Web siteleri için",
+    "defaultFormat": "webp",
+    "keywords": [
+      "heic webp çevir",
+      "heic webp dönüştür",
+      "heic webp online",
+      "iphone fotoğraf webp",
+      "toplu heic webp",
+      "heic to webp"
+    ],
+    "features": [
+      "JPG'den hafif dosyalarla web yayınına uygun",
+      "Kalite ve en büyük boyut ayarlanabilir",
+      "Chrome, Edge ve Firefox'ta kaydedilebilir",
+      "Toplu dönüştürüp ZIP ile kaydetme"
+    ],
+    "tableData": [
+      {
+        "formatName": "JPG",
+        "compression": "Kayıplı",
+        "transparency": "Hayır",
+        "compatibility": "Neredeyse evrensel",
+        "bestFor": "Her yerde paylaşım"
+      },
+      {
+        "formatName": "WebP",
+        "compression": "Kayıplı veya kayıpsız (bu araç kayıplı kaydeder)",
+        "transparency": "Evet",
+        "compatibility": "Modern tarayıcılar ve birçok uygulama",
+        "bestFor": "Web siteleri, bloglar, çevrimiçi mağazalar"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "HEIC neden WebP'ye dönüştürülür?",
+        "answer": "WebP web için tasarlanmıştır. Google'a göre benzer kalitede JPEG'den %25–34 daha küçüktür ve sayfaların daha hızlı açılmasına yardım eder. iPhone fotoğraflarını bloga koymak istediğinizde işinize yarar."
+      },
+      {
+        "question": "Hangi tarayıcılar WebP kaydedebilir?",
+        "answer": "Chrome, Edge ve Firefox WebP kodlayabilir. Safari başta olmak üzere bazı tarayıcılar kaydedemeyebilir. Böyle bir durumda araç sizi uyarır; tarayıcıyı değiştirin ya da JPG veya PNG seçin."
+      },
+      {
+        "question": "WebP her yerde açılır mı?",
+        "answer": "Güncel başlıca tarayıcıların hepsi WebP gösterir. Buna karşılık eski uygulamalar, e-posta istemcileri, baskı hizmetleri ve bazı düzenleme programları desteklemez. Dosyanın kesinlikle açılması gerekiyorsa JPG kopyasını da saklayın."
+      },
+      {
+        "question": "Web için kalite kaç olmalı?",
+        "answer": "Fotoğraflarda %75–85 yaygın bir aralıktır. En büyük boyut olarak uzun kenarda 1600–2048 px çoğu yerleşim için yeterli çözünürlüktür."
+      },
+      {
+        "question": "Kaydedilen WebP kayıplı mı, kayıpsız mı?",
+        "answer": "Kalite kaydırıcısını kullanan kayıplı WebP'dir. Kayıpsız kopya gerekiyorsa PNG seçin."
+      },
+      {
+        "question": "WebP SEO'ya yardım eder mi?",
+        "answer": "Görseller hafifleyince sayfa hızlanır ve açılış hızı Google'ın baktığı işaretlerden biridir. Görsel boyutu tek başına sıralama kazandırmaz ama yaygın bir performans sorununu ortadan kaldırır."
+      },
+      {
+        "question": "Dönüştürülmüş WebP'de GPS bilgisi kalır mı?",
+        "answer": "Kalmaz. Meta veriler taşınmadığı için fotoğrafı konum bilgisi olmadan sitenize koyabilirsiniz."
+      }
+    ]
+  },
+  "/batch-heic-converter": {
+    "slug": "batch-heic-converter",
+    "path": "/tr/batch-heic-converter",
+    "title": "Toplu HEIC Dönüştürücü – Çok Fotoğrafı Online Çevirin | HEIC2",
+    "description": "Çok sayıda HEIC fotoğrafı JPG, PNG, WebP veya PDF'e toplu dönüştürün. Her şey tarayıcıda çalışır, fotoğraflar yüklenmez. Sonuçları tek ZIP ile indirin.",
+    "h1": "HEIC fotoğrafları online toplu dönüştürün",
+    "subheading": "Klasör dolusu iPhone fotoğrafı ekleyin, birlikte dönüştürün ve tek ZIP ile alın. Dosyalar cihazınızdan çıkmaz.",
+    "badge": "Toplu ve ZIP",
+    "defaultFormat": "jpeg",
+    "keywords": [
+      "toplu heic dönüştürücü",
+      "heic toplu jpg",
+      "birden çok heic dönüştür",
+      "heic jpg toplu",
+      "heic dönüştür zip",
+      "batch heic converter"
+    ],
+    "features": [
+      "Çok sayıda dosyayı birden ekleme",
+      "Dosya başına ilerleme; biri başarısız olsa da gerisi sürer",
+      "Sonuçları tek ZIP ile indirme",
+      "Biçim, kalite ve boyutu grubun tamamına uygulama"
+    ],
+    "tableData": [
+      {
+        "formatName": "JPG",
+        "compression": "Kayıplı",
+        "transparency": "Hayır",
+        "compatibility": "Neredeyse evrensel",
+        "bestFor": "Çoğu toplu dönüştürme"
+      },
+      {
+        "formatName": "PNG",
+        "compression": "Kayıpsız",
+        "transparency": "Evet",
+        "compatibility": "Neredeyse evrensel",
+        "bestFor": "Düzenleme grupları (büyük dosyalar)"
+      },
+      {
+        "formatName": "WebP",
+        "compression": "Kayıplı",
+        "transparency": "Evet",
+        "compatibility": "Modern tarayıcılar",
+        "bestFor": "Web sitesi görsel grupları"
+      },
+      {
+        "formatName": "PDF",
+        "compression": "PDF içinde JPEG",
+        "transparency": "Hayır",
+        "compatibility": "Her PDF okuyucu",
+        "bestFor": "Tek birleşik belge"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Bir seferde kaç HEIC fotoğrafı dönüştürebilirim?",
+        "answer": "Sayı sınırı koymuyoruz. Gerçek üst sınırı cihazınızın belleği belirler: dizüstü veya masaüstü bilgisayar büyük grupları kaldırır, telefonda sefer başına 20–50 fotoğraf rahattır. Sekme yavaşlar veya yenilenirse fotoğraf sayısını azaltın."
+      },
+      {
+        "question": "Fotoğraflar aynı anda mı dönüştürülüyor?",
+        "answer": "Hayır, tek tek sırayla. Bir fotoğrafı dönüştürmek çok bellek ister; kuyruk düzeni tarayıcıyı kararlı tutar. Her dosyanın durumu görünür ve biri başarısız olsa da gerisi sürer."
+      },
+      {
+        "question": "Klasörün tamamını nasıl seçerim?",
+        "answer": "Dosya seç'e tıklayın, klasörü açın, Ctrl+A (Mac'te ⌘+A) ile hepsini işaretleyip onaylayın. Seçili dosyaları topluca kutuya sürükleyebilirsiniz de."
+      },
+      {
+        "question": "Dönüştürülmüş fotoğrafların hepsini nasıl indiririm?",
+        "answer": "Tümünü indir (ZIP) düğmesini kullanın. ZIP, dönüştürülmüş dosyaların hepsini içerir. Aynı adlı iki fotoğraf varsa ikincisi (2) eklenerek kaydedilir, üzerine yazılmaz."
+      },
+      {
+        "question": "Bir grubu tek PDF'de birleştirebilir miyim?",
+        "answer": "Evet. Biçim olarak PDF'yi seçip Tüm fotoğrafları tek PDF'de birleştir seçeneğini açın. Sayfalar listenin sırasını izler."
+      },
+      {
+        "question": "Büyük bir grubu nasıl hızlandırırım?",
+        "answer": "En büyük boyutu 2048 px gibi bir değere ayarlayın; küçük fotoğraflar daha hızlı kodlanır ve indirme de hafifler. Diğer ağır sekmeleri kapatın, telefonda grup çalışırken ekranın açık kalmasını sağlayın."
+      },
+      {
+        "question": "Toplu dönüştürmede de fotoğraflar yüklenmiyor mu?",
+        "answer": "Yüklenmiyor. Sayı çok olsa da işlem tarayıcı sekmesinin içinde biter. Geliştirici araçlarının Ağ sekmesinde fotoğrafların gönderilmediğini görebilirsiniz."
       }
     ]
   }

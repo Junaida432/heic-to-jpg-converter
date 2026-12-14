@@ -14,6 +14,25 @@
     ]
   },
   {
+    "id": "steps",
+    "h2": "Így alakítson át egy fényképet lépésről lépésre",
+    "blocks": [
+      {
+        "t": "ol",
+        "items": [
+          "Húzza a HEIC-fényképeket a mezőbe, vagy válassza ki őket az eszközéről – egyszerre sokat is hozzáadhat.",
+          "Válasszon kimeneti formátumot: JPG-t megosztáshoz, PNG-t szerkesztéshez, WebP-t weboldalakra vagy PDF-et dokumentumnak.",
+          "Szükség szerint állítsa a minőséget (JPG-nél az alapértelmezés 92%) vagy a maximális méretet.",
+          "Kattintson az Átalakítás gombra, és töltse le a képeket egyenként vagy egyetlen ZIP-ként."
+        ]
+      },
+      {
+        "t": "note",
+        "text": "A fájlnevek megmaradnak, csak a kiterjesztés változik. A Live Photóból az állókép alakul át."
+      }
+    ]
+  },
+  {
     "id": "formats",
     "h2": "Melyik kimeneti formátumot válassza?",
     "blocks": [
@@ -40,6 +59,20 @@
           "Az átalakított fájlok nem tartalmazzák az eredeti metaadatokat (kamera, GPS-helyzet). Ez jó az adatvédelemnek; ha szüksége van rájuk, őrizze meg az eredeti HEIC-fájlt.",
           "A Live Photóból csak az állókép alakul át."
         ]
+      }
+    ]
+  },
+  {
+    "id": "batch",
+    "h2": "Tömeges átalakítás és memória",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "Darabszámkorlát nincs beállítva, de a fényképek egymás után, sorban alakulnak át, mert a HEIC dekódolása sok memóriát fogyaszt. A számítógép nagy tételeket is elbír; telefonon egyszerre 20–50 fénykép ésszerű méret. Ha a fül újratöltődik, ossza fel a tételt, vagy állítson be maximális méretet."
+      },
+      {
+        "t": "p",
+        "text": "Egy tételt egyetlen ZIP-ként is letölthet, PDF formátumban pedig a képeket egyetlen dokumentummá egyesítheti. Egy egész mappához ott a [tömeges átalakító](/hu/batch-heic-converter), az egyes formátumoknak pedig saját oldaluk van, például a [HEIC JPG-re](/hu/heic-to-jpg) és a [HEIC PNG-re](/hu/heic-to-png)."
       }
     ]
   },

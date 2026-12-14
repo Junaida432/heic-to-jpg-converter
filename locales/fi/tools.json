@@ -1,0 +1,411 @@
+{
+  "/heic-to-jpg": [
+    {
+      "id": "why",
+      "h2": "Miksi HEIC-kuva kannattaa muuntaa JPG:ksi",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "iPhone tallentaa kuvat HEIC-muodossa säästääkseen tilaa, mutta arki törmää siihen nopeasti: Windows-kone ei avaa tiedostoa ilman lisäosia, verkkolomake hylkää sen, painopalvelu pyytää JPG:tä. JPG on vanha ja tylsä – ja juuri siksi se toimii lähes kaikkialla."
+        },
+        {
+          "t": "p",
+          "text": "Tällä sivulla muunnos tehdään omassa selaimessasi libheif-dekooderilla, joka latautuu vasta tarvittaessa. Kuvaa ei lähetetä palvelimelle, joten myös perhekuvat ja asiakirjojen kuvat voi muuntaa rauhassa. Haluatko todisteen? Avaa kehittäjätyökalujen Verkko (Network) -välilehti ja muunna kuva – et näe lähtevää latausta."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "Näin muunnat HEIC:n JPG:ksi",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Pudota .heic- tai .heif-tiedostot kenttään tai valitse ne laitteeltasi.",
+            "JPG on valittuna valmiiksi; säädä halutessasi laatua (oletus 92 %) tai enimmäiskokoa.",
+            "Paina Muunna ja seuraa kunkin tiedoston tilaa listassa.",
+            "Lataa kuvat yksitellen tai kaikki kerralla ZIP-pakettina."
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Tiedostonimi säilyy samana, vain pääte vaihtuu .jpg-muotoon – IMG_2041.HEIC muuttuu muotoon IMG_2041.jpg."
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "Laatuasetus: 92 % riittää melkein aina",
+      "blocks": [
+        {
+          "t": "h3",
+          "text": "Mitä säädin oikeasti tekee"
+        },
+        {
+          "t": "p",
+          "text": "JPG pakkaa häviöllisesti, eli osa hienoista yksityiskohdista karsitaan pois. 92 %:lla ero alkuperäiseen on käytännössä näkymätön, mutta tiedosto pysyy kohtuullisena. 100 % kasvattaa tiedostoa rajusti ilman näkyvää hyötyä, ja alle 80 %:ssa taivaaseen ja ihoon alkaa ilmestyä pakkausjälkiä."
+        },
+        {
+          "t": "table",
+          "caption": "Laadun valinta käyttötarkoituksen mukaan",
+          "head": [
+            "Käyttö",
+            "Laatu",
+            "Huomio"
+          ],
+          "rows": [
+            [
+              "Sähköposti ja viestit",
+              "85 %",
+              "Pieni tiedosto, riittävä tarkkuus"
+            ],
+            [
+              "Jakaminen ja tulostus",
+              "92 % (oletus)",
+              "Hyvä tasapaino"
+            ],
+            [
+              "Jatkokäsittely",
+              "95–100 %",
+              "Iso tiedosto; harkitse PNG:tä"
+            ]
+          ]
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Jos aiot muokata kuvaa paljon, [PNG](/fi/heic-to-png) säilyttää pikselit häviöttömästi.",
+            "Enimmäiskoko 2048 px keventää tiedostoa usein enemmän kuin laadun lasku.",
+            "GPS-sijainti ja kameratiedot eivät siirry JPG:hen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Jos muunnos ei onnistu",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Kokeile tuoretta Chromea, Edgeä tai Firefoxia; hyvin vanha selain voi puuttua tarvittava tuki.",
+            "Muunna vähemmän kuvia kerralla tai pienennä enimmäiskokoa – muisti on tavallisin syy kaatumiseen puhelimella.",
+            "Varmista, että tiedosto on oikeasti HEIC eikä esimerkiksi uudelleennimetty JPG tai kesken jäänyt kopio."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Tarvitsetko kevyempiä kuvia verkkosivuille? Kokeile [HEIC WebP:ksi](/fi/heic-to-webp) -muunninta. Kaikki muodot löytyvät [etusivulta](/fi)."
+        }
+      ]
+    }
+  ],
+  "/heic-to-png": [
+    {
+      "id": "why",
+      "h2": "Milloin PNG on oikea valinta HEIC-kuvalle",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "PNG ei ole jokapäiväinen jakomuoto – se on työkopio. Jos kuva menee Photoshopiin, Figmaan tai Canvaan, tai haluat arkistoida puretut pikselit ilman uutta häviöllistä pakkausta, PNG on oikea pääte. Vastineeksi tiedosto on usein moninkertainen HEIC:hen verrattuna."
+        },
+        {
+          "t": "p",
+          "text": "Muunnos tehdään selaimessasi: libheif purkaa HEIC:n ja selain tallentaa pikselit PNG:nä. Kuvaa ei lähetetä minnekään, minkä voit tarkistaa kehittäjätyökalujen Verkko-välilehdeltä muunnoksen aikana."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "Näin muunnat HEIC:n PNG:ksi",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Pudota .heic- tai .heif-tiedostot kenttään tai valitse ne laitteeltasi.",
+            "PNG on valittuna valmiiksi. Laatusäädintä ei ole, koska PNG on häviötön.",
+            "Aseta tarvittaessa enimmäiskoko, jos tiedostoista tulee liian isoja.",
+            "Paina Muunna ja lataa tulokset yksitellen tai ZIP-pakettina."
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Live Photosta PNG:hen tulee vain still-kuva; liikkuva osa jää pois."
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "Häviötön – mutta mitä se tarkoittaa käytännössä",
+      "blocks": [
+        {
+          "t": "h3",
+          "text": "PNG ei palauta kadonnutta"
+        },
+        {
+          "t": "p",
+          "text": "Puhelin pakkasi kuvan HEIC-muotoon jo kuvaushetkellä häviöllisesti. PNG tallentaa tarkasti sen, mitä HEIC:stä puretaan, mutta ei keksi takaisin yksityiskohtia, joita ei enää ole. Siksi PNG on paras mahdollinen kopio alkuperäisestä, ei parempi kuin alkuperäinen."
+        },
+        {
+          "t": "table",
+          "caption": "PNG vai JPG?",
+          "head": [
+            "",
+            "PNG",
+            "JPG"
+          ],
+          "rows": [
+            [
+              "Pakkaus",
+              "Häviötön",
+              "Häviöllinen (50–100 %)"
+            ],
+            [
+              "Tiedostokoko",
+              "Usein moninkertainen",
+              "Kohtuullinen"
+            ],
+            [
+              "Sopii",
+              "Muokkaukseen ja grafiikkaan",
+              "Jakamiseen ja tulostukseen"
+            ]
+          ]
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Läpinäkyvyyttä ei synny tyhjästä: tavallisessa iPhone-kuvassa ei ole läpinäkyviä alueita.",
+            "Enimmäiskoko on ainoa keino pienentää PNG:tä tässä työkalussa.",
+            "Metatiedot kuten GPS-sijainti jäävät pois myös PNG-tulosteesta."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Jos PNG-muunnos takkuaa",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Iso PNG vie paljon muistia: muunna puhelimella vain muutama kuva kerralla.",
+            "Jos lataus tuntuu hitaalta, kyse on yleensä tiedostokoosta – kokeile enimmäiskokoa 2048 px.",
+            "Varmista, että lähdetiedosto on aito HEIC eikä kesken kopioitu."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Jos PNG:stä tuli liian iso jaettavaksi, [JPG-muunnin](/fi/heic-to-jpg) tekee kevyemmän version. Muut muodot ovat [etusivulla](/fi)."
+        }
+      ]
+    }
+  ],
+  "/heic-to-webp": [
+    {
+      "id": "why",
+      "h2": "Miksi WebP sopii verkkosivujen kuviin",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "iPhone-kuva sellaisenaan on verkkosivulle usein sekä väärässä muodossa että liian iso. WebP on Googlen kehittämä muoto, joka pakkaa kuvan tyypillisesti selvästi JPG:tä pienemmäksi samalla näkyvällä laadulla – ja kaikki nykyiset pääselaimet osaavat näyttää sen."
+        },
+        {
+          "t": "p",
+          "text": "Tässä työkalussa WebP koodataan selaimessasi, eikä kuvaa lähetetä palvelimelle. Se on kätevää esimerkiksi asiakkaan kuvia käsiteltäessä. Verkko (Network) -välilehti kehittäjätyökaluissa näyttää, ettei tiedosto lähde minnekään."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "Näin muunnat HEIC:n WebP:ksi",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Pudota .heic- tai .heif-tiedostot kenttään tai valitse ne laitteeltasi.",
+            "WebP on valittuna valmiiksi; aseta laatu esimerkiksi 80 %:iin ja enimmäiskoko sivustosi taiton mukaan.",
+            "Paina Muunna ja tarkista tulosten koot listasta.",
+            "Lataa kuvat yksitellen tai kaikki ZIP-pakettina ja vie ne sivustollesi."
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Jos selaimesi ei osaa tallentaa WebP:tä (näin voi käydä Safarissa), työkalu ilmoittaa siitä – käytä silloin Chromea, Edgeä tai Firefoxia."
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "Laatu ja koko verkkokäyttöön",
+      "blocks": [
+        {
+          "t": "h3",
+          "text": "Hyvä lähtökohta useimmille sivuille"
+        },
+        {
+          "t": "p",
+          "text": "Laatu 75–85 % ja enimmäiskoko 1600–2048 px pidemmällä sivulla riittää useimpiin blogi- ja tuotekuviin. Pienet esikatselukuvat kannattaa muuntaa erikseen pienemmällä koolla sen sijaan, että selain kutistaisi isoa kuvaa."
+        },
+        {
+          "t": "table",
+          "caption": "Esimerkkiarvoja eri käyttötarkoituksiin",
+          "head": [
+            "Käyttö",
+            "Laatu",
+            "Enimmäiskoko"
+          ],
+          "rows": [
+            [
+              "Blogikuva",
+              "80 %",
+              "1600 px"
+            ],
+            [
+              "Tuotekuva verkkokauppaan",
+              "85 %",
+              "2048 px"
+            ],
+            [
+              "Pieni esikatselu",
+              "75 %",
+              "800 px"
+            ]
+          ]
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Tuloste on häviöllinen WebP; häviöttömään kopioon valitse [PNG](/fi/heic-to-png).",
+            "Pidä JPG-varakopio, jos kuva menee myös sähköpostiin tai painoon.",
+            "GPS- ja kameratiedot eivät siirry WebP-tiedostoon."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Jos WebP ei tallennu",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Vaihda Chromeen, Edgeen tai Firefoxiin – kaikki selaimet eivät osaa koodata WebP:tä.",
+            "Jos jokin vanha ohjelma ei avaa WebP:tä, muunna sama kuva [JPG:ksi](/fi/heic-to-jpg).",
+            "Muistin loppuessa muunna vähemmän kuvia kerralla tai pienennä enimmäiskokoa."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Kaikki muunnosmuodot ja erätyökalu löytyvät [etusivulta](/fi)."
+        }
+      ]
+    }
+  ],
+  "/batch-heic-converter": [
+    {
+      "id": "why",
+      "h2": "Koko kansio kerralla, ilman lähetystä",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Yhden kuvan muuntaminen on helppoa, mutta lomakansion tai tuotteen kuvasarjan kanssa yksitellen klikkailu käy hitaaksi. Erämuunnin ottaa koko joukon vastaan, muuntaa kuvat yksi kerrallaan jonossa ja pakkaa tulokset yhteen ZIP-tiedostoon."
+        },
+        {
+          "t": "p",
+          "text": "Jono ei ole hitauden vuoksi vaan muistin: yhdenkin HEIC-kuvan purkaminen vie paljon työmuistia, ja yksi kerrallaan pitää välilehden pystyssä myös puhelimella. Kuvat eivät lähde laitteeltasi – tarkista vaikka kehittäjätyökalujen Verkko-välilehdeltä."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "Näin muunnat erän",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Valitse tiedostot kansiosta (Ctrl+A tai ⌘+A valitsee kaiken) tai raahaa ryhmä kenttään.",
+            "Valitse koko erälle muoto, laatu ja tarvittaessa enimmäiskoko.",
+            "Paina Muunna ja seuraa etenemistä tiedosto kerrallaan; yksi virhe ei pysäytä muita.",
+            "Lataa kaikki tulokset yhtenä ZIP-pakettina."
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Saman nimiset kuvat eivät korvaa toisiaan: toiseen lisätään (2) nimen perään."
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "Asetukset isolle erälle",
+      "blocks": [
+        {
+          "t": "h3",
+          "text": "Muoto käyttötarkoituksen mukaan"
+        },
+        {
+          "t": "p",
+          "text": "Useimpiin eriin JPG 92 %:n laadulla on turvallinen valinta. Verkkosivuille menevä erä kannattaa tehdä WebP:nä ja muokkaukseen menevä PNG:nä, mutta PNG-erä kasvaa nopeasti gigatavuiksi. PDF sopii, kun kuvat halutaan yhdeksi asiakirjaksi."
+        },
+        {
+          "t": "table",
+          "caption": "Muodon valinta erälle",
+          "head": [
+            "Muoto",
+            "Sopii",
+            "Huomio"
+          ],
+          "rows": [
+            [
+              "JPG",
+              "Jakamiseen ja tulostukseen",
+              "Laatu 92 % oletuksena"
+            ],
+            [
+              "PNG",
+              "Muokkaukseen",
+              "Hyvin isot tiedostot"
+            ],
+            [
+              "WebP",
+              "Verkkosivuille",
+              "Jotkin selaimet eivät tallenna sitä"
+            ],
+            [
+              "PDF",
+              "Yhdeksi asiakirjaksi",
+              "Yhdistäminen valinnainen"
+            ]
+          ]
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Enimmäiskoko 2048 px nopeuttaa isoa erää selvästi.",
+            "Määrärajaa ei ole asetettu; laitteesi muisti ratkaisee, puhelimella 20–50 kuvaa on hyvä erä.",
+            "Metatiedot ja GPS-sijainti jäävät pois jokaisesta tulosteesta."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Jos erä keskeytyy",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Jaa erä pienempiin osiin – muistin loppuminen on yleisin syy välilehden uudelleenlataukseen.",
+            "Pienennä enimmäiskokoa ja sulje muut raskaat välilehdet.",
+            "Tarkista epäonnistuneet tiedostot erikseen; ne voivat olla kesken kopioituja."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Yksittäisille kuville käyvät myös [JPG-](/fi/heic-to-jpg) ja [PNG-muuntimet](/fi/heic-to-png). Kaikki työkalut ovat [etusivulla](/fi)."
+        }
+      ]
+    }
+  ]
+}

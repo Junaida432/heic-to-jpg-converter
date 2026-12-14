@@ -111,7 +111,9 @@ async function main() {
   await expect('/en/heic-to-jpg', 308, '/heic-to-jpg');
   await expect('/zh', 308, '/cn');
   await expect('/zh/heic-to-jpg', 308, '/cn/heic-to-jpg');
-  await expect('/ja/heic-to-jpg', 404);
+  await expect('/ja/heic-to-jpg', 200);
+  await expect('/ja/about', 404);
+  await expect('/ur/heic-to-webp', 200);
   await expect('/heic-to-jpeg', 308, '/heic-to-jpg');
   await expect('/privacy', 308, '/privacy-policy');
   await expect('/heic-to-jpg/', 308, '/heic-to-jpg');

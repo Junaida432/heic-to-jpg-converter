@@ -14,6 +14,21 @@
     ]
   },
   {
+    "id": "steps",
+    "h2": "Jak przekonwertować zdjęcia HEIC online",
+    "blocks": [
+      {
+        "t": "ol",
+        "items": [
+          "Przeciągnij pliki .heic lub .heif do pola powyżej albo wybierz je przyciskiem z urządzenia.",
+          "Wybierz format wyjściowy: JPG do udostępniania, PNG do dalszej obróbki, WebP na stronę internetową, PDF jako dokument.",
+          "W razie potrzeby ustaw jakość (JPG domyślnie 92%) albo maksymalny rozmiar, żeby pliki były mniejsze.",
+          "Kliknij konwersję i pobierz zdjęcia pojedynczo albo wszystkie w jednym ZIP. Nazwa pliku zostaje ta sama, zmienia się tylko rozszerzenie."
+        ]
+      }
+    ]
+  },
+  {
     "id": "formats",
     "h2": "Jaki format wyjściowy wybrać?",
     "blocks": [
@@ -40,6 +55,20 @@
           "Skonwertowane pliki nie zawierają oryginalnych metadanych (aparat, lokalizacja GPS). Dobrze to wpływa na prywatność; jeśli ich potrzebujesz, zachowaj oryginały HEIC.",
           "Z Live Photo konwertowany jest tylko obraz nieruchomy."
         ]
+      }
+    ]
+  },
+  {
+    "id": "batch",
+    "h2": "Konwersja wielu zdjęć naraz",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "Po wyjeździe albo rodzinnym spotkaniu łatwo uzbierać setki zdjęć HEIC. Możesz dodać je wszystkie naraz: będą konwertowane po kolei, w kolejce, dzięki czemu przeglądarka nie zawiesi się z braku pamięci. Każde zdjęcie ma własny status, a jeden uszkodzony plik nie zatrzymuje reszty. Do większych paczek służy [konwerter HEIC wielu plików](/pl/batch-heic-converter)."
+      },
+      {
+        "t": "p",
+        "text": "Nie ma ustalonego limitu liczby plików – decyduje pamięć urządzenia. Komputer poradzi sobie z dużą paczką, na telefonie wygodniej konwertować po 20–50 zdjęć. Jeśli karta zwalnia albo się przeładowuje, konwertuj mniej naraz albo ustaw maksymalny rozmiar 2048 px. Skonwertowane pliki nie zawierają lokalizacji GPS ani danych aparatu, a z Live Photo zostaje tylko nieruchomy obraz."
       }
     ]
   },

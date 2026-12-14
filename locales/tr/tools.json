@@ -1,0 +1,327 @@
+{
+  "/heic-to-jpg": [
+    {
+      "id": "why-jpg",
+      "h2": "HEIC neden JPG'ye dönüştürülür?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "iPhone fotoğraflarını Windows bilgisayara aktardığınızda açılmaması, okul veya resmi kurum formlarının HEIC kabul etmemesi, fotoğraf baskı hizmetlerinin dosyayı reddetmesi sık karşılaşılan durumlardır. Bu anlarda en güvenilir karşılık JPG'dir; eski cihazlardan en yeni uygulamalara kadar açılmadığı yeri bulmak zordur."
+        },
+        {
+          "t": "p",
+          "text": "Bilmekte yarar var: dönüştürülmüş JPG'ye GPS konumu ve kamera modeli gibi meta veriler taşınmaz. Sosyal medyaya fotoğraf koyarken bu rahatlatıcıdır; çekim yeri kaydı gerekiyorsa özgün HEIC'i de saklayın."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "HEIC'i JPG'ye dönüştürme adımları",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            ".heic / .heif dosyalarını kutuya bırakın ya da Dosya seç ile ekleyin. Birden çok fotoğrafı birlikte ekleyebilirsiniz.",
+            "Çıktı biçimi olarak JPG'yi seçin. Kalite varsayılan %92'de kalabilir; hafifletmek isterseniz en büyük boyutu da belirleyin.",
+            "Dönüştür'e tıklayın. Fotoğraflar tek tek sırayla işlenir, bitenler indirilebilir duruma gelir.",
+            "Tek tek kaydedin ya da Tümünü indir (ZIP) ile hepsini alın. Dosya adları özgün hâliyle korunur."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "Kalite ayarları için ölçütler",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "JPG, her kayıtta ayrıntının bir kısmını atan kayıplı bir biçimdir. Yine de %92 kalitede özgün HEIC ile yan yana koysanız bile farkı görmek zordur. Kullanım amacına göre ölçütler şöyle:"
+        },
+        {
+          "t": "table",
+          "caption": "JPG kalite ölçütleri",
+          "head": [
+            "Kalite",
+            "Uygun kullanım",
+            "Dosya boyutu"
+          ],
+          "rows": [
+            [
+              "%85",
+              "E-posta eki, mesajlaşma",
+              "Belirgin biçimde küçülür"
+            ],
+            [
+              "%92 (varsayılan)",
+              "Paylaşım, sosyal medya, olağan baskı",
+              "Dengeli"
+            ],
+            [
+              "%100",
+              "Yalnızca düzenlemeye devam edilecekse",
+              "Büyümesine karşın görünür fark küçük"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Live Photo dönüştürüldüğünde yalnızca sabit görüntü JPG olur; kısa video bölümü dahil değildir."
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Bir şeyler ters giderse ve diğer biçimler",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Dönüştürme duruyor veya sekme yenileniyorsa cihaz belleği yetmiyor olabilir. Bir seferde daha az fotoğraf dönüştürün ya da en büyük boyutu 2048 px dolayına indirin.",
+            "Bir dosya dönüşmüyorsa gerçekten HEIC olduğunu kontrol edin; uzantısı değiştirilmiş bir JPEG ya da yarım kopyalanmış dosya okunamaz.",
+            "JPG beklediğinizden ağırsa %85 kaliteyi veya en büyük boyut ayarını deneyin. Düzenleme için kayıpsız kopya gerekiyorsa PNG daha uygundur.",
+            "Tarayıcı olarak güncel Chrome, Edge, Firefox veya Safari önerilir; eski sürümlerde çözücü çalışmayabilir."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Düzenleme için [HEIC'den PNG'ye](/tr/heic-to-png), web sitesine koymak için [HEIC'den WebP'ye](/tr/heic-to-webp), çok sayıda fotoğraf için [toplu HEIC dönüştürücü](/tr/batch-heic-converter) işinizi görür. Biçime karar vermediyseniz [HEIC dönüştürücü ana sayfasından](/tr) seçebilirsiniz."
+        }
+      ]
+    }
+  ],
+  "/heic-to-png": [
+    {
+      "id": "why-png",
+      "h2": "HEIC neden PNG'ye dönüştürülür?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Fotoğrafı Photoshop, Figma veya Canva'da işleyecekseniz, bir sunuma yerleştirip üzerine yazı ekleyecekseniz ya da kayıpsız arşivleyecekseniz PNG seçilir. JPG'deki gibi sıkıştırma gürültüsü birikmediği için düzenleyip yeniden kaydetmek görüntüyü bozmaz."
+        },
+        {
+          "t": "p",
+          "text": "Bedeli dosya boyutudur. 12 megapiksellik bir fotoğraf PNG'de on küsur MB olabilir. E-posta eki veya web sitesi için uygun değildir ama çalışma kopyası olarak güvenilirdir. Boyut kaygınız varsa en büyük boyutla uzun kenarı sınırlayıp öyle dönüştürün."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "HEIC'i PNG'ye dönüştürme adımları",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            ".heic / .heif dosyalarını bırakın ya da Dosya seç ile ekleyin.",
+            "Çıktı biçimi olarak PNG'yi seçin. Kalite ayarı yoktur; gerekirse yalnızca en büyük boyutu belirleyin.",
+            "Dönüştür'e tıklayın. Fotoğraflar tek tek sırayla işlenir; PNG ağır olduğundan çok sayıda fotoğraf biraz zaman alır.",
+            "Tek tek indirin ya da ZIP ile topluca kaydedin. Dosya adı aynı kalır, uzantı .png olur."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "PNG boyutu ve doğru kullanımı",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "PNG, kayıpsız olmanın karşılığında büyür. Düzenleme ara çıktısı veya teslim edilecek ana kopya için idealdir, dağıtım için değildir. Uzun kenarı 2048 px dolayında tutmak görünümü koruyup boyutu ciddi ölçüde azaltır."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Yalnızca düzenlemeye devam edeceğiniz fotoğrafları PNG yapıp paylaşacaklarınızı JPG'ye ayırmak yönetimi kolaylaştırır.",
+            "Web sitesine koyacaksanız PNG yerine WebP çok daha hafif olur.",
+            "Live Photo'da yalnızca sabit görüntü PNG olur; video bölümü dahil değildir."
+          ]
+        },
+        {
+          "t": "note",
+          "text": "PNG'ye çevirmek saydam arka plan oluşturmaz. Nesneyi ayırmak gerekiyorsa arka planı ayrıca bir düzenleme programında silmelisiniz."
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Bir şeyler ters giderse ve diğer biçimler",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Dönüştürme sırasında sekme kapanıyorsa bellek yetmiyordur. PNG özellikle çok bellek kullanır; telefonda birkaç fotoğraf hâlinde, bilgisayarda da gruplara bölerek dönüştürün.",
+            "İndirdiğiniz PNG açılmıyorsa dosyanın sonuna kadar kaydedildiğini kontrol edip yeniden dönüştürmeyi deneyin.",
+            "Boyut gönderilemeyecek kadar büyükse en büyük boyutu belirleyin ya da [JPG dönüştürmeye](/tr/heic-to-jpg) geçin.",
+            "Eski tarayıcılarda çözücü başlamayabilir; güncel Chrome, Edge, Firefox veya Safari deneyin."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Paylaşım ve baskı için [HEIC'den JPG'ye](/tr/heic-to-jpg), siteye koymak için [HEIC'den WebP'ye](/tr/heic-to-webp), çok fotoğraf için [toplu HEIC dönüştürücüyü](/tr/batch-heic-converter) kullanın. Biçim seçiminde kararsızsanız [ana sayfadaki](/tr) karşılaştırma tablosu yardımcı olur."
+        }
+      ]
+    }
+  ],
+  "/heic-to-webp": [
+    {
+      "id": "why-webp",
+      "h2": "HEIC neden WebP'ye dönüştürülür?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Blogunuza veya mağazanıza iPhone fotoğrafı koymaya kalktığınızda iki sorunla birden karşılaşırsınız: önce HEIC yüklenmez, JPG'ye çevirseniz bile birkaç MB olduğu için sayfa ağırlaşır. WebP ikisini de çözer; görünümü koruyup JPG'den hafif kalır ve güncel tarayıcılarda gösterimi sorun çıkarmaz."
+        },
+        {
+          "t": "p",
+          "text": "Fotoğrafı bol yazılarda ve ürün sayfalarında fotoğraf başına birkaç yüz KB'lık fark birikip açılış hızına yansır. En büyük boyutla uzun kenarı yerleşim genişliğine uydurmak, gereksiz çözünürlük dağıtmayı da önler."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "HEIC'i WebP'ye dönüştürme adımları",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            ".heic / .heif dosyalarını bırakın ya da Dosya seç ile ekleyin.",
+            "Çıktı biçimi olarak WebP'yi seçin; kaliteyi (%75–85 ölçütü) ve en büyük boyutu (uzun kenar 1600–2048 px) ayarlayın.",
+            "Dönüştür'e tıklayın. Fotoğraflar tek tek sırayla işlenir.",
+            "Tek tek kaydedin ya da ZIP ile topluca indirip sitenize yükleyin."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "Web için kalite ve boyut ayarları",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Varsayılan %92 web kullanımı için yüksektir. %75–85 aralığına inseniz bile ekranda farkı fark eden neredeyse çıkmaz. Boyut ve kalite eşleşmeleri için ölçütler:"
+        },
+        {
+          "t": "table",
+          "caption": "WebP ayar ölçütleri",
+          "head": [
+            "Kullanım",
+            "Kalite",
+            "En büyük boyut (uzun kenar)"
+          ],
+          "rows": [
+            [
+              "Blog yazısı fotoğrafı",
+              "%80",
+              "1600 px"
+            ],
+            [
+              "Ürün fotoğrafı, kapak görseli",
+              "%85",
+              "2048 px"
+            ],
+            [
+              "Küçük resim, liste görseli",
+              "%75",
+              "800 px"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Safari gibi bazı tarayıcılar WebP kaydedemeyebilir. Böyle olursa sayfayı Chrome, Edge veya Firefox ile yeniden açın."
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Bir şeyler ters giderse ve diğer biçimler",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Bu tarayıcı WebP kaydedemiyor uyarısı alırsanız Chrome, Edge veya Firefox ile yeniden açın; yanlış etiketli bir dosya üretilmez.",
+            "Yükleyeceğiniz içerik yönetim sistemi WebP kabul etmiyorsa [JPG dönüştürmede](/tr/heic-to-jpg) %85 dolayını seçmek hafif bir sonuç verir.",
+            "Dönüştürme yarıda duruyorsa bellek yetmiyor olabilir; fotoğraf sayısını azaltın ya da en büyük boyutu düşürün.",
+            "Live Photo'da yalnızca sabit görüntü WebP olur; hareketli WebP üretilmez."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Uyumluluk önceliğinizse [HEIC'den JPG'ye](/tr/heic-to-jpg), düzenleme ana kopyası için [HEIC'den PNG'ye](/tr/heic-to-png), yazı fotoğraflarını topluca çevirmek için [toplu HEIC dönüştürücü](/tr/batch-heic-converter) uygundur. Genel bilgi için [ana sayfaya](/tr) bakabilirsiniz."
+        }
+      ]
+    }
+  ],
+  "/batch-heic-converter": [
+    {
+      "id": "why-batch",
+      "h2": "Toplu dönüştürme neden işe yarar?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Bir gezi veya etkinlikten sonra yüzlerce HEIC fotoğraf kalır. Tek tek dönüştürmek gerçekçi değildir. Toplu dönüştürmede klasörden hepsini ekler, biçimi ve kaliteyi bir kez belirlersiniz; gerisi sırayla işlenirken beklemekten ibarettir."
+        },
+        {
+          "t": "p",
+          "text": "İşlem tek tek kuyruk düzenindedir. Aynı anda işleme değildir ama belleği zorlamaz ve arada bir fotoğraf başarısız olsa bile bütün iş durmaz. Bitince tek ZIP ile alırsınız; aileyle paylaşmaya veya yedeklemeye doğrudan uygundur."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "HEIC'i toplu dönüştürme adımları",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Klasörü açıp Ctrl+A (Mac'te ⌘+A) ile hepsini seçin ya da dosyaları topluca kutuya sürükleyin.",
+            "Çıktı biçimini ve kaliteyi, gerekirse en büyük boyutu ayarlayın. Ayarlar grubun tamamına uygulanır.",
+            "Dönüştür'e tıklayın. Fotoğraflar tek tek sırayla işlenir ve her dosyanın durumu görünür.",
+            "Tümünü indir (ZIP) ile sonuçları topluca kaydedin. Aynı adlı dosyalara (2) eklenir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "Grubun tamamı için ayar ipuçları",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Toplu dönüştürmede biçim ve kaliteyi grubun tamamında bir tutmak esastır. Paylaşım amaçlıysa JPG %92 kalite, boyutu kısmak isterseniz %85 veya en büyük boyut 2048 px iyi bir ölçüttür."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "PNG toplu dönüştürme boyut ve bellek bakımından ağırdır; gruplara bölün.",
+            "Web sitesi için WebP %80 dolayında kalite ve uzun kenar 1600 px kullanışlı bir ayardır.",
+            "PDF'de birleştirirken listenin sırası aynen sayfa sırası olur.",
+            "Dönüştürülmüş dosyalarda GPS gibi meta veriler bulunmaz; Live Photo'da yalnızca sabit görüntü alınır."
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Sayı üst sınırı koymuyoruz ama gerçek sınır cihaz belleğidir. Telefonda 20–50 fotoğraflık gruplar kararlı çalışır."
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Bir şeyler ters giderse ve diğer biçimler",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Sekme yenileniyor veya donuyorsa bellek yetmiyordur; fotoğraf sayısını yarıya indirip yeniden deneyin.",
+            "Yalnızca belirli bir dosya başarısız oluyorsa o dosya bozuk olabilir ya da HEIC dışında bir biçimdedir. Diğer dosyaların dönüştürülmesi sürer.",
+            "ZIP indirmesi başlamıyorsa tarayıcının indirme iznini kontrol edin.",
+            "Tek bir fotoğrafın biçimini değiştirmek istiyorsanız özel sayfa daha hızlı olabilir."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Biçime özel ayrıntılar için [HEIC'den JPG'ye](/tr/heic-to-jpg), [HEIC'den PNG'ye](/tr/heic-to-png) ve [HEIC'den WebP'ye](/tr/heic-to-webp) sayfalarına bakın. Önce birkaç fotoğrafla denemek isterseniz [ana sayfadan](/tr) başlayın."
+        }
+      ]
+    }
+  ]
+}

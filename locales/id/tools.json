@@ -1,0 +1,327 @@
+{
+  "/heic-to-jpg": [
+    {
+      "id": "why-jpg",
+      "h2": "Mengapa HEIC dikonversi ke JPG",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Foto iPhone yang dipindah ke komputer Windows tidak bisa dibuka, formulir sekolah atau instansi menolak HEIC, layanan cetak foto mengembalikan file Anda. Dalam situasi seperti itu JPG adalah jawaban paling pasti; format ini begitu umum sehingga sulit menemukan tempat yang tidak bisa membukanya, dari perangkat lama sampai aplikasi terbaru."
+        },
+        {
+          "t": "p",
+          "text": "Satu hal lagi yang perlu diketahui: metadata seperti lokasi GPS dan model kamera tidak ikut terbawa ke JPG hasil konversi. Untuk unggahan ke media sosial itu justru menenangkan; bila catatan lokasi pengambilan foto Anda perlukan, simpan juga HEIC aslinya."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "Cara mengonversi HEIC ke JPG",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Letakkan file .heic / .heif ke kotak, atau tambahkan lewat Pilih file. Beberapa foto bisa ditambahkan sekaligus.",
+            "Pilih JPG sebagai format keluaran. Kualitas boleh tetap pada bawaan 92%; tetapkan ukuran maksimum bila ingin lebih ringan.",
+            "Klik Konversi. Foto diproses satu per satu secara berurutan, dan yang selesai bisa langsung diunduh.",
+            "Simpan satu per satu atau ambil semuanya lewat Unduh semua (ZIP). Nama file asli tetap dipakai."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "Panduan pengaturan kualitas",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "JPG adalah format lossy yang membuang sebagian detail setiap kali disimpan. Meski begitu, pada kualitas 92% perbedaannya dengan HEIC asli hampir tidak terlihat meski dibandingkan berdampingan. Panduan menurut kebutuhan:"
+        },
+        {
+          "t": "table",
+          "caption": "Panduan kualitas JPG",
+          "head": [
+            "Kualitas",
+            "Cocok untuk",
+            "Ukuran file"
+          ],
+          "rows": [
+            [
+              "85%",
+              "Lampiran email, aplikasi pesan",
+              "Jauh lebih kecil"
+            ],
+            [
+              "92% (bawaan)",
+              "Berbagi, media sosial, cetak biasa",
+              "Seimbang"
+            ],
+            [
+              "100%",
+              "Hanya bila akan disunting lagi",
+              "Membesar, selisih visualnya kecil"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Live Photo yang dikonversi hanya menghasilkan gambar diam dalam JPG; bagian video pendeknya tidak disertakan."
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Bila ada kendala dan format lain",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Bila konversi berhenti atau tab memuat ulang, memori perangkat mungkin kurang. Konversi lebih sedikit foto sekaligus atau turunkan ukuran maksimum ke sekitar 2048 px.",
+            "Bila sebuah file gagal dikonversi, pastikan file itu benar-benar HEIC; JPEG yang hanya diganti ekstensinya atau file yang tersalin sebagian tidak bisa dibaca.",
+            "Bila JPG terasa terlalu berat, coba kualitas 85% atau ukuran maksimum. Untuk salinan lossless bagi penyuntingan, PNG lebih cocok.",
+            "Gunakan Chrome, Edge, Firefox, atau Safari versi terbaru; pada browser lama dekoder mungkin tidak berjalan."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Untuk penyuntingan gunakan [HEIC ke PNG](/id/heic-to-png), untuk dipasang di situs web gunakan [HEIC ke WebP](/id/heic-to-webp), dan untuk foto dalam jumlah banyak gunakan [konverter HEIC massal](/id/batch-heic-converter). Belum memutuskan format? Pilih dari [halaman utama konverter HEIC](/id)."
+        }
+      ]
+    }
+  ],
+  "/heic-to-png": [
+    {
+      "id": "why-png",
+      "h2": "Mengapa HEIC dikonversi ke PNG",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Bila foto akan diolah di Photoshop, Figma, atau Canva, ditempel ke presentasi lalu diberi tulisan, atau diarsipkan tanpa kehilangan kualitas, PNG adalah pilihannya. Tidak ada derau kompresi seperti pada JPG, sehingga menyunting dan menyimpan berulang kali tidak merusak gambar."
+        },
+        {
+          "t": "p",
+          "text": "Harganya adalah ukuran file. Foto 12 megapiksel bisa menjadi belasan MB sebagai PNG. Tidak cocok untuk lampiran email atau situs web, tetapi dapat diandalkan sebagai salinan kerja. Bila ukuran mengkhawatirkan, batasi sisi terpanjang lewat ukuran maksimum sebelum mengonversi."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "Cara mengonversi HEIC ke PNG",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Letakkan file .heic / .heif, atau tambahkan lewat Pilih file.",
+            "Pilih PNG sebagai format keluaran. Tidak ada pengaturan kualitas; tetapkan ukuran maksimum saja bila perlu.",
+            "Klik Konversi. Foto diproses satu per satu secara berurutan; karena PNG berat, jumlah foto yang banyak butuh waktu lebih lama.",
+            "Unduh satu per satu atau simpan sekaligus sebagai ZIP. Nama file tetap sama dengan ekstensi .png."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "Ukuran PNG dan cara memakainya dengan tepat",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "PNG membesar sebagai imbalan sifat lossless-nya. Ideal sebagai hasil antara penyuntingan atau salinan induk untuk diserahkan, bukan untuk disebarkan. Menjaga sisi terpanjang di sekitar 2048 px mempertahankan tampilan sambil mengurangi ukuran cukup banyak."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Jadikan PNG hanya foto yang akan terus disunting, dan pisahkan yang untuk dibagikan sebagai JPG agar pengelolaan lebih mudah.",
+            "Untuk dipasang di situs web, WebP jauh lebih ringan daripada PNG.",
+            "Pada Live Photo hanya gambar diam yang menjadi PNG; bagian videonya tidak disertakan."
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Mengubah ke PNG tidak menciptakan latar belakang transparan. Bila objek perlu dipisahkan, latar belakang harus dihapus tersendiri di program penyunting."
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Bila ada kendala dan format lain",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Bila tab tertutup saat konversi, memori tidak cukup. PNG memakai memori sangat banyak; di ponsel konversi beberapa foto saja, di komputer pun bagi menjadi kelompok.",
+            "Bila PNG yang diunduh tidak bisa dibuka, periksa apakah file tersimpan sampai selesai lalu coba konversi lagi.",
+            "Bila ukurannya terlalu besar untuk dikirim, tetapkan ukuran maksimum atau beralih ke [konversi JPG](/id/heic-to-jpg).",
+            "Pada browser lama dekoder mungkin tidak mulai; coba Chrome, Edge, Firefox, atau Safari versi terbaru."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Untuk berbagi dan cetak gunakan [HEIC ke JPG](/id/heic-to-jpg), untuk dipasang di situs gunakan [HEIC ke WebP](/id/heic-to-webp), dan untuk foto yang banyak gunakan [konverter HEIC massal](/id/batch-heic-converter). Ragu memilih format? Tabel perbandingan di [halaman utama](/id) bisa membantu."
+        }
+      ]
+    }
+  ],
+  "/heic-to-webp": [
+    {
+      "id": "why-webp",
+      "h2": "Mengapa HEIC dikonversi ke WebP",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Saat memasang foto iPhone ke blog atau toko online, Anda menghadapi dua masalah sekaligus: HEIC tidak bisa diunggah, dan setelah menjadi JPG pun ukurannya beberapa MB sehingga halaman terasa berat. WebP menyelesaikan keduanya; tampilannya terjaga, lebih ringan daripada JPG, dan browser masa kini menampilkannya tanpa kendala."
+        },
+        {
+          "t": "p",
+          "text": "Pada tulisan atau halaman produk yang banyak fotonya, selisih beberapa ratus KB per foto menumpuk dan terasa pada kecepatan muat. Menyesuaikan sisi terpanjang dengan lebar tata letak lewat ukuran maksimum juga menghindari pengiriman resolusi yang tidak perlu."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "Cara mengonversi HEIC ke WebP",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Letakkan file .heic / .heif, atau tambahkan lewat Pilih file.",
+            "Pilih WebP sebagai format keluaran, lalu atur kualitas (patokan 75–85%) dan ukuran maksimum (sisi terpanjang 1600–2048 px).",
+            "Klik Konversi. Foto diproses satu per satu secara berurutan.",
+            "Simpan satu per satu atau unduh sekaligus sebagai ZIP lalu unggah ke situs Anda."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "Pengaturan kualitas dan ukuran untuk web",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Bawaan 92% tergolong tinggi untuk keperluan web. Turun ke 75–85% pun hampir tidak ada yang menyadari bedanya di layar. Patokan pasangan ukuran dan kualitas:"
+        },
+        {
+          "t": "table",
+          "caption": "Patokan pengaturan WebP",
+          "head": [
+            "Keperluan",
+            "Kualitas",
+            "Ukuran maksimum (sisi terpanjang)"
+          ],
+          "rows": [
+            [
+              "Foto artikel blog",
+              "80%",
+              "1600 px"
+            ],
+            [
+              "Foto produk, gambar utama",
+              "85%",
+              "2048 px"
+            ],
+            [
+              "Gambar kecil, daftar",
+              "75%",
+              "800 px"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Sebagian browser seperti Safari mungkin tidak bisa menyimpan WebP. Bila begitu, buka kembali halaman ini di Chrome, Edge, atau Firefox."
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Bila ada kendala dan format lain",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Bila muncul peringatan browser ini tidak bisa menyimpan WebP, buka kembali di Chrome, Edge, atau Firefox; file dengan label format yang salah tidak akan dibuat.",
+            "Bila CMS tujuan menolak WebP, [konversi JPG](/id/heic-to-jpg) pada kualitas sekitar 85% menghasilkan file yang ringan.",
+            "Bila konversi berhenti di tengah, memori mungkin kurang; kurangi jumlah foto atau turunkan ukuran maksimum.",
+            "Pada Live Photo hanya gambar diam yang menjadi WebP; tidak dibuat WebP bergerak."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Bila kompatibilitas yang utama gunakan [HEIC ke JPG](/id/heic-to-jpg), untuk salinan induk penyuntingan gunakan [HEIC ke PNG](/id/heic-to-png), dan untuk mengonversi foto artikel sekaligus gunakan [konverter HEIC massal](/id/batch-heic-converter). Penjelasan umum ada di [halaman utama](/id)."
+        }
+      ]
+    }
+  ],
+  "/batch-heic-converter": [
+    {
+      "id": "why-batch",
+      "h2": "Mengapa konversi massal membantu",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Sepulang perjalanan atau acara, ratusan foto HEIC tertinggal. Mengonversinya satu per satu tidak masuk akal. Dengan konversi massal Anda menambahkan semuanya dari folder, menentukan format dan kualitas sekali, lalu tinggal menunggu proses berurutan selesai."
+        },
+        {
+          "t": "p",
+          "text": "Pemrosesan berjalan satu per satu dalam antrean. Bukan pemrosesan bersamaan, tetapi karena itu memori tidak tertekan dan satu foto yang gagal di tengah tidak menghentikan seluruh pekerjaan. Selesai, Anda menerimanya sebagai satu ZIP yang siap dibagikan ke keluarga atau dijadikan cadangan."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "Cara mengonversi HEIC secara massal",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Buka folder dan pilih semua dengan Ctrl+A (⌘+A di Mac), atau seret file bersama-sama ke kotak.",
+            "Atur format keluaran dan kualitas, serta ukuran maksimum bila perlu. Pengaturan berlaku untuk seluruh kelompok.",
+            "Klik Konversi. Foto diproses satu per satu secara berurutan dan status tiap file terlihat.",
+            "Simpan hasil sekaligus lewat Unduh semua (ZIP). File bernama sama mendapat tambahan (2)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "Kiat pengaturan untuk seluruh kelompok",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Pada konversi massal, menyamakan format dan kualitas untuk seluruh kelompok adalah dasarnya. Untuk berbagi, JPG kualitas 92% cocok; untuk menghemat ukuran, 85% atau ukuran maksimum 2048 px adalah patokan yang baik."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Konversi massal ke PNG berat dalam ukuran dan memori; bagi menjadi kelompok.",
+            "Untuk situs web, WebP kualitas sekitar 80% dengan sisi terpanjang 1600 px adalah pengaturan yang mudah ditangani.",
+            "Saat menggabung ke PDF, urutan daftar menjadi urutan halaman persis.",
+            "File hasil konversi tidak memuat metadata seperti GPS; pada Live Photo hanya gambar diam yang diambil."
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Kami tidak menetapkan batas jumlah, tetapi batas sebenarnya adalah memori perangkat. Di ponsel, kelompok 20–50 foto berjalan stabil."
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Bila ada kendala dan format lain",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Bila tab memuat ulang atau membeku, memori tidak cukup; kurangi jumlah foto menjadi separuh lalu coba lagi.",
+            "Bila hanya file tertentu yang gagal, file itu mungkin rusak atau bukan HEIC. Konversi file lain tetap berlanjut.",
+            "Bila unduhan ZIP tidak mulai, periksa izin unduhan pada browser.",
+            "Bila hanya satu foto yang ingin diganti formatnya, halaman khusus bisa lebih cepat."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Untuk rincian tiap format lihat [HEIC ke JPG](/id/heic-to-jpg), [HEIC ke PNG](/id/heic-to-png), dan [HEIC ke WebP](/id/heic-to-webp). Ingin mencoba beberapa foto dulu? Mulai dari [halaman utama](/id)."
+        }
+      ]
+    }
+  ]
+}

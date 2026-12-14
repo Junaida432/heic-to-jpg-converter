@@ -2,167 +2,382 @@
   "/": {
     "slug": "",
     "path": "/it",
-    "title": "Converti HEIC in JPG, PNG e WebP Online – 100% Gratis e Privato | HEIC2",
-    "description": "Converti subito le foto HEIC/HEIF di iPhone in JPG, PNG e WebP nel browser. Conversione batch, zero caricamenti, 100% sicuro e riservato.",
-    "h1": "Converti Foto HEIC in JPG, PNG o WebP in Pochi Secondi",
-    "subheading": "Trascina qui le tue foto Apple iPhone. Tutte le immagini vengono convertite localmente nel browser tramite WebAssembly senza alcun upload su server esterni.",
-    "badge": "Veloce, Gratuito e 100% Privato nel Browser",
+    "title": "Convertitore HEIC online: HEIC in JPG, PNG, WebP | HEIC2",
+    "description": "Converti le foto HEIC dell'iPhone in JPG, PNG, WebP o PDF nel browser, senza caricarle su nessun server. In batch, con ZIP e senza registrazione.",
+    "h1": "Converti le foto HEIC in JPG, PNG, WebP o PDF online",
+    "subheading": "Trascina qui sotto le foto del tuo iPhone. Vengono convertite sul tuo dispositivo, quindi non viene caricato nulla: niente account, niente filigrana, niente costi a file.",
+    "badge": "Gratis, senza caricare foto",
     "defaultFormat": "jpeg",
     "keywords": [
-      "da heic a jpg",
+      "convertire heic in jpg",
       "da heic a png",
       "da heic a webp",
-      "convertitore heic online"
+      "convertitore heic online",
+      "heic to jpg",
+      "foto iphone in jpg"
     ],
     "features": [
-      "100% Privacy locale (le tue foto non lasciano mai il dispositivo)",
-      "Elaborazione batch ad alta velocità in parallelo",
-      "Scarica tutte le foto convertite in un unico archivio ZIP",
-      "Cursore di qualità e compressione dal 50% al 100%"
+      "Conversione sul dispositivo: le foto non vengono caricate",
+      "Output in JPG, PNG, WebP e PDF",
+      "Tante foto insieme e download in un unico ZIP",
+      "Qualità e dimensione massima regolabili"
     ],
     "tableData": [
       {
-        "formatName": "JPG / JPEG",
-        "compression": "Con perdita regolabile",
+        "formatName": "JPG",
+        "compression": "Con perdita (qualità 50–100%)",
         "transparency": "No",
-        "compatibility": "99.9% (Tutti i dispositivi)",
-        "bestFor": "Foto standard e social network"
+        "compatibility": "Si apre praticamente su ogni dispositivo, app e stampante",
+        "bestFor": "Condivisione, e-mail, social, stampa"
       },
       {
         "formatName": "PNG",
-        "compression": "Senza perdita alta fedeltà",
-        "transparency": "Sì (Canale Alfa)",
-        "compatibility": "99% (Tutte le piattaforme)",
-        "bestFor": "Grafica, screenshot e trasparenze"
+        "compression": "Senza perdita",
+        "transparency": "Sì",
+        "compatibility": "Si apre praticamente su ogni dispositivo e app",
+        "bestFor": "Modifica, grafica, copie senza perdita"
       },
       {
         "formatName": "WebP",
-        "compression": "Formato Web di Nuova Generazione",
+        "compression": "Con perdita (qualità 50–100%)",
         "transparency": "Sì",
-        "compatibility": "97% (Browser moderni)",
-        "bestFor": "Siti web e massimo risparmio di spazio"
+        "compatibility": "Browser moderni e molte app",
+        "bestFor": "Siti web e blog"
+      },
+      {
+        "formatName": "PDF",
+        "compression": "Immagine JPEG dentro una pagina PDF",
+        "transparency": "No",
+        "compatibility": "Qualsiasi lettore PDF",
+        "bestFor": "Documenti, moduli, stampa"
       }
     ],
     "faqs": [
       {
-        "question": "Perché il mio iPhone scatta foto in formato HEIC?",
-        "answer": "Da iOS 11, Apple usa il formato HEIC per dimezzare le dimensioni dei file mantenendo alta la qualità. Molti PC Windows e dispositivi Android però non lo supportano nativamente."
+        "question": "Che cos'è un file HEIC?",
+        "answer": "È il formato che iPhone e iPad usano per impostazione predefinita da iOS 11. Dentro c'è un contenitore HEIF con la foto compressa in HEVC: occupa meno di un JPG di qualità simile. Il rovescio è la compatibilità: molti PC Windows, telefoni Android, siti e servizi di stampa non lo aprono senza software extra."
       },
       {
-        "question": "Le mie foto vengono caricate sui vostri server?",
-        "answer": "Assolutamente no. Tutto il processo si svolge localmente nel tuo browser."
+        "question": "Le mie foto vengono caricate su un server?",
+        "answer": "No. Il file viene decodificato e ricodificato dentro il browser con WebAssembly. Puoi verificarlo da te: apri gli strumenti per sviluppatori, vai alla scheda Rete (Network) e converti una foto — non vedrai la foto partire verso nessun server."
       },
       {
-        "question": "Che cos’è un file HEIC?",
-        "answer": "HEIC è il formato immagine che Apple usa di default da iOS 11. Usa la compressione HEVC, quindi a qualità simile pesa meno di un JPG, ma è meno compatibile."
+        "question": "In che formato converto le foto HEIC?",
+        "answer": "Nel dubbio scegli JPG: si apre quasi ovunque. PNG va bene per copie di lavoro senza perdita, WebP per foto da pubblicare su un sito e PDF quando un modulo o una stampante chiede un documento."
       },
       {
-        "question": "I file convertiti mantengono posizione e dati della fotocamera?",
-        "answer": "No. La foto viene ridisegnata e ricodificata nel browser, quindi metadati come posizione GPS e modello di fotocamera non vengono mantenuti."
+        "question": "C'è un limite di file o di dimensione?",
+        "answer": "HEIC2 non imposta limiti; in pratica decide la memoria del dispositivo. Un computer gestisce batch grandi senza problemi, il telefono preferisce gruppi più piccoli. Se la scheda resta senza memoria, converti meno foto alla volta o riduci la dimensione massima."
       },
       {
-        "question": "Quante foto posso convertire insieme?",
-        "answer": "Non poniamo limiti: dipende dalla memoria del dispositivo. Un computer gestisce lotti grandi; sul telefono conviene convertirne 20–50 alla volta. Se manca memoria, converti meno foto o riduci la dimensione massima."
+        "question": "Convertire HEIC in JPG fa perdere qualità?",
+        "answer": "Il JPG è un formato con perdita, quindi qualcosa viene scartato al salvataggio. Al 90–92% di qualità la differenza è molto difficile da vedere. Il PNG conserva esattamente i pixel decodificati dall'HEIC, ma non può recuperare ciò che il telefono aveva già scartato."
+      },
+      {
+        "question": "I file convertiti conservano posizione e dati della fotocamera?",
+        "answer": "No. La foto viene ridisegnata e ricodificata nel browser, quindi metadati come posizione GPS e modello della fotocamera non passano al nuovo file. È un vantaggio per la privacy; se ti servono, conserva l'HEIC originale."
+      },
+      {
+        "question": "Perché l'iPhone salva le foto in HEIC?",
+        "answer": "Apple ha introdotto HEIF e HEVC con iOS 11 perché occupano meno spazio di JPEG e H.264 a parità di qualità visiva, come spiega Apple stessa. Puoi tornare a JPEG in Impostazioni > Fotocamera > Formati > Più compatibile."
+      },
+      {
+        "question": "Che succede alle Live Photo?",
+        "answer": "Il convertitore salva l'immagine fissa della Live Photo. Il breve video che l'accompagna non finisce nel JPG, PNG, WebP o PDF."
       }
     ]
   },
   "/heic-to-jpg": {
     "slug": "heic-to-jpg",
     "path": "/it/heic-to-jpg",
-    "title": "Converti HEIC in JPG Online – Veloce, Gratis e Batch | HEIC2",
-    "description": "Converti facilmente foto HEIC in formato JPG universale online. Conversione batch locale, qualità regolabile e zero upload su server.",
-    "h1": "Converti HEIC in JPG Online",
-    "subheading": "Trasforma le foto HEIC del tuo iPhone in immagini JPG universali con qualità impeccabile.",
-    "badge": "Più Popolare • Compatibilità Universale JPG",
+    "title": "Convertire HEIC in JPG online gratis, senza upload | HEIC2",
+    "description": "Converti HEIC in JPG online e gratis, direttamente nel browser: le foto non vengono mai caricate. In batch, qualità regolabile e download ZIP.",
+    "h1": "Convertire HEIC in JPG online",
+    "subheading": "Trasforma le foto HEIC dell'iPhone in JPG che si aprono su Windows, Android, siti web e stampanti. Tutto sul tuo dispositivo, senza caricamenti.",
+    "badge": "Il più usato",
     "defaultFormat": "jpeg",
     "keywords": [
-      "da heic a jpg",
-      "convertire heic in jpg online",
-      "foto iphone in jpg"
+      "convertire heic in jpg",
+      "da heic a jpg online",
+      "heic in jpeg",
+      "foto iphone in jpg",
+      "heic to jpg",
+      "heic in jpg in batch"
     ],
     "features": [
-      "Compatibile con Windows, Android e Mac",
-      "Download rapido in archivio ZIP"
+      "JPG che si apre ovunque",
+      "Qualità dal 50 al 100% (predefinita 92%)",
+      "Dimensione massima facoltativa per file più leggeri",
+      "Tante foto insieme e download in ZIP"
     ],
     "faqs": [
       {
-        "question": "Si perde qualità durante la conversione?",
-        "answer": "Al 92% di qualità predefinita, la differenza rispetto all’originale è impercettibile."
+        "question": "Come converto HEIC in JPG senza installare nulla?",
+        "answer": "Apri questa pagina in un browser aggiornato (Chrome, Edge, Firefox o Safari), trascina i file .heic o .heif nel riquadro e scegli JPG. Premi Converti e scarica i file uno a uno o tutti insieme in uno ZIP. Non serve installare programmi."
+      },
+      {
+        "question": "Che qualità scelgo per il JPG?",
+        "answer": "Il 92% predefinito è un buon equilibrio per l'uso quotidiano. Per e-mail e messaggi basta l'85%; il 100% conviene solo se continuerai a modificare la foto, perché il file cresce molto con un guadagno quasi invisibile."
+      },
+      {
+        "question": "Il JPG peserà più dell'HEIC?",
+        "answer": "Di solito sì. L'HEIC comprime meglio del JPG, quindi un JPG di qualità visiva simile tende a pesare parecchio di più. Se il peso conta, abbassa un po' la qualità o imposta una dimensione massima."
+      },
+      {
+        "question": "JPG e JPEG sono la stessa cosa?",
+        "answer": "Sì, è lo stesso formato. L'estensione a tre lettere viene dai vecchi sistemi che limitavano le estensioni a tre caratteri. Questo strumento salva i file come .jpg, che ogni app accetta."
+      },
+      {
+        "question": "Posso far salvare all'iPhone foto JPG invece di HEIC?",
+        "answer": "Sì: Impostazioni > Fotocamera > Formati > Più compatibile. Le nuove foto saranno JPEG. Quelle già scattate restano HEIC, e puoi convertirle qui."
+      },
+      {
+        "question": "Posizione GPS e dati della fotocamera restano nel JPG?",
+        "answer": "No. Ricodificando la foto nel browser, i metadati non passano al JPG. Se ti servono conserva l'HEIC originale; se devi condividere la foto, è un vantaggio."
+      },
+      {
+        "question": "Come faccio a sapere che le foto non vengono caricate?",
+        "answer": "Apri gli strumenti per sviluppatori del browser, vai alla scheda Rete (Network) e converti una foto: non comparirà nessun caricamento con la tua immagine. La conversione avviene nella scheda stessa."
+      }
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC (la tua foto)",
+        "compression": "Basata su HEVC, molto efficiente",
+        "transparency": "Il formato la supporta",
+        "compatibility": "Dispositivi Apple; altrove spesso serve software extra",
+        "bestFor": "Conservare le foto su iPhone"
+      },
+      {
+        "formatName": "JPG (convertito)",
+        "compression": "Con perdita (qualità 50–100%)",
+        "transparency": "No",
+        "compatibility": "Si apre praticamente su ogni dispositivo, app e stampante",
+        "bestFor": "Condivisione, e-mail, caricamenti, stampa"
       }
     ]
   },
   "/heic-to-png": {
     "slug": "heic-to-png",
     "path": "/it/heic-to-png",
-    "title": "Converti HEIC in PNG Online – Qualità Lossless e Trasparenza | HEIC2",
-    "description": "Converti HEIC in PNG senza alcuna perdita di qualità e con supporto alla trasparenza. Strumento 100% privato per fotografi e grafici.",
-    "h1": "Converti HEIC in PNG Online",
-    "subheading": "Converti immagini HEIC in nitidi file PNG mantenendo ogni singolo dettaglio e canale di trasparenza.",
-    "badge": "Qualità Senza Perdita • Supporto Trasparenza",
+    "title": "Converti HEIC in PNG online gratis e senza perdita | HEIC2",
+    "description": "Converti HEIC in PNG online e gratis senza caricare le foto. Output senza perdita per modifica e grafica, in batch e con download in ZIP.",
+    "h1": "Convertire HEIC in PNG online",
+    "subheading": "Salva le foto HEIC dell'iPhone come PNG senza perdita per i tuoi strumenti di modifica e grafica. Conversione nel browser, senza caricamenti.",
+    "badge": "Senza perdita",
     "defaultFormat": "png",
     "keywords": [
-      "da heic a png",
-      "convertire heic in png senza perdita"
+      "convertire heic in png",
+      "da heic a png online",
+      "heic in png senza perdita",
+      "foto iphone in png",
+      "heic to png",
+      "heic in png in batch"
     ],
     "features": [
-      "Massima fedeltà pixel per pixel",
-      "Supporto canale trasparenza Alfa"
+      "PNG senza perdita, senza cursore della qualità",
+      "Funziona con Photoshop, Figma, Canva e altri editor",
+      "Dimensione massima facoltativa per contenere il peso",
+      "Tante foto insieme e download in ZIP"
     ],
     "faqs": [
       {
-        "question": "Perché scegliere PNG anziché JPG?",
-        "answer": "PNG non applica compressione con perdita ed è perfetto per grafica e trasparenze."
+        "question": "Quando scelgo PNG invece di JPG?",
+        "answer": "Quando continuerai a modificare l'immagine, ti serve una copia senza perdita dei pixel decodificati o il tuo flusso di lavoro chiede espressamente PNG. Per condividere foto e basta, il JPG è più leggero e altrettanto compatibile."
+      },
+      {
+        "question": "Perché il PNG pesa tanto più dell'HEIC?",
+        "answer": "Perché il PNG conserva ogni pixel senza compressione con perdita, mentre l'HEIC usa una compressione con perdita molto avanzata. Una foto in PNG pesa spesso diverse volte la stessa foto in HEIC o JPG."
+      },
+      {
+        "question": "Davvero non si perde nulla passando a PNG?",
+        "answer": "Il PNG conserva esattamente i pixel decodificati dall'HEIC, senza ulteriori perdite. Ma l'HEIC era già compresso dal telefono, quindi il PNG non può recuperare il dettaglio scartato in quella fase."
+      },
+      {
+        "question": "Il mio PNG avrà lo sfondo trasparente?",
+        "answer": "Le normali foto dell'iPhone non hanno zone trasparenti, quindi scegliere PNG non aggiunge trasparenza. Serve a conservare l'immagine senza perdita."
+      },
+      {
+        "question": "C'è un'impostazione di qualità per il PNG?",
+        "answer": "Non serve: il PNG è senza perdita e il cursore della qualità viene nascosto. Per ridurre il peso usa la dimensione massima e scala la foto a meno pixel."
+      },
+      {
+        "question": "Che succede a metadati e Live Photo?",
+        "answer": "I metadati (GPS, modello della fotocamera) non passano al PNG e di una Live Photo viene salvata solo l'immagine fissa, senza il breve video."
+      },
+      {
+        "question": "Posso convertire molti HEIC in PNG in una volta?",
+        "answer": "Sì, aggiungi i file che il dispositivo regge, convertili e scarica il risultato in uno ZIP. Dato che i PNG pesano, sul telefono convengono gruppi più piccoli."
+      }
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC (la tua foto)",
+        "compression": "Basata su HEVC, molto efficiente",
+        "transparency": "Il formato la supporta",
+        "compatibility": "Dispositivi Apple; altrove spesso serve software extra",
+        "bestFor": "Conservare le foto su iPhone"
+      },
+      {
+        "formatName": "PNG (convertito)",
+        "compression": "Senza perdita (DEFLATE)",
+        "transparency": "Sì (canale alfa)",
+        "compatibility": "Si apre praticamente su ogni dispositivo, app e browser",
+        "bestFor": "Modifica, grafica, copie senza perdita"
       }
     ]
   },
   "/heic-to-webp": {
     "slug": "heic-to-webp",
     "path": "/it/heic-to-webp",
-    "title": "Converti HEIC in WebP Online – Formato Web Moderno e Leggero | HEIC2",
-    "description": "Trasforma foto HEIC in immagini WebP moderne. Riduci le dimensioni fino al 35% in più rispetto a JPG per siti web più veloci.",
-    "h1": "Converti HEIC in WebP Online",
-    "subheading": "Ottimizza le tue immagini per il web riducendo il peso dei file senza sacrificare la nitidezza visiva.",
-    "badge": "Formato Web di Nuova Generazione",
+    "title": "Converti HEIC in WebP online per il tuo sito | HEIC2",
+    "description": "Converti HEIC in WebP online e gratis nel browser e alleggerisci le immagini del tuo sito o blog. Senza caricamenti, in batch, qualità regolabile.",
+    "h1": "Convertire HEIC in WebP online",
+    "subheading": "Trasforma le foto HEIC dell'iPhone in WebP per siti e blog più veloci. Tutto avviene nel browser, senza caricare nulla.",
+    "badge": "Per i siti web",
     "defaultFormat": "webp",
     "keywords": [
-      "da heic a webp",
       "convertire heic in webp",
-      "ottimizzazione webp"
+      "da heic a webp online",
+      "heic to webp",
+      "foto iphone in webp",
+      "ottimizzare foto per il web",
+      "heic in webp in batch"
     ],
     "features": [
-      "File fino al 35% più leggeri di JPG",
-      "Ideale per velocizzare siti internet"
+      "File più leggeri del JPG per il web",
+      "Qualità e dimensione massima regolabili",
+      "Funziona in Chrome, Edge e Firefox",
+      "Tante foto insieme e download in ZIP"
     ],
     "faqs": [
       {
-        "question": "Cos’è WebP?",
-        "answer": "È un formato sviluppato da Google per velocizzare il caricamento delle pagine web."
+        "question": "Perché convertire HEIC in WebP?",
+        "answer": "WebP è nato per il web. Secondo Google, le immagini WebP pesano il 25–34% in meno rispetto a JPEG comparabili a pari qualità, e questo aiuta le pagine a caricarsi prima."
+      },
+      {
+        "question": "Quali browser possono salvare WebP?",
+        "answer": "Chrome, Edge e Firefox sanno codificare WebP. Alcuni browser, in particolare Safari, potrebbero non riuscirci. Se il tuo non può, il convertitore te lo segnala invece di consegnare un file etichettato male: cambia browser o scegli JPG o PNG."
+      },
+      {
+        "question": "Tutti i siti e le app aprono WebP?",
+        "answer": "I browser attuali lo mostrano senza problemi. Alcune app datate, client e-mail, servizi di stampa ed editor ancora no, quindi conserva anche un JPG se il file deve funzionare ovunque."
+      },
+      {
+        "question": "Che qualità WebP uso per il web?",
+        "answer": "Tra il 75 e l'85% è la fascia abituale per le foto web, e una dimensione massima di 1600–2048 pixel sul lato lungo basta per la maggior parte dei layout."
+      },
+      {
+        "question": "Il WebP creato è con o senza perdita?",
+        "answer": "Con perdita, usando il cursore della qualità. Se ti serve una copia senza perdita, scegli PNG."
+      },
+      {
+        "question": "WebP aiuta la SEO?",
+        "answer": "Immagini più leggere possono rendere la pagina più veloce, e la velocità è uno dei segnali che Google osserva. Il peso delle immagini da solo non posiziona una pagina, ma elimina un problema di prestazioni molto comune."
+      },
+      {
+        "question": "GPS e Live Photo vengono conservati?",
+        "answer": "No: i metadati non passano al WebP e di una Live Photo viene salvata solo l'immagine fissa."
+      }
+    ],
+    "tableData": [
+      {
+        "formatName": "JPG",
+        "compression": "Con perdita",
+        "transparency": "No",
+        "compatibility": "Universale",
+        "bestFor": "Condivisione ovunque"
+      },
+      {
+        "formatName": "WebP (convertito)",
+        "compression": "Con perdita (qualità 50–100%)",
+        "transparency": "Sì",
+        "compatibility": "Browser moderni e molte app",
+        "bestFor": "Siti web, blog e negozi online"
       }
     ]
   },
   "/batch-heic-converter": {
     "slug": "batch-heic-converter",
     "path": "/it/batch-heic-converter",
-    "title": "Convertitore HEIC Batch – Converti Più Foto Contemporaneamente | HEIC2",
-    "description": "Converti decine di foto HEIC contemporaneamente nel browser in JPG, PNG o WebP con download istantaneo in formato ZIP.",
-    "h1": "Convertitore HEIC Batch",
-    "subheading": "Elabora interi album fotografici di iPhone in parallelo sul tuo dispositivo con scaricamento comodo in archivio ZIP.",
-    "badge": "Elaborazione Massiva • Esportazione ZIP",
+    "title": "Convertitore HEIC batch online: tante foto, uno ZIP | HEIC2",
+    "description": "Converti tante foto HEIC in JPG, PNG, WebP o PDF in una volta. Tutto gira nel browser, senza caricamenti, e scarichi il risultato in un unico ZIP.",
+    "h1": "Convertitore HEIC in batch online",
+    "subheading": "Aggiungi un'intera cartella di foto dell'iPhone, convertile insieme e scarica un unico ZIP. I file restano sul tuo dispositivo.",
+    "badge": "Batch e ZIP",
     "defaultFormat": "jpeg",
     "keywords": [
+      "convertire heic in batch",
       "convertitore heic batch",
-      "convertire molte foto heic in jpg",
-      "bulk heic converter"
+      "convertire tante foto heic in jpg",
+      "bulk heic converter",
+      "heic in jpg in massa",
+      "convertire heic in zip"
     ],
     "features": [
-      "Trascina intere cartelle",
-      "Download istantaneo in file ZIP",
-      "Nessun limite"
+      "Aggiungi tante foto in una volta",
+      "Avanzamento per file; se una fallisce, le altre continuano",
+      "Un unico download ZIP con i risultati",
+      "Stesso formato, qualità e dimensione per tutto il batch"
     ],
     "faqs": [
       {
-        "question": "Quante foto posso convertire alla volta?",
-        "answer": "Non c’è limite prefissato, puoi convertire quante foto desideri."
+        "question": "Quante foto HEIC posso convertire in una volta?",
+        "answer": "HEIC2 non pone limiti; il limite vero è la memoria del dispositivo. Un portatile o un fisso gestisce batch grandi, mentre sul telefono vanno meglio 20–50 foto per volta. Se la scheda rallenta o si ricarica, converti meno foto per batch."
+      },
+      {
+        "question": "Le foto vengono convertite insieme o una a una?",
+        "answer": "Una dopo l'altra, in coda. Convertire una foto richiede molta memoria e così il browser resta stabile. Ogni file mostra il suo stato e se uno fallisce, gli altri continuano."
+      },
+      {
+        "question": "Come seleziono un'intera cartella?",
+        "answer": "Premi Seleziona file, apri la cartella, premi Ctrl+A (⌘+A su Mac) per selezionare tutto e conferma. Puoi anche trascinare nel riquadro un gruppo di file già selezionati."
+      },
+      {
+        "question": "Come scarico tutte le foto convertite?",
+        "answer": "Con il pulsante Scarica tutto (ZIP). Lo ZIP contiene ogni file convertito e se due foto hanno lo stesso nome, la seconda viene salvata con (2) aggiunto, così nulla viene sovrascritto. I nomi restano quelli originali, cambia solo l'estensione."
+      },
+      {
+        "question": "Posso riunire un batch in un unico PDF?",
+        "answer": "Sì. Scegli PDF come formato e attiva l'opzione per combinare tutte le foto in un PDF. Le pagine seguono l'ordine dell'elenco."
+      },
+      {
+        "question": "Come rendo più veloce un batch grande?",
+        "answer": "Imposta una dimensione massima, per esempio 2048 px: foto più piccole si codificano prima e il download pesa meno. Chiudi le altre schede pesanti e, sul telefono, tieni lo schermo acceso mentre lavora."
+      },
+      {
+        "question": "Le foto del batch vengono caricate da qualche parte?",
+        "answer": "No, ogni foto viene convertita dentro il browser. Puoi guardarlo nella scheda Rete (Network) degli strumenti per sviluppatori mentre il batch avanza: non esce nessuna foto."
+      }
+    ],
+    "tableData": [
+      {
+        "formatName": "JPG",
+        "compression": "Con perdita",
+        "transparency": "No",
+        "compatibility": "Universale",
+        "bestFor": "La maggior parte dei batch"
+      },
+      {
+        "formatName": "PNG",
+        "compression": "Senza perdita",
+        "transparency": "Sì",
+        "compatibility": "Universale",
+        "bestFor": "Batch da modificare (file grandi)"
+      },
+      {
+        "formatName": "WebP",
+        "compression": "Con perdita",
+        "transparency": "Sì",
+        "compatibility": "Browser moderni",
+        "bestFor": "Batch di immagini per il web"
+      },
+      {
+        "formatName": "PDF",
+        "compression": "JPEG dentro il PDF",
+        "transparency": "No",
+        "compatibility": "Qualsiasi lettore PDF",
+        "bestFor": "Un unico documento combinato"
       }
     ]
   },
@@ -173,7 +388,7 @@
     "description": "Le tue foto non lasciano mai il tuo dispositivo. HEIC2 Tools converte ogni immagine localmente nel browser.",
     "h1": "Informativa sulla Privacy",
     "subheading": "Le tue foto non lasciano mai il tuo dispositivo. HEIC2 Tools converte ogni immagine localmente nel browser.",
-    "badge": "Elaborazione 100% Locale Senza Upload",
+    "badge": "Senza caricamenti",
     "defaultFormat": "jpeg",
     "keywords": [
       "privacy policy",
@@ -181,7 +396,7 @@
       "zero upload privacy"
     ],
     "features": [
-      "100% Client-Side Processing",
+      "Client-Side Processing",
       "Zero Server Uploads",
       "No Account Required"
     ],
