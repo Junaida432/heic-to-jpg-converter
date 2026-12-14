@@ -11,6 +11,20 @@ body {
   text-rendering: optimizeLegibility;
 }
 
+/* Comfortable touch target for the quality slider without a tall visual track */
+input[type='range'] {
+  height: 44px;
+  background: transparent;
+}
+input[type='range']::-webkit-slider-thumb {
+  width: 24px;
+  height: 24px;
+}
+input[type='range']::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }

@@ -14,7 +14,7 @@ export function RelatedLinks({ tools, guides }: { tools: string[]; guides: strin
           <ul className="space-y-2">
             {tools.map((t) => (
               <li key={t}>
-                <AppLink href={t} className="text-blue-700 font-medium hover:underline underline-offset-2">{getConfig('en', t)?.h1 ?? t}</AppLink>
+                <AppLink href={t} className="flex min-h-[44px] items-center rounded-lg border border-slate-200 bg-white px-4 py-2.5 text-blue-700 font-medium leading-snug hover:border-blue-300 hover:bg-blue-50/50">{getConfig('en', t)?.h1 ?? t}</AppLink>
               </li>
             ))}
           </ul>
@@ -26,7 +26,7 @@ export function RelatedLinks({ tools, guides }: { tools: string[]; guides: strin
           <ul className="space-y-2">
             {guideItems.map((g) => (
               <li key={g.slug}>
-                <AppLink href={`/guides/${g.slug}`} className="text-blue-700 font-medium hover:underline underline-offset-2">{g.h1}</AppLink>
+                <AppLink href={`/guides/${g.slug}`} className="flex min-h-[44px] items-center rounded-lg border border-slate-200 bg-white px-4 py-2.5 text-blue-700 font-medium leading-snug hover:border-blue-300 hover:bg-blue-50/50">{g.h1}</AppLink>
               </li>
             ))}
           </ul>

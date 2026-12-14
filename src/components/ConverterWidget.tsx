@@ -236,7 +236,7 @@ export const ConverterWidget: React.FC<ConverterWidgetProps> = ({ defaultFormat,
         onClick={(e) => {
           if (!(e.target as HTMLElement).closest('button')) openPicker();
         }}
-        className={`rounded-2xl border-2 border-dashed p-8 sm:p-12 text-center cursor-pointer transition-colors bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 ${
+        className={`rounded-2xl border-2 border-dashed px-5 py-6 sm:p-8 text-center cursor-pointer transition-colors bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 ${
           dragging ? 'border-blue-600 bg-blue-50' : 'border-slate-300 hover:border-blue-400'
         }`}
         id="dropzone-container"
@@ -254,11 +254,12 @@ export const ConverterWidget: React.FC<ConverterWidgetProps> = ({ defaultFormat,
             e.target.value = '';
           }}
         />
-        <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-blue-50 text-blue-600">
+        <div className="mx-auto mb-3 flex h-11 w-11 sm:h-14 sm:w-14 items-center justify-center rounded-full bg-blue-50 text-blue-600">
           <Upload className="h-6 w-6" aria-hidden="true" />
         </div>
-        <p className="text-xl sm:text-2xl font-bold tracking-tight text-slate-900 mb-2">{ui.dropzoneTitle}</p>
-        <p className="text-slate-600 text-[15px] max-w-lg mx-auto mb-6 leading-relaxed">{ui.dropzoneSub}</p>
+        <p className="text-lg sm:text-2xl font-bold tracking-tight text-slate-900 mb-1.5">{ui.dropzoneTitle}</p>
+        <p className="text-slate-600 text-[15px] max-w-lg mx-auto mb-4 leading-relaxed pointer-coarse:hidden">{ui.dropzoneSub}</p>
+        <p className="mb-4 hidden text-[15px] text-slate-600 pointer-coarse:block">{ui.browseBtn}</p>
         <button
           type="button"
           onClick={openPicker}
@@ -268,7 +269,7 @@ export const ConverterWidget: React.FC<ConverterWidgetProps> = ({ defaultFormat,
           <FileImage className="h-5 w-5" aria-hidden="true" />
           <span>{items.length ? w.addMore : ui.browseBtn}</span>
         </button>
-        <p className="mt-5 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-xs text-slate-500">
+        <p className="mt-4 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-xs text-slate-500 pointer-coarse:hidden">
           <span>{w.dropAnywhere}</span>
           <span aria-hidden="true">•</span>
           <span>{ui.clipboardTip}</span>
@@ -324,7 +325,7 @@ export const ConverterWidget: React.FC<ConverterWidgetProps> = ({ defaultFormat,
                     setQuality(parseFloat(e.target.value));
                     resetFinished();
                   }}
-                  className="w-full h-2 accent-blue-600 cursor-pointer"
+                  className="w-full accent-blue-600 cursor-pointer"
                 />
               </label>
             ) : (
@@ -339,7 +340,7 @@ export const ConverterWidget: React.FC<ConverterWidgetProps> = ({ defaultFormat,
                 setMaxSide(parseInt(e.target.value, 10));
                 resetFinished();
               }}
-              className="w-full min-h-[42px] rounded-lg border border-slate-300 bg-white px-3 text-slate-800"
+              className="w-full min-h-[44px] rounded-lg border border-slate-300 bg-white px-3 text-slate-800"
             >
               {MAX_SIDES.map((m) => (
                 <option key={m} value={m}>{m === 0 ? w.resizeOriginal : `${m} px`}</option>
@@ -364,7 +365,7 @@ export const ConverterWidget: React.FC<ConverterWidgetProps> = ({ defaultFormat,
               <select
                 value={pdfPage}
                 onChange={(e) => setPdfPage(e.target.value as PdfPageMode)}
-                className="w-full min-h-[42px] rounded-lg border border-slate-300 bg-white px-3 text-slate-800"
+                className="w-full min-h-[44px] rounded-lg border border-slate-300 bg-white px-3 text-slate-800"
               >
                 <option value="a4">A4</option>
                 <option value="letter">Letter</option>
@@ -390,7 +391,7 @@ export const ConverterWidget: React.FC<ConverterWidgetProps> = ({ defaultFormat,
                   onClick={convertAll}
                   disabled={running}
                   id="convert-all-btn"
-                  className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg bg-blue-600 px-4 font-semibold text-white hover:bg-blue-700 disabled:opacity-60"
+                  className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg bg-blue-600 px-4 font-semibold text-white hover:bg-blue-700 disabled:opacity-60"
                 >
                   <RefreshCw className={`h-4 w-4 ${running ? 'animate-spin' : ''}`} aria-hidden="true" />
                   {running ? ui.statusConverting : `${ui.convertAllBtn} (${pending.length})`}
@@ -402,7 +403,7 @@ export const ConverterWidget: React.FC<ConverterWidgetProps> = ({ defaultFormat,
                   onClick={downloadCombinedPdf}
                   disabled={busy}
                   id="download-pdf-btn"
-                  className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg bg-emerald-600 px-4 font-semibold text-white hover:bg-emerald-700 disabled:opacity-60"
+                  className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg bg-emerald-600 px-4 font-semibold text-white hover:bg-emerald-700 disabled:opacity-60"
                 >
                   <Download className="h-4 w-4" aria-hidden="true" />
                   {w.downloadPdf} ({done.length})
@@ -414,7 +415,7 @@ export const ConverterWidget: React.FC<ConverterWidgetProps> = ({ defaultFormat,
                   onClick={downloadZip}
                   disabled={busy}
                   id="download-zip-btn"
-                  className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg bg-emerald-600 px-4 font-semibold text-white hover:bg-emerald-700 disabled:opacity-60"
+                  className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg bg-emerald-600 px-4 font-semibold text-white hover:bg-emerald-700 disabled:opacity-60"
                 >
                   <Archive className="h-4 w-4" aria-hidden="true" />
                   {busy ? w.zipping : `${ui.downloadAllBtn} (${done.length})`}
@@ -425,7 +426,7 @@ export const ConverterWidget: React.FC<ConverterWidgetProps> = ({ defaultFormat,
                 onClick={clearAll}
                 title={ui.clearAllBtn}
                 aria-label={ui.clearAllBtn}
-                className="inline-flex min-h-[40px] min-w-[40px] items-center justify-center rounded-lg bg-slate-100 text-slate-600 hover:bg-slate-200"
+                className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-lg bg-slate-100 text-slate-600 hover:bg-slate-200"
               >
                 <Trash2 className="h-4 w-4" aria-hidden="true" />
               </button>
@@ -485,7 +486,7 @@ export const ConverterWidget: React.FC<ConverterWidgetProps> = ({ defaultFormat,
                     <button
                       type="button"
                       onClick={() => downloadOne(item)}
-                      className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg bg-emerald-600 px-3.5 text-xs font-semibold text-white hover:bg-emerald-700"
+                      className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg bg-emerald-600 px-3.5 text-xs font-semibold text-white hover:bg-emerald-700"
                     >
                       <Download className="h-3.5 w-3.5" aria-hidden="true" />
                       {ui.downloadBtn}
@@ -497,7 +498,7 @@ export const ConverterWidget: React.FC<ConverterWidgetProps> = ({ defaultFormat,
                     onClick={() => removeItem(item.id)}
                     title={w.removeFile}
                     aria-label={`${w.removeFile}: ${item.fileName}`}
-                    className="inline-flex min-h-[40px] min-w-[40px] items-center justify-center text-slate-400 hover:text-rose-600"
+                    className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center text-slate-400 hover:text-rose-600"
                   >
                     <Trash2 className="h-4 w-4" aria-hidden="true" />
                   </button>

@@ -12,7 +12,7 @@ export const ComparisonTable: React.FC<ComparisonTableProps> = ({ config, curren
   const tableRows = config.tableData || [];
 
   return (
-    <section className="mt-14 sm:mt-20 max-w-4xl mx-auto" id="format-comparison-section">
+    <section className="mt-14 sm:mt-20 max-w-[46rem] mx-auto" id="format-comparison-section">
       <div className="text-center mb-8">
         <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
           {ui.comparisonTitle}
@@ -23,20 +23,20 @@ export const ComparisonTable: React.FC<ComparisonTableProps> = ({ config, curren
       </div>
 
       <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
-        <table className="w-full text-left text-xs sm:text-sm text-slate-700">
+        <table className="w-full min-w-[640px] text-left text-xs sm:text-sm text-slate-700">
           <thead className="bg-slate-50 text-[11px] uppercase font-bold text-slate-500 tracking-wider border-b border-slate-200">
             <tr>
-              <th className="py-3.5 px-4">{ui.tableHeaders.format}</th>
-              <th className="py-3.5 px-4">{ui.tableHeaders.compression}</th>
-              <th className="py-3.5 px-4">{ui.tableHeaders.transparency}</th>
-              <th className="py-3.5 px-4">{ui.tableHeaders.compatibility}</th>
-              <th className="py-3.5 px-4">{ui.tableHeaders.bestFor}</th>
+              <th scope="col" className="sticky left-0 bg-slate-50 py-3.5 px-4">{ui.tableHeaders.format}</th>
+              <th scope="col" className="py-3.5 px-4">{ui.tableHeaders.compression}</th>
+              <th scope="col" className="py-3.5 px-4">{ui.tableHeaders.transparency}</th>
+              <th scope="col" className="py-3.5 px-4">{ui.tableHeaders.compatibility}</th>
+              <th scope="col" className="py-3.5 px-4">{ui.tableHeaders.bestFor}</th>
             </tr>
           </thead>
           <tbody className="divide-y divide-slate-100">
             {tableRows.map((row, idx) => (
               <tr key={idx} className="hover:bg-slate-50/70 transition-colors">
-                <td className="py-3.5 px-4 font-bold text-slate-900">
+                <td className="sticky left-0 bg-white py-3.5 px-4 font-bold text-slate-900">
                   {row.formatName}
                 </td>
                 <td className="py-3.5 px-4 text-slate-600">{row.compression}</td>
@@ -59,7 +59,7 @@ export const ComparisonTable: React.FC<ComparisonTableProps> = ({ config, curren
                   </span>
                 </td>
                 <td className="py-3.5 px-4 text-slate-600">{row.compatibility}</td>
-                <td className="py-3.5 px-4 text-blue-600 font-semibold">{row.bestFor}</td>
+                <td className="py-3.5 px-4 font-medium text-slate-700">{row.bestFor}</td>
               </tr>
             ))}
           </tbody>

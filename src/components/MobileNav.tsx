@@ -12,7 +12,7 @@ export function MobileNav({ links, label }: { links: { href: string; label: stri
       <button
         type="button"
         onClick={() => setOpen(!open)}
-        className="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-md border border-slate-200 bg-white text-slate-700"
+        className="lg:hidden inline-flex h-11 w-11 items-center justify-center rounded-md border border-slate-200 bg-white text-slate-700"
         aria-label={label}
         aria-expanded={open}
         aria-controls="mobile-nav"
@@ -27,7 +27,7 @@ export function MobileNav({ links, label }: { links: { href: string; label: stri
                 <Link
                   href={l.href}
                   onClick={() => setOpen(false)}
-                  className={`block rounded-md px-3 py-3 text-sm ${l.active ? 'bg-blue-50 font-semibold text-blue-700' : 'text-slate-700 hover:bg-slate-50'}`}
+                  className={`flex min-h-[44px] items-center rounded-md px-3 py-3 text-sm ${l.active ? 'bg-blue-50 font-semibold text-blue-700' : 'text-slate-700 hover:bg-slate-50'}`}
                 >
                   {l.label}
                 </Link>

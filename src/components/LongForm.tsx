@@ -46,7 +46,7 @@ function BlockView({ block }: { block: Block }) {
             <thead className="bg-slate-50 text-slate-900">
               <tr>
                 {block.head.map((h, i) => (
-                  <th key={i} scope="col" className="px-4 py-3 font-semibold border-b border-slate-200 align-bottom">{h}</th>
+                  <th key={i} scope="col" className={`px-4 py-3 font-semibold border-b border-slate-200 align-bottom ${i === 0 ? 'sticky left-0 bg-slate-50' : ''}`}>{h}</th>
                 ))}
               </tr>
             </thead>
@@ -54,7 +54,7 @@ function BlockView({ block }: { block: Block }) {
               {block.rows.map((row, r) => (
                 <tr key={r} className="border-b border-slate-100 last:border-b-0 align-top">
                   {row.map((cell, c) => (
-                    <td key={c} className={`px-4 py-3 ${c === 0 ? 'font-semibold text-slate-900' : 'text-slate-700'}`}>
+                    <td key={c} className={`px-4 py-3 ${c === 0 ? 'sticky left-0 bg-white font-semibold text-slate-900' : 'text-slate-700'}`}>
                       <Inline text={cell} />
                     </td>
                   ))}

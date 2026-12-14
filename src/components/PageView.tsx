@@ -10,6 +10,7 @@ import { GuidesIndex } from './GuidesIndex';
 import { GuidePage } from './GuidePage';
 import { NotFound } from './NotFound';
 import { ConsentBanner } from './ConsentBanner';
+import { AnalyticsTracker } from './AnalyticsTracker';
 
 /** Renders one page (server component). Client-side JS is limited to the converter, menus and cookie banner. */
 export function PageView({ parsed }: { parsed: ParsedPath }) {
@@ -44,10 +45,11 @@ export function PageView({ parsed }: { parsed: ParsedPath }) {
         {chrome.skip}
       </a>
       <Header currentLang={parsed.lang} currentRouteKey={parsed.routeKey} />
-      <main id="main" className="mx-auto w-full max-w-5xl flex-1 px-4 pb-10 pt-8 sm:px-6 sm:pt-12">
+      <main id="main" className="mx-auto w-full max-w-5xl flex-1 px-4 pb-10 pt-5 sm:px-6 sm:pt-8">
         {body}
       </main>
       <Footer currentLang={parsed.lang} currentRouteKey={parsed.routeKey} />
+      <AnalyticsTracker />
       <ConsentBanner
         text={banner.text}
         link={banner.link}
