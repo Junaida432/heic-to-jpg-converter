@@ -35,5 +35,11 @@
     "bestFor": "適用情境"
   },
   "footerDesc": "在瀏覽器中執行的免費 HEIC 轉換工具。無需上傳，即可將 iPhone 的 HEIC 照片轉成 JPG、PNG、WebP 或 PDF。",
-  "footerRights": "版權所有。"
+  "footerRights": "版權所有。",
+  "relatedTools": "其他轉換工具",
+  "relatedGuides": "相關指南",
+  "cardJpg": "JPG 轉換器",
+  "cardPng": "PNG 轉換器",
+  "cardWebp": "WebP 轉換器",
+  "cardPdf": "PDF 轉換器"
 }

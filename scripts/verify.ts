@@ -78,6 +78,19 @@ async function main() {
       if (!pathSet.has(href)) errors.push(`${r.path}: broken internal link ${href}`);
     }
 
+    // Internal-linking parity: every language's home and tool pages link to
+    // their own sibling converters (PDF is English-only) and to the guides.
+    if (r.lang !== 'en' && ['/', '/heic-to-jpg', '/heic-to-png', '/heic-to-webp', '/batch-heic-converter'].includes(r.routeKey)) {
+      for (const tool of ['/heic-to-jpg', '/heic-to-png', '/heic-to-webp', '/batch-heic-converter']) {
+        if (tool !== r.routeKey && !html.includes(`href="/${r.lang}${tool}"`))
+          errors.push(`${r.path}: missing same-language link to /${r.lang}${tool}`);
+      }
+      if (!html.includes('href="/heic-to-pdf"')) errors.push(`${r.path}: missing link to /heic-to-pdf`);
+      if (!html.includes('href="/guides/')) errors.push(`${r.path}: missing related guide link`);
+      if (r.routeKey !== '/' && !html.includes(`href="/${r.lang}"`))
+        errors.push(`${r.path}: missing breadcrumb link to /${r.lang}`);
+    }
+
     // English interface strings must never appear on a translated page
     if (r.lang !== 'en') {
       for (const leak of ['Skip to content', '>Languages<', 'aria-label="Change language"', 'aria-label="Toggle menu"', 'aria-label="Breadcrumb"']) {

@@ -35,5 +35,11 @@
     "bestFor": "Sopii parhaiten"
   },
   "footerDesc": "Ilmainen HEIC-muunnin, joka toimii selaimessasi. Muunna iPhonen HEIC-kuvat JPG-, PNG-, WebP- tai PDF-muotoon lataamatta niitä minnekään.",
-  "footerRights": "Kaikki oikeudet pidätetään."
+  "footerRights": "Kaikki oikeudet pidätetään.",
+  "relatedTools": "Muut muuntimet",
+  "relatedGuides": "Aiheeseen liittyvät oppaat",
+  "cardJpg": "JPG-muunnin",
+  "cardPng": "PNG-muunnin",
+  "cardWebp": "WebP-muunnin",
+  "cardPdf": "PDF-muunnin"
 }

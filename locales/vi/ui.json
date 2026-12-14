@@ -35,5 +35,11 @@
     "bestFor": "Phù hợp nhất cho"
   },
   "footerDesc": "Công cụ chuyển đổi HEIC miễn phí chạy ngay trong trình duyệt. Chuyển ảnh HEIC của iPhone sang JPG, PNG, WebP hoặc PDF mà không cần tải lên.",
-  "footerRights": "Bảo lưu mọi quyền."
+  "footerRights": "Bảo lưu mọi quyền.",
+  "relatedTools": "Công cụ chuyển đổi khác",
+  "relatedGuides": "Hướng dẫn liên quan",
+  "cardJpg": "Chuyển sang JPG",
+  "cardPng": "Chuyển sang PNG",
+  "cardWebp": "Chuyển sang WebP",
+  "cardPdf": "Chuyển sang PDF"
 }

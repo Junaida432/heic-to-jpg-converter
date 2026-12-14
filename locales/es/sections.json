@@ -35,10 +35,10 @@
       {
         "t": "ul",
         "items": [
-          "**JPG**: la mayor compatibilidad; ideal para compartir, enviar por correo, redes sociales e imprimir.",
-          "**PNG**: sin pérdida, útil si vas a seguir editando, pero suele pesar mucho más que un JPG.",
-          "**WebP**: archivos más pequeños para sitios web y blogs; algunos navegadores, como Safari, pueden no poder guardarlo.",
-          "**PDF**: para enviar o imprimir fotos como documento; puedes reunir varias en un solo PDF."
+          "[JPG](/es/heic-to-jpg): la mayor compatibilidad; ideal para compartir, enviar por correo, redes sociales e imprimir.",
+          "[PNG](/es/heic-to-png): sin pérdida, útil si vas a seguir editando, pero suele pesar mucho más que un JPG.",
+          "[WebP](/es/heic-to-webp): archivos más pequeños para sitios web y blogs; algunos navegadores, como Safari, pueden no poder guardarlo.",
+          "[PDF](/heic-to-pdf): para enviar o imprimir fotos como documento; puedes reunir varias en un solo PDF."
         ]
       }
     ]
@@ -64,7 +64,7 @@
     "blocks": [
       {
         "t": "p",
-        "text": "Puedes añadir una carpeta entera de fotos: se convierten una a una, en cola, porque cada conversión consume mucha memoria y así el navegador no se cae. No ponemos un límite de archivos; lo marca tu dispositivo, así que en el móvil conviene ir en tandas de 20 a 50 fotos. Al terminar, un solo ZIP reúne todos los resultados con sus nombres originales."
+        "text": "Puedes añadir una carpeta entera de fotos: se convierten una a una, en cola, porque cada conversión consume mucha memoria y así el navegador no se cae. No ponemos un límite de archivos; lo marca tu dispositivo, así que en el móvil conviene ir en tandas de 20 a 50 fotos. Al terminar, un solo ZIP reúne todos los resultados con sus nombres originales. Para muchas fotos a la vez está el [modo por lotes](/es/batch-heic-converter)."
       },
       {
         "t": "note",

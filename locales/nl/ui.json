@@ -35,5 +35,11 @@
     "bestFor": "Het best voor"
   },
   "footerDesc": "Een gratis HEIC-converter die in je browser draait. Zet iPhone-foto’s in HEIC om naar JPG, PNG, WebP of PDF zonder ze te uploaden.",
-  "footerRights": "Alle rechten voorbehouden."
+  "footerRights": "Alle rechten voorbehouden.",
+  "relatedTools": "Andere converters",
+  "relatedGuides": "Gerelateerde handleidingen",
+  "cardJpg": "JPG-converter",
+  "cardPng": "PNG-converter",
+  "cardWebp": "WebP-converter",
+  "cardPdf": "PDF-converter"
 }

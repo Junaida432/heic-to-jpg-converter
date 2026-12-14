@@ -41,8 +41,8 @@
         "items": [
           "**JPG**: paras yhteensopivuus, sopii jakamiseen, sähköpostiin, sosiaaliseen mediaan ja tulostamiseen.",
           "**PNG**: häviötön ja hyödyllinen, jos aiot muokata edelleen, mutta usein paljon JPG:tä suurempi.",
-          "**WebP**: pienemmät tiedostot verkkosivuille ja blogeihin; jotkin selaimet, kuten Safari, eivät ehkä osaa tallentaa WebP:tä.",
-          "**PDF**: kuvien lähettämiseen tai tulostamiseen asiakirjana; useita kuvia voi yhdistää yhteen PDF-tiedostoon."
+          "[WebP](/fi/heic-to-webp): pienemmät tiedostot verkkosivuille ja blogeihin; jotkin selaimet, kuten Safari, eivät ehkä osaa tallentaa WebP:tä.",
+          "[PDF](/heic-to-pdf): kuvien lähettämiseen tai tulostamiseen asiakirjana; useita kuvia voi yhdistää yhteen PDF-tiedostoon."
         ]
       }
     ]

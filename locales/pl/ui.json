@@ -35,5 +35,11 @@
     "bestFor": "Najlepsze do"
   },
   "footerDesc": "Darmowy konwerter HEIC działający w przeglądarce. Zamieniaj zdjęcia HEIC z iPhone’a na JPG, PNG, WebP lub PDF bez ich wysyłania.",
-  "footerRights": "Wszelkie prawa zastrzeżone."
+  "footerRights": "Wszelkie prawa zastrzeżone.",
+  "relatedTools": "Inne konwertery",
+  "relatedGuides": "Powiązane poradniki",
+  "cardJpg": "Konwerter JPG",
+  "cardPng": "Konwerter PNG",
+  "cardWebp": "Konwerter WebP",
+  "cardPdf": "Konwerter PDF"
 }

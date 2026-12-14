@@ -41,8 +41,8 @@
         "items": [
           "**JPG**: a legjobb kompatibilitás, ideális megosztáshoz, e-mailhez, közösségi médiához és nyomtatáshoz.",
           "**PNG**: veszteségmentes, hasznos, ha tovább szerkeszt, de gyakran sokkal nagyobb, mint a JPG.",
-          "**WebP**: kisebb fájlok weboldalakhoz és blogokhoz; egyes böngészők, például a Safari, esetleg nem tudják menteni.",
-          "**PDF**: fényképek dokumentumként való elküldéséhez vagy kinyomtatásához; több fénykép is egyesíthető egy PDF-ben."
+          "[WebP](/hu/heic-to-webp): kisebb fájlok weboldalakhoz és blogokhoz; egyes böngészők, például a Safari, esetleg nem tudják menteni.",
+          "[PDF](/heic-to-pdf): fényképek dokumentumként való elküldéséhez vagy kinyomtatásához; több fénykép is egyesíthető egy PDF-ben."
         ]
       }
     ]

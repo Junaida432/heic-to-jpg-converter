@@ -35,5 +35,11 @@
     "bestFor": "Bäst för"
   },
   "footerDesc": "En gratis HEIC-konverterare som körs i din webbläsare. Konvertera iPhone-bilder i HEIC till JPG, PNG, WebP eller PDF utan att ladda upp dem.",
-  "footerRights": "Alla rättigheter förbehållna."
+  "footerRights": "Alla rättigheter förbehållna.",
+  "relatedTools": "Andra konverterare",
+  "relatedGuides": "Relaterade guider",
+  "cardJpg": "JPG-konverterare",
+  "cardPng": "PNG-konverterare",
+  "cardWebp": "WebP-konverterare",
+  "cardPdf": "PDF-konverterare"
 }

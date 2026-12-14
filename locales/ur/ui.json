@@ -35,5 +35,11 @@
     "bestFor": "بہترین استعمال"
   },
   "footerDesc": "براؤزر میں چلنے والا مفت HEIC کنورٹر۔ iPhone کی HEIC تصاویر کو اپ لوڈ کیے بغیر JPG، PNG، WebP یا PDF میں تبدیل کریں۔",
-  "footerRights": "جملہ حقوق محفوظ ہیں۔"
+  "footerRights": "جملہ حقوق محفوظ ہیں۔",
+  "relatedTools": "دوسرے کنورٹرز",
+  "relatedGuides": "متعلقہ گائیڈز",
+  "cardJpg": "JPG کنورٹر",
+  "cardPng": "PNG کنورٹر",
+  "cardWebp": "WebP کنورٹر",
+  "cardPdf": "PDF کنورٹر"
 }
