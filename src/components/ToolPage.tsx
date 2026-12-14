@@ -1,6 +1,7 @@
 import React from 'react';
 import { SupportedLang } from '../types';
-import { getConfig, getConverterStrings, getHomeSections } from '../i18n';
+import { getConfig, getConverterStrings, getHomeSections, getChrome, getNavLabels, buildLangPath } from '../i18n';
+import { Breadcrumbs } from './Breadcrumbs';
 import { ConverterWidget } from './ConverterWidget';
 import { HowToGuide } from './HowToGuide';
 import { ComparisonTable } from './ComparisonTable';
@@ -17,6 +18,14 @@ export const ToolPage: React.FC<{ lang: SupportedLang; routeKey: string }> = ({ 
 
   return (
     <>
+      {routeKey !== '/' && (
+        <div className="max-w-3xl mx-auto">
+          <Breadcrumbs
+            label={getChrome(lang).breadcrumb}
+            items={[{ label: getNavLabels(lang).home, href: buildLangPath(lang, '/') }, { label: cfg.h1 }]}
+          />
+        </div>
+      )}
       <div className="text-center max-w-3xl mx-auto mb-8">
         {cfg.badge && (
           <p className="mb-3 inline-block rounded-full border border-blue-200 bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-800">{cfg.badge}</p>

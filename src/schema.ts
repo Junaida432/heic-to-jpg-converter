@@ -13,7 +13,8 @@ export function organizationNode() {
     alternateName: [...SITE.alternateNames],
     url: `${SITE.url}/`,
     logo: { '@type': 'ImageObject', url: `${SITE.url}/icon-512.png`, width: 512, height: 512 },
-    email: SITE.email
+    email: SITE.email,
+    founder: { '@type': 'Person', name: SITE.founder }
   };
 }
 
@@ -43,6 +44,7 @@ export function webApplicationNode(config: RouteSeoConfig, path: string, inLangu
     isAccessibleForFree: true,
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     featureList: config.features,
+    isPartOf: { '@id': SITE_ID },
     publisher: { '@id': ORG_ID }
   };
 }

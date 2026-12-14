@@ -10,6 +10,25 @@ export const TOOL_LONG_FORM: Record<string, ToolLongForm> = {
     tools: ['/heic-to-jpg', '/heic-to-png', '/heic-to-webp', '/heic-to-pdf', '/batch-heic-converter'],
     sections: [
       {
+        id: 'how-to-convert',
+        h2: 'How to convert HEIC photos online',
+        blocks: [
+          {
+            t: 'ol',
+            items: [
+              'Drop your .heic or .heif files into the box above, or tap **Select files**. On a computer you can also paste with Ctrl+V.',
+              'Pick the format you need. Not sure? JPG opens almost everywhere; use the [HEIC to JPG converter](/heic-to-jpg) page if that is all you came for.',
+              'Leave quality at 92% unless the files are too big, and set a **Max size** only if you also want smaller dimensions.',
+              'Press **Convert all**, then download the photos one by one or as a single ZIP. File names stay the same, just with the new extension.'
+            ]
+          },
+          {
+            t: 'p',
+            text: 'There is no account and no watermark, and the photos never leave your device. If you are converting a whole folder from a trip, the [batch converter](/batch-heic-converter) page explains how to keep a big batch from running your phone out of memory.'
+          }
+        ]
+      },
+      {
         id: 'how-it-works',
         h2: 'A HEIC converter that never sees your photos',
         blocks: [
@@ -138,7 +157,7 @@ export const TOOL_LONG_FORM: Record<string, ToolLongForm> = {
           {
             t: 'note',
             title: 'On a phone',
-            text: 'The converter works in mobile browsers too. On iPhone and Android, tap Select files, choose your photos from the library and download the results to Files or your gallery.'
+            text: 'The converter works in mobile browsers too. On iPhone and Android, tap Select files, choose your photos from the library and download the results to Files or your gallery. Converted files keep their original names – IMG_2041.HEIC comes back as IMG_2041.jpg – so a batch stays in the same order as your camera roll.'
           }
         ]
       },

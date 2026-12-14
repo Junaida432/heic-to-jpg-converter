@@ -29,7 +29,10 @@ const nextConfig = {
     // /en/... would duplicate the unprefixed English pages
     return [
       { source: '/en', destination: '/', permanent: true },
-      { source: '/en/:path*', destination: '/:path*', permanent: true }
+      { source: '/en/:path*', destination: '/:path*', permanent: true },
+      // Chinese lives under /cn; /zh is the code people guess, so send it there
+      { source: '/zh', destination: '/cn', permanent: true },
+      { source: '/zh/:path*', destination: '/cn/:path*', permanent: true }
     ];
   },
 

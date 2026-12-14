@@ -69,7 +69,7 @@ export const EN_STATIC: Record<'privacy-policy' | 'terms' | 'about' | 'contact',
             items: [
               '**libheif** (LGPL-3.0), used through the **heic-to** package, decodes HEIC/HEIF images.',
               '**JSZip** creates the ZIP downloads.',
-              '**React** and **Vite** power the interface and build.'
+              '**Next.js** and **React** power the pages and interface.'
             ]
           },
           {
