@@ -41,5 +41,14 @@
   "cardJpg": "JPG dönüştürücü",
   "cardPng": "PNG dönüştürücü",
   "cardWebp": "WebP dönüştürücü",
-  "cardPdf": "PDF dönüştürücü"
+  "cardPdf": "PDF dönüştürücü",
+  "useCases": {
+    "home": "Çoğu kişi önce [iPhone HEIC fotoğraflarını yüklemeden JPG’ye çevirerek](/{lang}/heic-to-jpg) Windows ve Android’de açılmasını sağlar. Düzenlemeye devam edecekseniz [kayıpsız PNG ile her pikseli koruyun](/{lang}/heic-to-png); blog veya mağaza için [daha küçük WebP dosyaları sayfaları hızlandırır](/{lang}/heic-to-webp). Tatilden yüzlerce fotoğrafla mı döndünüz? [Bir klasör dolusu HEIC fotoğrafı tek seferde çevirin](/{lang}/batch-heic-converter) ve tek ZIP indirin.",
+    "jpg": "JPG paylaşım için güvenlidir ama her zaman doğru değildir: fotoğraf hâlâ düzenlenecekse [HEIC’i kalite kaybetmeden PNG’ye çevirin](/{lang}/heic-to-png), web siteniz için [daha hafif WebP görseller oluşturun](/{lang}/heic-to-webp). Tüm tatil fotoğrafları için [HEIC’i Windows için toplu çevirin](/{lang}/batch-heic-converter). Kalite endişesi mi? [HEIC’i JPG’ye çevirmek kaliteyi düşürür mü](/guides/does-converting-heic-to-jpg-reduce-quality) okuyun.",
+    "png": "Kayıpsız kopya büyüktür; günlük paylaşımda [HEIC fotoğraflarını daha küçük JPG’lere çevirin](/{lang}/heic-to-jpg), her uygulama ve yazıcı kabul eder. Çevrimiçi mi yayınlıyorsunuz? [WebP site görsellerini hafif tutar](/{lang}/heic-to-webp). Dosyalar düzinelerceyse [çok sayıda HEIC fotoğrafı toplu çevirin](/{lang}/batch-heic-converter). Farklar [HEIC mi JPG mi: hangisini kullanmalı](/guides/heic-vs-jpg) yazısında.",
+    "webp": "WebP web için yapıldı; aile, e-posta ve matbaa için [HEIC’i maksimum uyumlulukla JPG’ye çevirin](/{lang}/heic-to-jpg). Görsel hâlâ rötuş gerektiriyorsa önce [kayıpsız PNG çalışma kopyası kaydedin](/{lang}/heic-to-png). Çok ürün fotoğrafı mı var? [HEIC’i çevrimiçi mağazanız için toplu çevirin](/{lang}/batch-heic-converter). Biçime yeni misiniz? [HEIC JPG’ye nasıl çevrilir](/guides/how-to-convert-heic-to-jpg) ile başlayın.",
+    "batch": "Toplu mod klasörü halleder; tek fotoğraflar kendi sayfalarında daha hızlıdır: [paylaşmak için tek HEIC fotoğrafı JPG’ye çevirin](/{lang}/heic-to-jpg), [düzenlenebilir kayıpsız PNG koruyun](/{lang}/heic-to-png) veya [web sitesi için hafif WebP görseller hazırlayın](/{lang}/heic-to-webp). Belge mi lazım? [HEIC fotoğraflarını tek PDF yapın](/heic-to-pdf). HEIC hep sorun çıkarıyorsa: [iPhone’un HEIC fotoğraf çekmesini durdurma](/guides/how-to-stop-iphone-taking-heic-photos).",
+    "pdf": "PDF belgeler içindir; normal paylaşımda [HEIC fotoğraflarını JPG’ye çevirin](/{lang}/heic-to-jpg), klasörün tamamı için [HEIC’i toplu çevirip ZIP indirin](/{lang}/batch-heic-converter). Adım adım: [HEIC PDF’ye nasıl çevrilir](/guides/how-to-convert-heic-to-pdf).",
+    "guide": "Hazır mısınız? [iPhone HEIC fotoğraflarını yüklemeden JPG’ye çevirin](/{lang}/heic-to-jpg), [bir klasör HEIC fotoğrafı toplu çevirin](/{lang}/batch-heic-converter) veya [HEIC fotoğraflarını tek PDF belgesi yapın](/heic-to-pdf) — hepsi tarayıcınızda."
+  }
 }

@@ -59,6 +59,7 @@ export interface UiTranslations {
   cardPng: string;
   cardWebp: string;
   cardPdf: string;
+  useCases: Record<string, string>;
 }
 
 /** Extra converter-widget strings (translated for every language in i18n/widgetStrings.ts). */

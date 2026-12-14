@@ -41,5 +41,14 @@
   "cardJpg": "Convertitore JPG",
   "cardPng": "Convertitore PNG",
   "cardWebp": "Convertitore WebP",
-  "cardPdf": "Convertitore PDF"
+  "cardPdf": "Convertitore PDF",
+  "useCases": {
+    "home": "La maggior parte inizia [convertendo le foto HEIC dell’iPhone in JPG senza caricarle](/{lang}/heic-to-jpg) così si aprono su Windows e Android. Per continuare a modificare, [conserva ogni pixel con una copia PNG senza perdita](/{lang}/heic-to-png); per un blog o un negozio, [file WebP più piccoli si caricano più in fretta](/{lang}/heic-to-webp). Centinaia di foto dopo un viaggio? [Converti un’intera cartella di foto HEIC in una volta](/{lang}/batch-heic-converter) e scarica un solo ZIP.",
+    "jpg": "JPG è sicuro per condividere, ma non sempre giusto: [converti HEIC in PNG senza perdere qualità](/{lang}/heic-to-png) quando la foto va ancora modificata, oppure [crea immagini WebP più leggere per il tuo sito](/{lang}/heic-to-webp). Per tutte le foto di un viaggio, [converti HEIC in blocco per Windows](/{lang}/batch-heic-converter). Preoccupato per la qualità? Leggi [se convertire HEIC in JPG riduce la qualità](/guides/does-converting-heic-to-jpg-reduce-quality).",
+    "png": "Una copia senza perdita è grande; ogni giorno [trasforma le foto HEIC in JPG più piccoli](/{lang}/heic-to-jpg) accettati da ogni app e stampante. Pubblichi online? [WebP tiene leggere le immagini del sito](/{lang}/heic-to-webp). E con decine di file, [converti molte foto HEIC in blocco](/{lang}/batch-heic-converter). Le differenze sono in [HEIC o JPG: quale formato usare](/guides/heic-vs-jpg).",
+    "webp": "WebP è fatto per il web; per famiglia, e-mail e tipografia [converti HEIC in JPG per la massima compatibilità](/{lang}/heic-to-jpg). Se l’immagine va ancora ritoccata, [salva prima una copia di lavoro PNG senza perdita](/{lang}/heic-to-png). Molte foto prodotto? [Converti HEIC in blocco per il tuo negozio online](/{lang}/batch-heic-converter). Formato nuovo? Parti da [come convertire HEIC in JPG](/guides/how-to-convert-heic-to-jpg).",
+    "batch": "La modalità in blocco gestisce la cartella; le foto singole sono più rapide nelle loro pagine: [converti una foto HEIC in JPG per condividerla](/{lang}/heic-to-jpg), [conserva un PNG modificabile senza perdita](/{lang}/heic-to-png) o [prepara immagini WebP leggere per un sito](/{lang}/heic-to-webp). Ti serve un documento? [Trasforma foto HEIC in un unico PDF](/heic-to-pdf). Se HEIC dà sempre problemi: [come impedire all’iPhone di scattare foto HEIC](/guides/how-to-stop-iphone-taking-heic-photos).",
+    "pdf": "Il PDF è per i documenti; per condividere normalmente [converti le foto HEIC in JPG](/{lang}/heic-to-jpg), e per un’intera cartella [converti HEIC in blocco e scarica uno ZIP](/{lang}/batch-heic-converter). Passo passo: [come convertire HEIC in PDF](/guides/how-to-convert-heic-to-pdf).",
+    "guide": "Pronto? [Converti le foto HEIC dell’iPhone in JPG senza caricarle](/{lang}/heic-to-jpg), [converti in blocco un’intera cartella di foto HEIC](/{lang}/batch-heic-converter) o [trasforma foto HEIC in un unico documento PDF](/heic-to-pdf), tutto nel browser."
+  }
 }

@@ -41,5 +41,14 @@
   "cardJpg": "JPG 轉換器",
   "cardPng": "PNG 轉換器",
   "cardWebp": "WebP 轉換器",
-  "cardPdf": "PDF 轉換器"
+  "cardPdf": "PDF 轉換器",
+  "useCases": {
+    "home": "大多數人會先[把 iPhone 的 HEIC 照片轉成 JPG 且不上傳](/{lang}/heic-to-jpg)，這樣在 Windows 和 Android 上都能開啟。還要繼續修圖時，[用無損 PNG 保留每個像素](/{lang}/heic-to-png)；做部落格或網店則[用更小的 WebP 讓頁面載入更快](/{lang}/heic-to-webp)。旅行回來有幾百張照片？[一次批次轉換整個資料夾的 HEIC 照片](/{lang}/batch-heic-converter)，打包成一個 ZIP 下載。",
+    "jpg": "JPG 適合分享，但不總是最佳選擇：照片還要編輯時[把 HEIC 無損轉成 PNG](/{lang}/heic-to-png)，發到網站上則[做更輕的 WebP 圖片](/{lang}/heic-to-webp)。一整趟旅行的照片，[批次轉換成 Windows 能開啟的格式](/{lang}/batch-heic-converter)比一張張來快得多。擔心畫質？看看 [HEIC 轉 JPG 會不會降低畫質](/guides/does-converting-heic-to-jpg-reduce-quality)。",
+    "png": "無損副本體積大，日常分享不如[把 HEIC 照片轉成更小的 JPG](/{lang}/heic-to-jpg)，什麼應用程式和印表機都能接受。在線上發佈？ [WebP 讓網站圖片更輕](/{lang}/heic-to-webp)。檔案很多時[一次批次轉換多張 HEIC 照片](/{lang}/batch-heic-converter)。區別見 [HEIC 與 JPG 該選哪個](/guides/heic-vs-jpg)。",
+    "webp": "WebP 是為網頁而生的；發給家人、郵件和印刷店時[把 HEIC 轉成相容性最好的 JPG](/{lang}/heic-to-jpg)。圖片還要修，先[存一份無損 PNG 工作副本](/{lang}/heic-to-png)。很多商品圖要上架？[批次轉換網店用的 HEIC 圖片](/{lang}/batch-heic-converter)。不熟悉這個格式？先看[如何把 HEIC 轉成 JPG](/guides/how-to-convert-heic-to-jpg)。",
+    "batch": "批次模式處理整個資料夾；單張照片用專用頁面更快——[把一張 HEIC 照片轉成 JPG 分享](/{lang}/heic-to-jpg)、[保留可編輯的無損 PNG](/{lang}/heic-to-png)，或[為網站準備輕量 WebP 圖片](/{lang}/heic-to-webp)。需要的是文件而不是圖片？[把 HEIC 照片合併成一個 PDF](/heic-to-pdf)。HEIC 總是添麻煩？看看[如何讓 iPhone 不再拍 HEIC 照片](/guides/how-to-stop-iphone-taking-heic-photos)。",
+    "pdf": "PDF 適合文件；普通分享就[把 HEIC 照片轉成 JPG](/{lang}/heic-to-jpg)，整個資料夾則[批次轉換 HEIC 照片並下載 ZIP](/{lang}/batch-heic-converter)。詳細步驟：[如何把 HEIC 轉成 PDF](/guides/how-to-convert-heic-to-pdf)。",
+    "guide": "準備轉換了嗎？[把 iPhone HEIC 照片轉成 JPG 且不上傳](/{lang}/heic-to-jpg)、[批次轉換整個資料夾的 HEIC 照片](/{lang}/batch-heic-converter)，或[把 HEIC 照片合併成一個 PDF 文件](/heic-to-pdf)——都在瀏覽器裡完成。"
+  }
 }

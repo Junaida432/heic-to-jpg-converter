@@ -41,5 +41,14 @@
   "cardJpg": "Konverter JPG",
   "cardPng": "Konverter PNG",
   "cardWebp": "Konverter WebP",
-  "cardPdf": "Konverter PDF"
+  "cardPdf": "Konverter PDF",
+  "useCases": {
+    "home": "Kebanyakan orang mulai dengan [mengubah foto HEIC iPhone ke JPG tanpa mengunggahnya](/{lang}/heic-to-jpg) agar terbuka di Windows dan Android. Jika masih akan menyunting, [simpan setiap piksel dengan salinan PNG lossless](/{lang}/heic-to-png); untuk blog atau toko, [file WebP yang lebih kecil memuat lebih cepat](/{lang}/heic-to-webp). Pulang dengan ratusan foto? [Ubah satu folder penuh foto HEIC sekaligus](/{lang}/batch-heic-converter) dan unduh satu ZIP.",
+    "jpg": "JPG aman untuk berbagi, tetapi tidak selalu tepat: [ubah HEIC ke PNG tanpa kehilangan kualitas](/{lang}/heic-to-png) bila foto masih perlu disunting, atau [buat gambar WebP lebih ringan untuk situs Anda](/{lang}/heic-to-webp). Untuk semua foto liburan, [ubah HEIC secara batch untuk Windows](/{lang}/batch-heic-converter). Khawatir kualitas? Baca [apakah mengubah HEIC ke JPG menurunkan kualitas](/guides/does-converting-heic-to-jpg-reduce-quality).",
+    "png": "Salinan lossless itu besar; sehari-hari [ubah foto HEIC menjadi JPG lebih kecil](/{lang}/heic-to-jpg) yang diterima semua aplikasi dan printer. Menerbitkan online? [WebP menjaga gambar situs tetap ringan](/{lang}/heic-to-webp). Dan bila file puluhan, [ubah banyak foto HEIC secara batch](/{lang}/batch-heic-converter). Perbedaannya ada di [HEIC atau JPG: format mana yang dipakai](/guides/heic-vs-jpg).",
+    "webp": "WebP dibuat untuk web; untuk keluarga, email, dan percetakan [ubah HEIC ke JPG dengan kompatibilitas maksimum](/{lang}/heic-to-jpg). Jika gambar masih perlu retouch, [simpan dulu salinan kerja PNG lossless](/{lang}/heic-to-png). Banyak foto produk? [Ubah HEIC secara batch untuk toko online Anda](/{lang}/batch-heic-converter). Baru dengan format ini? Mulai dari [cara mengubah HEIC ke JPG](/guides/how-to-convert-heic-to-jpg).",
+    "batch": "Mode batch menangani folder; foto satuan lebih cepat di halamannya: [ubah satu foto HEIC ke JPG untuk dibagikan](/{lang}/heic-to-jpg), [simpan PNG lossless yang bisa disunting](/{lang}/heic-to-png), atau [siapkan gambar WebP ringan untuk situs](/{lang}/heic-to-webp). Butuh dokumen? [Jadikan foto HEIC satu PDF](/heic-to-pdf). Jika HEIC selalu merepotkan: [cara menghentikan iPhone mengambil foto HEIC](/guides/how-to-stop-iphone-taking-heic-photos).",
+    "pdf": "PDF untuk dokumen; untuk berbagi biasa [ubah foto HEIC ke JPG](/{lang}/heic-to-jpg), dan untuk satu folder penuh [ubah HEIC secara batch lalu unduh ZIP](/{lang}/batch-heic-converter). Langkah demi langkah: [cara mengubah HEIC ke PDF](/guides/how-to-convert-heic-to-pdf).",
+    "guide": "Siap? [Ubah foto HEIC iPhone ke JPG tanpa mengunggahnya](/{lang}/heic-to-jpg), [ubah satu folder foto HEIC secara batch](/{lang}/batch-heic-converter), atau [jadikan foto HEIC satu dokumen PDF](/heic-to-pdf) — semua di browser Anda."
+  }
 }

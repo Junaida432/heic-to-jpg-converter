@@ -41,5 +41,14 @@
   "cardJpg": "Převodník do JPG",
   "cardPng": "Převodník do PNG",
   "cardWebp": "Převodník do WebP",
-  "cardPdf": "Převodník do PDF"
+  "cardPdf": "Převodník do PDF",
+  "useCases": {
+    "home": "Většina lidí začíná [převodem fotek HEIC z iPhonu na JPG bez nahrávání](/{lang}/heic-to-jpg), aby se otevřely ve Windows a Androidu. Pokud budete dál upravovat, [zachovejte každý pixel v bezeztrátové kopii PNG](/{lang}/heic-to-png); pro blog nebo obchod [menší soubory WebP načítají rychleji](/{lang}/heic-to-webp). Stovky fotek po cestě? [Převeďte celou složku fotek HEIC najednou](/{lang}/batch-heic-converter) a stáhněte jeden ZIP.",
+    "jpg": "JPG je bezpečný pro sdílení, ale ne vždy správný: [převeďte HEIC na PNG bez ztráty kvality](/{lang}/heic-to-png), když fotka ještě potřebuje úpravy, nebo [vytvořte lehčí obrázky WebP pro svůj web](/{lang}/heic-to-webp). Pro všechny fotky z dovolené [převeďte HEIC hromadně pro Windows](/{lang}/batch-heic-converter). Bojíte se o kvalitu? Přečtěte si, [zda převod HEIC na JPG snižuje kvalitu](/guides/does-converting-heic-to-jpg-reduce-quality).",
+    "png": "Bezeztrátová kopie je velká; v běžném životě [dělejte z fotek HEIC menší JPG](/{lang}/heic-to-jpg), které přijme každá aplikace i tiskárna. Publikujete online? [WebP drží obrázky webu lehké](/{lang}/heic-to-webp). A když jsou souborů desítky, [převeďte mnoho fotek HEIC hromadně](/{lang}/batch-heic-converter). Rozdíly jsou v [HEIC, nebo JPG: který formát použít](/guides/heic-vs-jpg).",
+    "webp": "WebP je dělaný pro web; pro rodinu, e-mail a tiskárnu [převeďte HEIC na JPG s maximální kompatibilitou](/{lang}/heic-to-jpg). Pokud obrázek ještě potřebuje retuš, [nejdřív uložte bezeztrátovou pracovní kopii PNG](/{lang}/heic-to-png). Hodně fotek produktů? [Převeďte HEIC hromadně pro svůj e-shop](/{lang}/batch-heic-converter). Formát je nový? Začněte [jak převést HEIC na JPG](/guides/how-to-convert-heic-to-jpg).",
+    "batch": "Hromadný režim zvládne složku; jednotlivé fotky jsou rychlejší na svých stránkách: [převeďte jednu fotku HEIC na JPG ke sdílení](/{lang}/heic-to-jpg), [zachovejte upravitelný bezeztrátový PNG](/{lang}/heic-to-png) nebo [připravte lehké obrázky WebP pro web](/{lang}/heic-to-webp). Potřebujete dokument? [Udělejte z fotek HEIC jeden PDF](/heic-to-pdf). Pokud HEIC pořád překáží: [jak zabránit iPhonu fotit HEIC](/guides/how-to-stop-iphone-taking-heic-photos).",
+    "pdf": "PDF je pro dokumenty; k běžnému sdílení [převeďte fotky HEIC na JPG](/{lang}/heic-to-jpg) a pro celou složku [převeďte HEIC hromadně a stáhněte ZIP](/{lang}/batch-heic-converter). Krok za krokem: [jak převést HEIC na PDF](/guides/how-to-convert-heic-to-pdf).",
+    "guide": "Připraveni? [Převeďte fotky HEIC z iPhonu na JPG bez nahrávání](/{lang}/heic-to-jpg), [převeďte hromadně celou složku fotek HEIC](/{lang}/batch-heic-converter) nebo [udělejte z fotek HEIC jeden dokument PDF](/heic-to-pdf) — vše v prohlížeči."
+  }
 }

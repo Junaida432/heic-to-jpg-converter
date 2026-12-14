@@ -41,5 +41,14 @@
   "cardJpg": "JPG-átalakító",
   "cardPng": "PNG-átalakító",
   "cardWebp": "WebP-átalakító",
-  "cardPdf": "PDF-átalakító"
+  "cardPdf": "PDF-átalakító",
+  "useCases": {
+    "home": "A legtöbben [az iPhone HEIC-fotóinak feltöltés nélküli JPG-re alakításával](/{lang}/heic-to-jpg) kezdik, hogy megnyíljanak Windowson és Androidon. Ha tovább szerkeszt, [őrizzen meg minden pixelt veszteségmentes PNG-másolatban](/{lang}/heic-to-png); bloghoz vagy bolthoz [a kisebb WebP-fájlok gyorsabban töltődnek](/{lang}/heic-to-webp). Száz fotó az utazás után? [Alakítson át egy egész mappa HEIC-fotót egyszerre](/{lang}/batch-heic-converter), és töltsön le egy ZIP-et.",
+    "jpg": "A JPG biztonságos megosztáshoz, de nem mindig helyes: [alakítsa a HEIC-et minőségvesztés nélkül PNG-re](/{lang}/heic-to-png), ha a fotó még szerkesztést igényel, vagy [készítsen könnyebb WebP-képeket weboldalához](/{lang}/heic-to-webp). Az összes nyaralási fotóhoz [alakítsa a HEIC-et tömegesen Windowsra](/{lang}/batch-heic-converter). Aggódik a minőségért? Olvassa el, [csökkenti-e a HEIC JPG-re alakítása a minőséget](/guides/does-converting-heic-to-jpg-reduce-quality).",
+    "png": "A veszteségmentes másolat nagy; hétköznap [készítsen HEIC-fotókból kisebb JPG-ket](/{lang}/heic-to-jpg), amelyeket minden alkalmazás és nyomtató elfogad. Online publikál? [A WebP könnyen tartja a weboldal képeit](/{lang}/heic-to-webp). És ha tucatnyi fájl van, [alakítson át sok HEIC-fotót tömegesen](/{lang}/batch-heic-converter). A különbségek itt: [HEIC vagy JPG: melyik formátumot használja](/guides/heic-vs-jpg).",
+    "webp": "A WebP a webre készült; családnak, e-mailhez és nyomdához [alakítsa a HEIC-et maximális kompatibilitású JPG-re](/{lang}/heic-to-jpg). Ha a kép még retust igényel, [először mentse el a veszteségmentes PNG-munkamásolatot](/{lang}/heic-to-png). Sok termékfotó? [Alakítsa a HEIC-et tömegesen webáruházához](/{lang}/batch-heic-converter). Új a formátum? Kezdje ezzel: [hogyan alakítsa a HEIC-et JPG-re](/guides/how-to-convert-heic-to-jpg).",
+    "batch": "A tömeges mód kezeli a mappát; az egyes fotók gyorsabbak saját oldalaikon: [alakítson át egy HEIC-fotót JPG-re megosztáshoz](/{lang}/heic-to-jpg), [őrizzen meg szerkeszthető veszteségmentes PNG-t](/{lang}/heic-to-png), vagy [készítsen könnyű WebP-képeket weboldalhoz](/{lang}/heic-to-webp). Dokumentum kell? [Készítsen HEIC-fotókból egyetlen PDF-et](/heic-to-pdf). Ha a HEIC mindig útban van: [hogyan ne készítsen az iPhone HEIC-fotókat](/guides/how-to-stop-iphone-taking-heic-photos).",
+    "pdf": "A PDF dokumentumokra való; normál megosztáshoz [alakítsa a HEIC-fotókat JPG-re](/{lang}/heic-to-jpg), egész mappához [alakítsa a HEIC-et tömegesen és töltsön le ZIP-et](/{lang}/batch-heic-converter). Lépésről lépésre: [hogyan alakítsa a HEIC-et PDF-re](/guides/how-to-convert-heic-to-pdf).",
+    "guide": "Kész? [Alakítsa az iPhone HEIC-fotóit feltöltés nélkül JPG-re](/{lang}/heic-to-jpg), [alakítson át tömegesen egy egész mappa HEIC-fotót](/{lang}/batch-heic-converter), vagy [készítsen HEIC-fotókból egyetlen PDF-dokumentumot](/heic-to-pdf) — mindezt a böngészőben."
+  }
 }

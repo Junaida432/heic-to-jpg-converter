@@ -41,5 +41,14 @@
   "cardJpg": "JPG 変換",
   "cardPng": "PNG 変換",
   "cardWebp": "WebP 変換",
-  "cardPdf": "PDF 変換"
+  "cardPdf": "PDF 変換",
+  "useCases": {
+    "home": "多くの人はまず[iPhone の HEIC 写真をアップロードせずに JPG に変換](/{lang}/heic-to-jpg)して、Windows や Android で開けるようにします。編集を続けるなら[可逆 PNG で全ピクセルを保持](/{lang}/heic-to-png)、ブログやショップなら[軽い WebP でページ表示を速く](/{lang}/heic-to-webp)できます。旅行帰りに数百枚ある場合は[HEIC 写真のフォルダを丸ごと一括変換](/{lang}/batch-heic-converter)して ZIP 1 つで受け取れます。",
+    "jpg": "JPG は共有に安全ですが常に最適とは限りません。編集が残っている写真は[画質を落とさず HEIC を PNG に変換](/{lang}/heic-to-png)、ウェブサイト用には[軽量な WebP 画像を作成](/{lang}/heic-to-webp)しましょう。旅行の写真全部なら[Windows 向けに HEIC を一括変換](/{lang}/batch-heic-converter)するほうが速いです。画質が気になる方は [HEIC を JPG に変換すると画質は落ちるか](/guides/does-converting-heic-to-jpg-reduce-quality) をどうぞ。",
+    "png": "可逆コピーは大きいので、日常の共有には[HEIC 写真を小さな JPG に変換](/{lang}/heic-to-jpg)すると、どのアプリやプリンターでも開けます。オンライン公開なら [WebP でサイト画像を軽く](/{lang}/heic-to-webp)。ファイルが何十枚もあるときは[HEIC 写真をまとめて一括変換](/{lang}/batch-heic-converter)。違いは [HEIC と JPG どちらを使うべきか](/guides/heic-vs-jpg) にまとめています。",
+    "webp": "WebP はウェブ向けです。家族への送信、メール、印刷店には[互換性最大の JPG に HEIC を変換](/{lang}/heic-to-jpg)しましょう。まだ修正が必要なら先に[可逆 PNG の作業コピーを保存](/{lang}/heic-to-png)。商品写真が多い場合は[ネットショップ向けに HEIC を一括変換](/{lang}/batch-heic-converter)。形式に慣れていない方は [HEIC を JPG に変換する方法](/guides/how-to-convert-heic-to-jpg) から。",
+    "batch": "一括モードはフォルダ担当、単体写真は専用ページが速いです——[共有用に HEIC 写真 1 枚を JPG に変換](/{lang}/heic-to-jpg)、[編集できる可逆 PNG を保持](/{lang}/heic-to-png)、[ウェブサイト向け軽量 WebP を用意](/{lang}/heic-to-webp)。書類が必要なら [HEIC 写真を 1 つの PDF にまとめる](/heic-to-pdf)。HEIC がいつも邪魔なら [iPhone で HEIC 写真を撮らない設定](/guides/how-to-stop-iphone-taking-heic-photos) を。",
+    "pdf": "PDF は書類用です。通常の共有は [HEIC 写真を JPG に変換](/{lang}/heic-to-jpg)、フォルダ丸ごとは [HEIC を一括変換して ZIP をダウンロード](/{lang}/batch-heic-converter)。手順は [HEIC を PDF に変換する方法](/guides/how-to-convert-heic-to-pdf) にあります。",
+    "guide": "変換の準備はできましたか？ [iPhone の HEIC 写真をアップロードせず JPG に変換](/{lang}/heic-to-jpg)、[HEIC 写真のフォルダを丸ごと一括変換](/{lang}/batch-heic-converter)、[HEIC 写真を 1 つの PDF 書類にまとめる](/heic-to-pdf)——すべてブラウザ内で完結します。"
+  }
 }

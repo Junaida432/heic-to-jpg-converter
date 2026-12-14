@@ -41,5 +41,14 @@
   "cardJpg": "JPG-konverter",
   "cardPng": "PNG-konverter",
   "cardWebp": "WebP-konverter",
-  "cardPdf": "PDF-konverter"
+  "cardPdf": "PDF-konverter",
+  "useCases": {
+    "home": "De fleste begynner med å [konvertere iPhone-HEIC-bilder til JPG uten opplasting](/{lang}/heic-to-jpg) så de åpnes i Windows og Android. Skal du redigere videre, [behold hver piksel i en tapsfri PNG-kopi](/{lang}/heic-to-png); til blogg eller butikk [laster mindre WebP-filer raskere](/{lang}/heic-to-webp). Hundrevis av bilder etter reisen? [Konverter en hel mappe HEIC-bilder på én gang](/{lang}/batch-heic-converter) og last ned én ZIP.",
+    "jpg": "JPG er trygt å dele, men ikke alltid riktig: [konverter HEIC til PNG uten kvalitetstap](/{lang}/heic-to-png) når bildet fortsatt skal redigeres, eller [lag lettere WebP-bilder til nettstedet ditt](/{lang}/heic-to-webp). Til alle feriebildene [konverter HEIC i batch for Windows](/{lang}/batch-heic-converter). Bekymret for kvaliteten? Les [om HEIC til JPG senker kvaliteten](/guides/does-converting-heic-to-jpg-reduce-quality).",
+    "png": "En tapsfri kopi er stor; til hverdags [gjør HEIC-bilder til mindre JPG](/{lang}/heic-to-jpg) som enhver app og skriver godtar. Publiserer du på nett? [WebP holder nettstedbilder lette](/{lang}/heic-to-webp). Og med dusinvis av filer [konverter mange HEIC-bilder i batch](/{lang}/batch-heic-converter). Forskjellene står i [HEIC eller JPG: hvilket format bør du bruke](/guides/heic-vs-jpg).",
+    "webp": "WebP er laget for nettet; til familie, e-post og trykkeri [konverter HEIC til JPG med maksimal kompatibilitet](/{lang}/heic-to-jpg). Trenger bildet fortsatt retusj, [lagre først en tapsfri PNG-arbeidskopi](/{lang}/heic-to-png). Mange produktbilder? [Konverter HEIC i batch for nettbutikken din](/{lang}/batch-heic-converter). Ny med formatet? Start med [slik konverterer du HEIC til JPG](/guides/how-to-convert-heic-to-jpg).",
+    "batch": "Batchmodus tar mappen; enkeltbilder går raskere på sine sider: [konverter ett HEIC-bilde til JPG for deling](/{lang}/heic-to-jpg), [behold en redigerbar tapsfri PNG](/{lang}/heic-to-png) eller [forbered lette WebP-bilder til et nettsted](/{lang}/heic-to-webp). Trenger du et dokument? [Gjør HEIC-bilder til én PDF](/heic-to-pdf). Hvis HEIC alltid er i veien: [få iPhone til å slutte å ta HEIC-bilder](/guides/how-to-stop-iphone-taking-heic-photos).",
+    "pdf": "PDF er til dokumenter; til vanlig deling [konverter HEIC-bilder til JPG](/{lang}/heic-to-jpg), og til en hel mappe [konverter HEIC i batch og last ned ZIP](/{lang}/batch-heic-converter). Steg for steg: [slik konverterer du HEIC til PDF](/guides/how-to-convert-heic-to-pdf).",
+    "guide": "Klar? [Konverter iPhone-HEIC-bilder til JPG uten opplasting](/{lang}/heic-to-jpg), [konverter en hel mappe HEIC-bilder i batch](/{lang}/batch-heic-converter) eller [gjør HEIC-bilder til ett PDF-dokument](/heic-to-pdf) — alt i nettleseren."
+  }
 }
