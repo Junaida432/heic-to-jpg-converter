@@ -1,7 +1,7 @@
 {
-  "navJpg": "HEIC to JPG",
-  "navPng": "HEIC to PNG",
-  "navWebp": "HEIC to WebP",
+  "navJpg": "JPG",
+  "navPng": "PNG",
+  "navWebp": "WebP",
   "navBatch": "Batch Mode",
   "privateBadge": "פרטי (ללא העלאה)",
   "dropzoneTitle": "גררו לכאן תמונות HEIC או HEIF",

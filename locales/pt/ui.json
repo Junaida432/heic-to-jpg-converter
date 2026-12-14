@@ -1,7 +1,7 @@
 {
-  "navJpg": "HEIC para JPG",
-  "navPng": "HEIC para PNG",
-  "navWebp": "HEIC para WebP",
+  "navJpg": "JPG",
+  "navPng": "PNG",
+  "navWebp": "WebP",
   "navBatch": "Modo em Lote",
   "privateBadge": "Privado (Sem Uploads)",
   "dropzoneTitle": "Arraste suas fotos HEIC ou HEIF aqui",

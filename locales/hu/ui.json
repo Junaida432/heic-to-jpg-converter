@@ -1,7 +1,7 @@
 {
-  "navJpg": "HEIC to JPG",
-  "navPng": "HEIC to PNG",
-  "navWebp": "HEIC to WebP",
+  "navJpg": "JPG",
+  "navPng": "PNG",
+  "navWebp": "WebP",
   "navBatch": "Batch Mode",
   "privateBadge": "Privát (nincs feltöltés)",
   "dropzoneTitle": "Húzza ide a HEIC vagy HEIF fényképeit",

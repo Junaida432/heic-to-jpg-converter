@@ -19,7 +19,7 @@ export const Header: React.FC<HeaderProps> = ({ currentLang, currentRouteKey }) 
     { key: '/heic-to-jpg', label: ui.navJpg },
     { key: '/heic-to-png', label: ui.navPng },
     { key: '/heic-to-webp', label: ui.navWebp },
-    ...(currentLang === 'en' ? [{ key: '/heic-to-pdf', label: 'HEIC to PDF' }] : []),
+    ...(currentLang === 'en' ? [{ key: '/heic-to-pdf', label: 'PDF' }] : []),
     { key: '/batch-heic-converter', label: ui.navBatch },
     ...(currentLang === 'en' ? [{ key: '/guides', label: 'Guides' }] : [])
   ];

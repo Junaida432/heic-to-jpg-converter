@@ -1,7 +1,7 @@
 {
-  "navJpg": "HEIC zu JPG",
-  "navPng": "HEIC zu PNG",
-  "navWebp": "HEIC zu WebP",
+  "navJpg": "JPG",
+  "navPng": "PNG",
+  "navWebp": "WebP",
   "navBatch": "Stapelverarbeitung",
   "privateBadge": "Privat (Kein Server-Upload)",
   "dropzoneTitle": "HEIC- oder HEIF-Fotos hierher ziehen",

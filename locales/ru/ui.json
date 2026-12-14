@@ -1,7 +1,7 @@
 {
-  "navJpg": "HEIC в JPG",
-  "navPng": "HEIC в PNG",
-  "navWebp": "HEIC в WebP",
+  "navJpg": "JPG",
+  "navPng": "PNG",
+  "navWebp": "WebP",
   "navBatch": "Пакетный режим",
   "privateBadge": "Конфиденциально (Без загрузки)",
   "dropzoneTitle": "Перетащите фото HEIC или HEIF сюда",

@@ -1,7 +1,7 @@
 {
-  "navJpg": "تحويل HEIC إلى JPG",
-  "navPng": "تحويل HEIC إلى PNG",
-  "navWebp": "تحويل HEIC إلى WebP",
+  "navJpg": "JPG",
+  "navPng": "PNG",
+  "navWebp": "WebP",
   "navBatch": "التحويل الجماعي",
   "privateBadge": "خصوصية (بدون رفع إلى خوادم)",
   "dropzoneTitle": "اسحب وأفلت صور HEIC أو HEIF هنا",
