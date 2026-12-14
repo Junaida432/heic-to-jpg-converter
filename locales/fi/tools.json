@@ -95,7 +95,7 @@
         },
         {
           "t": "p",
-          "text": "Tarvitsetko kevyempiä kuvia verkkosivuille? Kokeile [HEIC WebP:ksi](/fi/heic-to-webp) -muunninta. Kaikki muodot löytyvät [etusivulta](/fi). Tarjolla on myös [{\"t\": \"p\", \"text\": \"Määrärajaa ei ole asetettu, mutta kuvat muunnetaan yksi kerrallaan jonossa, koska HEIC:n purkaminen vie paljon muistia. Tietokone kestää suuria eriä; puhelimella 20–50 kuvaa kerrallaan on järkevä koko. Jos välilehti latautuu uudelleen, jaa erä pienemmäksi tai aseta enimmäiskoko.\"}, {\"t\": \"p\", \"text\": \"Erän voi ladata yhtenä ZIP-tiedostona, ja PDF-muodossa kuvat voi yhdistää yhdeksi asiakirjaksi. Koko kansiolle on oma [erämuunnin](/fi/batch-heic-converter)."
+          "text": "Tarvitsetko kevyempiä kuvia verkkosivuille? Kokeile [HEIC WebP:ksi](/fi/heic-to-webp) -muunninta. Kaikki muodot löytyvät [etusivulta](/fi). Tarjolla on myös [erämuunnin](/fi/batch-heic-converter)."
         }
       ]
     }
@@ -196,7 +196,7 @@
         },
         {
           "t": "p",
-          "text": "Jos PNG:stä tuli liian iso jaettavaksi, [JPG-muunnin](/fi/heic-to-jpg) tekee kevyemmän version. Muut muodot ovat [etusivulla](/fi). Tarjolla on myös [HEIC WebP:ksi](/fi/heic-to-webp) ja [{\"t\": \"p\", \"text\": \"Määrärajaa ei ole asetettu, mutta kuvat muunnetaan yksi kerrallaan jonossa, koska HEIC:n purkaminen vie paljon muistia. Tietokone kestää suuria eriä; puhelimella 20–50 kuvaa kerrallaan on järkevä koko. Jos välilehti latautuu uudelleen, jaa erä pienemmäksi tai aseta enimmäiskoko.\"}, {\"t\": \"p\", \"text\": \"Erän voi ladata yhtenä ZIP-tiedostona, ja PDF-muodossa kuvat voi yhdistää yhdeksi asiakirjaksi. Koko kansiolle on oma [erämuunnin](/fi/batch-heic-converter)."
+          "text": "Jos PNG:stä tuli liian iso jaettavaksi, [JPG-muunnin](/fi/heic-to-jpg) tekee kevyemmän version. Muut muodot ovat [etusivulla](/fi). Tarjolla on myös [HEIC WebP:ksi](/fi/heic-to-webp) ja [erämuunnin](/fi/batch-heic-converter)."
         }
       ]
     }
@@ -297,7 +297,7 @@
         },
         {
           "t": "p",
-          "text": "Kaikki muunnosmuodot ja erätyökalu löytyvät [etusivulta](/fi). Tarjolla on myös [{\"t\": \"p\", \"text\": \"Määrärajaa ei ole asetettu, mutta kuvat muunnetaan yksi kerrallaan jonossa, koska HEIC:n purkaminen vie paljon muistia. Tietokone kestää suuria eriä; puhelimella 20–50 kuvaa kerrallaan on järkevä koko. Jos välilehti latautuu uudelleen, jaa erä pienemmäksi tai aseta enimmäiskoko.\"}, {\"t\": \"p\", \"text\": \"Erän voi ladata yhtenä ZIP-tiedostona, ja PDF-muodossa kuvat voi yhdistää yhdeksi asiakirjaksi. Koko kansiolle on oma [erämuunnin](/fi/batch-heic-converter)."
+          "text": "Kaikki muunnosmuodot ja erätyökalu löytyvät [etusivulta](/fi). Tarjolla on myös [erämuunnin](/fi/batch-heic-converter)."
         }
       ]
     }
