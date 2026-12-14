@@ -35,5 +35,11 @@
     "bestFor": "最佳适用场景"
   },
   "footerDesc": "极速、安全的在线照片转换工具。在本地设备上将 iPhone HEIC/HEIF 图片转换为 JPG、PNG 和 WebP，零文件上传。",
-  "footerRights": "保留所有权利。100% 浏览器本地安全图片转换器。"
+  "footerRights": "保留所有权利。100% 浏览器本地安全图片转换器。",
+  "relatedTools": "其他转换工具",
+  "relatedGuides": "相关指南",
+  "cardJpg": "JPG 转换器",
+  "cardPng": "PNG 转换器",
+  "cardWebp": "WebP 转换器",
+  "cardPdf": "PDF 转换器"
 }

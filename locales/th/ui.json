@@ -35,5 +35,11 @@
     "bestFor": "เหมาะสำหรับ"
   },
   "footerDesc": "ตัวแปลง HEIC ฟรีที่ทำงานในเบราว์เซอร์ของคุณ แปลงรูป HEIC จาก iPhone เป็น JPG, PNG, WebP หรือ PDF โดยไม่ต้องอัปโหลด",
-  "footerRights": "สงวนลิขสิทธิ์"
+  "footerRights": "สงวนลิขสิทธิ์",
+  "relatedTools": "เครื่องมือแปลงอื่น ๆ",
+  "relatedGuides": "คู่มือที่เกี่ยวข้อง",
+  "cardJpg": "ตัวแปลง JPG",
+  "cardPng": "ตัวแปลง PNG",
+  "cardWebp": "ตัวแปลง WebP",
+  "cardPdf": "ตัวแปลง PDF"
 }

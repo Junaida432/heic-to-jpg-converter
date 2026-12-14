@@ -35,5 +35,11 @@
     "bestFor": "أفضل استخدام"
   },
   "footerDesc": "محول صور سريع وآمن للغاية. قم بتحويل صور iPhone HEIC/HEIF إلى JPG و PNG و WebP مباشرة على جهازك دون رفع أي ملف إلى أي خادم.",
-  "footerRights": "جميع الحقوق محفوظة. محول صور محلي خاص 100% داخل المتصفح."
+  "footerRights": "جميع الحقوق محفوظة. محول صور محلي خاص 100% داخل المتصفح.",
+  "relatedTools": "أدوات تحويل أخرى",
+  "relatedGuides": "أدلة ذات صلة",
+  "cardJpg": "محول JPG",
+  "cardPng": "محول PNG",
+  "cardWebp": "محول WebP",
+  "cardPdf": "محول PDF"
 }

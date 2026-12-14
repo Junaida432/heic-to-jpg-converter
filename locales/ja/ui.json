@@ -35,5 +35,11 @@
     "bestFor": "おすすめの用途"
   },
   "footerDesc": "ブラウザ上で動作する無料の HEIC 変換ツール。iPhone の HEIC 写真をアップロードせずに JPG・PNG・WebP・PDF に変換できます。",
-  "footerRights": "All rights reserved."
+  "footerRights": "All rights reserved.",
+  "relatedTools": "他の変換ツール",
+  "relatedGuides": "関連ガイド",
+  "cardJpg": "JPG 変換",
+  "cardPng": "PNG 変換",
+  "cardWebp": "WebP 変換",
+  "cardPdf": "PDF 変換"
 }

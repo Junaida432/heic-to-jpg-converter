@@ -95,7 +95,7 @@
         },
         {
           "t": "p",
-          "text": "Könnyebb képekre van szüksége weboldalhoz? Próbálja ki a [HEIC WebP-re](/hu/heic-to-webp) átalakítót. Minden formátum megtalálható a [főoldalon](/hu)."
+          "text": "Könnyebb képekre van szüksége weboldalhoz? Próbálja ki a [HEIC WebP-re](/hu/heic-to-webp) átalakítót. Minden formátum megtalálható a [főoldalon](/hu). Elérhető még: [{\"t\": \"p\", \"text\": \"Darabszámkorlát nincs beállítva, de a fényképek egymás után, sorban alakulnak át, mert a HEIC dekódolása sok memóriát fogyaszt. A számítógép nagy tételeket is elbír; telefonon egyszerre 20–50 fénykép ésszerű méret. Ha a fül újratöltődik, ossza fel a tételt, vagy állítson be maximális méretet.\"}, {\"t\": \"p\", \"text\": \"Egy tételt egyetlen ZIP-ként is letölthet, PDF formátumban pedig a képeket egyetlen dokumentummá egyesítheti. Egy egész mappához ott a [tömeges átalakító](/hu/batch-heic-converter)."
         }
       ]
     }
@@ -196,7 +196,7 @@
         },
         {
           "t": "p",
-          "text": "Ha a PNG túl nagy lett a megosztáshoz, a [JPG-átalakító](/hu/heic-to-jpg) könnyebb változatot készít. További formátumok a [főoldalon](/hu) találhatók."
+          "text": "Ha a PNG túl nagy lett a megosztáshoz, a [JPG-átalakító](/hu/heic-to-jpg) könnyebb változatot készít. További formátumok a [főoldalon](/hu) találhatók. Elérhető még: [HEIC WebP-re](/hu/heic-to-webp) és [{\"t\": \"p\", \"text\": \"Darabszámkorlát nincs beállítva, de a fényképek egymás után, sorban alakulnak át, mert a HEIC dekódolása sok memóriát fogyaszt. A számítógép nagy tételeket is elbír; telefonon egyszerre 20–50 fénykép ésszerű méret. Ha a fül újratöltődik, ossza fel a tételt, vagy állítson be maximális méretet.\"}, {\"t\": \"p\", \"text\": \"Egy tételt egyetlen ZIP-ként is letölthet, PDF formátumban pedig a képeket egyetlen dokumentummá egyesítheti. Egy egész mappához ott a [tömeges átalakító](/hu/batch-heic-converter)."
         }
       ]
     }
@@ -297,7 +297,7 @@
         },
         {
           "t": "p",
-          "text": "Minden átalakítási formátum és a tömeges eszköz is a [főoldalon](/hu) található."
+          "text": "Minden átalakítási formátum és a tömeges eszköz is a [főoldalon](/hu) található. Elérhető még: [{\"t\": \"p\", \"text\": \"Darabszámkorlát nincs beállítva, de a fényképek egymás után, sorban alakulnak át, mert a HEIC dekódolása sok memóriát fogyaszt. A számítógép nagy tételeket is elbír; telefonon egyszerre 20–50 fénykép ésszerű méret. Ha a fül újratöltődik, ossza fel a tételt, vagy állítson be maximális méretet.\"}, {\"t\": \"p\", \"text\": \"Egy tételt egyetlen ZIP-ként is letölthet, PDF formátumban pedig a képeket egyetlen dokumentummá egyesítheti. Egy egész mappához ott a [tömeges átalakító](/hu/batch-heic-converter)."
         }
       ]
     }
@@ -403,7 +403,7 @@
         },
         {
           "t": "p",
-          "text": "Egyedi fényképekhez a [JPG-](/hu/heic-to-jpg) és a [PNG-átalakító](/hu/heic-to-png) is megfelel. Minden eszköz a [főoldalon](/hu) található."
+          "text": "Egyedi fényképekhez a [JPG-](/hu/heic-to-jpg) és a [PNG-átalakító](/hu/heic-to-png) is megfelel. Minden eszköz a [főoldalon](/hu) található. Elérhető még: [HEIC WebP-re](/hu/heic-to-webp)."
         }
       ]
     }

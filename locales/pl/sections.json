@@ -35,10 +35,10 @@
       {
         "t": "ul",
         "items": [
-          "**JPG**: najlepsza zgodność, idealny do udostępniania, e-maili, mediów społecznościowych i druku.",
-          "**PNG**: bezstratny, przydatny, gdy będziesz dalej edytować, ale często znacznie większy niż JPG.",
-          "**WebP**: mniejsze pliki na strony i blogi; niektóre przeglądarki, np. Safari, mogą nie umieć go zapisać.",
-          "**PDF**: do wysyłania lub drukowania zdjęć jako dokumentu; kilka zdjęć można połączyć w jednym pliku PDF."
+          "[JPG](/pl/heic-to-jpg): najlepsza zgodność, idealny do udostępniania, e-maili, mediów społecznościowych i druku.",
+          "[PNG](/pl/heic-to-png): bezstratny, przydatny, gdy będziesz dalej edytować, ale często znacznie większy niż JPG.",
+          "[WebP](/pl/heic-to-webp): mniejsze pliki na strony i blogi; niektóre przeglądarki, np. Safari, mogą nie umieć go zapisać.",
+          "[PDF](/heic-to-pdf): do wysyłania lub drukowania zdjęć jako dokumentu; kilka zdjęć można połączyć w jednym pliku PDF."
         ]
       }
     ]

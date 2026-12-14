@@ -35,5 +35,11 @@
     "bestFor": "Usage recommandé"
   },
   "footerDesc": "Convertisseur de photos en ligne rapide et confidentiel. Convertissez les photos iPhone HEIC/HEIF en JPG, PNG et WebP directement sur votre appareil.",
-  "footerRights": "Tous droits réservés. Convertisseur d’images 100% privé dans le navigateur."
+  "footerRights": "Tous droits réservés. Convertisseur d’images 100% privé dans le navigateur.",
+  "relatedTools": "Autres convertisseurs",
+  "relatedGuides": "Guides associés",
+  "cardJpg": "Convertisseur JPG",
+  "cardPng": "Convertisseur PNG",
+  "cardWebp": "Convertisseur WebP",
+  "cardPdf": "Convertisseur PDF"
 }

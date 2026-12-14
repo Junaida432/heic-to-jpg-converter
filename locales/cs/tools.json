@@ -95,7 +95,7 @@
         },
         {
           "t": "p",
-          "text": "Potřebujete lehčí fotky na web? Vyzkoušejte převodník [HEIC na WebP](/cs/heic-to-webp). Všechny formáty najdete na [úvodní stránce](/cs)."
+          "text": "Potřebujete lehčí fotky na web? Vyzkoušejte převodník [HEIC na WebP](/cs/heic-to-webp). Všechny formáty najdete na [úvodní stránce](/cs). K dispozici je také [{\"t\": \"p\", \"text\": \"Limit počtu není nastavený, ale fotky se převádějí jedna po druhé ve frontě, protože dekódování HEIC spotřebuje hodně paměti. Počítač zvládne velké dávky; v telefonu je rozumnou velikostí 20–50 fotek najednou. Pokud se karta znovu načte, dávku rozdělte, nebo nastavte maximální velikost.\"}, {\"t\": \"p\", \"text\": \"Dávku lze stáhnout jako jeden ZIP a ve formátu PDF fotky spojit do jednoho dokumentu. Na celou složku je tu [hromadný převodník](/cs/batch-heic-converter)."
         }
       ]
     }
@@ -196,7 +196,7 @@
         },
         {
           "t": "p",
-          "text": "Pokud PNG vyšlo na sdílení příliš velké, převodník [na JPG](/cs/heic-to-jpg) vytvoří lehčí verzi. Další formáty jsou na [úvodní stránce](/cs)."
+          "text": "Pokud PNG vyšlo na sdílení příliš velké, převodník [na JPG](/cs/heic-to-jpg) vytvoří lehčí verzi. Další formáty jsou na [úvodní stránce](/cs). K dispozici je také [HEIC na WebP](/cs/heic-to-webp) a [{\"t\": \"p\", \"text\": \"Limit počtu není nastavený, ale fotky se převádějí jedna po druhé ve frontě, protože dekódování HEIC spotřebuje hodně paměti. Počítač zvládne velké dávky; v telefonu je rozumnou velikostí 20–50 fotek najednou. Pokud se karta znovu načte, dávku rozdělte, nebo nastavte maximální velikost.\"}, {\"t\": \"p\", \"text\": \"Dávku lze stáhnout jako jeden ZIP a ve formátu PDF fotky spojit do jednoho dokumentu. Na celou složku je tu [hromadný převodník](/cs/batch-heic-converter)."
         }
       ]
     }
@@ -297,7 +297,7 @@
         },
         {
           "t": "p",
-          "text": "Všechny formáty převodu i hromadný nástroj najdete na [úvodní stránce](/cs)."
+          "text": "Všechny formáty převodu i hromadný nástroj najdete na [úvodní stránce](/cs). K dispozici je také [{\"t\": \"p\", \"text\": \"Limit počtu není nastavený, ale fotky se převádějí jedna po druhé ve frontě, protože dekódování HEIC spotřebuje hodně paměti. Počítač zvládne velké dávky; v telefonu je rozumnou velikostí 20–50 fotek najednou. Pokud se karta znovu načte, dávku rozdělte, nebo nastavte maximální velikost.\"}, {\"t\": \"p\", \"text\": \"Dávku lze stáhnout jako jeden ZIP a ve formátu PDF fotky spojit do jednoho dokumentu. Na celou složku je tu [hromadný převodník](/cs/batch-heic-converter)."
         }
       ]
     }
@@ -403,7 +403,7 @@
         },
         {
           "t": "p",
-          "text": "Na jednotlivé fotky se hodí i převodníky [na JPG](/cs/heic-to-jpg) a [na PNG](/cs/heic-to-png). Všechny nástroje jsou na [úvodní stránce](/cs)."
+          "text": "Na jednotlivé fotky se hodí i převodníky [na JPG](/cs/heic-to-jpg) a [na PNG](/cs/heic-to-png). Všechny nástroje jsou na [úvodní stránce](/cs). K dispozici je také [HEIC na WebP](/cs/heic-to-webp)."
         }
       ]
     }

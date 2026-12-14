@@ -35,10 +35,10 @@
       {
         "t": "ul",
         "items": [
-          "**JPG**: de beste compatibiliteit, ideaal voor delen, e-mail, sociale media en afdrukken.",
-          "**PNG**: verliesvrij, handig als je blijft bewerken, maar vaak veel groter dan JPG.",
-          "**WebP**: kleinere bestanden voor websites en blogs; sommige browsers, zoals Safari, kunnen WebP mogelijk niet opslaan.",
-          "**PDF**: om foto’s als document te versturen of af te drukken; meerdere foto’s kunnen in één pdf."
+          "[JPG](/nl/heic-to-jpg): de beste compatibiliteit, ideaal voor delen, e-mail, sociale media en afdrukken.",
+          "[PNG](/nl/heic-to-png): verliesvrij, handig als je blijft bewerken, maar vaak veel groter dan JPG.",
+          "[WebP](/nl/heic-to-webp): kleinere bestanden voor websites en blogs; sommige browsers, zoals Safari, kunnen WebP mogelijk niet opslaan.",
+          "[PDF](/heic-to-pdf): om foto’s als document te versturen of af te drukken; meerdere foto’s kunnen in één pdf."
         ]
       }
     ]

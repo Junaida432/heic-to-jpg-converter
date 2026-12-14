@@ -41,8 +41,8 @@
         "items": [
           "**JPG**: nejlepší kompatibilita, ideální pro sdílení, e-mail, sociální sítě a tisk.",
           "**PNG**: bezeztrátový, užitečný, pokud budete dál upravovat, ale často mnohem větší než JPG.",
-          "**WebP**: menší soubory pro weby a blogy; některé prohlížeče, například Safari, ho možná neumějí uložit.",
-          "**PDF**: pro odeslání nebo tisk fotek jako dokumentu; více fotek lze spojit do jednoho PDF."
+          "[WebP](/cs/heic-to-webp): menší soubory pro weby a blogy; některé prohlížeče, například Safari, ho možná neumějí uložit.",
+          "[PDF](/heic-to-pdf): pro odeslání nebo tisk fotek jako dokumentu; více fotek lze spojit do jednoho PDF."
         ]
       }
     ]

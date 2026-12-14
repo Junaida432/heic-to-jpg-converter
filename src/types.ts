@@ -53,6 +53,12 @@ export interface UiTranslations {
   };
   footerDesc: string;
   footerRights: string;
+  relatedTools: string;
+  relatedGuides: string;
+  cardJpg: string;
+  cardPng: string;
+  cardWebp: string;
+  cardPdf: string;
 }
 
 /** Extra converter-widget strings (translated for every language in i18n/widgetStrings.ts). */

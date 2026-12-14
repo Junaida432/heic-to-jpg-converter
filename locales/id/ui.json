@@ -35,5 +35,11 @@
     "bestFor": "Paling cocok untuk"
   },
   "footerDesc": "Konverter HEIC gratis yang berjalan di browser Anda. Ubah foto HEIC iPhone menjadi JPG, PNG, WebP, atau PDF tanpa mengunggahnya.",
-  "footerRights": "Hak cipta dilindungi."
+  "footerRights": "Hak cipta dilindungi.",
+  "relatedTools": "Konverter lain",
+  "relatedGuides": "Panduan terkait",
+  "cardJpg": "Konverter JPG",
+  "cardPng": "Konverter PNG",
+  "cardWebp": "Konverter WebP",
+  "cardPdf": "Konverter PDF"
 }

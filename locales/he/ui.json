@@ -35,5 +35,11 @@
     "bestFor": "מתאים במיוחד ל"
   },
   "footerDesc": "ממיר HEIC חינמי שפועל בדפדפן. המירו תמונות HEIC מה-iPhone ל-JPG, PNG, WebP או PDF בלי להעלות אותן.",
-  "footerRights": "כל הזכויות שמורות."
+  "footerRights": "כל הזכויות שמורות.",
+  "relatedTools": "ממירים נוספים",
+  "relatedGuides": "מדריכים קשורים",
+  "cardJpg": "ממיר JPG",
+  "cardPng": "ממיר PNG",
+  "cardWebp": "ממיר WebP",
+  "cardPdf": "ממיר PDF"
 }

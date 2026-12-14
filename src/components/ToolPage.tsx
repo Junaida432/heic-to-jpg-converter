@@ -20,14 +20,16 @@ export const ToolPage: React.FC<{ lang: SupportedLang; routeKey: string }> = ({ 
   const longForm = lang === 'en' ? TOOL_LONG_FORM[routeKey] : undefined;
   const localSections = lang !== 'en' && routeKey === '/' ? getHomeSections(lang) : undefined;
   const toolSections = lang !== 'en' && routeKey !== '/' ? getToolSections(lang, routeKey) : undefined;
-  const siblingTools = ['/heic-to-jpg', '/heic-to-png', '/heic-to-webp', '/batch-heic-converter'].filter((t) => t !== routeKey);
   const ui = getUi(lang);
-  const siblingLabels: Record<string, string> = {
-    '/heic-to-jpg': ui.navJpg,
-    '/heic-to-png': ui.navPng,
-    '/heic-to-webp': ui.navWebp,
-    '/batch-heic-converter': ui.navBatch
-  };
+  // Same internal-linking set in every language: sibling converters in this
+  // language (PDF is English-only) plus the guides the English page links to.
+  const relatedTools = (
+    lang === 'en' && longForm
+      ? longForm.tools
+      : ['/heic-to-jpg', '/heic-to-png', '/heic-to-webp', '/heic-to-pdf', '/batch-heic-converter']
+  ).filter((t) => t !== routeKey);
+  const relatedGuides = (longForm ?? TOOL_LONG_FORM[routeKey] ?? TOOL_LONG_FORM['/']).guides;
+  const relatedLinks = <RelatedLinks lang={lang} tools={relatedTools} guides={relatedGuides} />;
   const nav = getNavLabels(lang);
   const trustItems =
     lang === 'en'
@@ -106,7 +108,7 @@ export const ToolPage: React.FC<{ lang: SupportedLang; routeKey: string }> = ({ 
           </Prose>
           <ComparisonTable config={cfg} currentLang={lang} />
           <FaqSection faqs={cfg.faqs} currentLang={lang} />
-          <RelatedLinks tools={longForm.tools.filter((t) => t !== routeKey)} guides={longForm.guides} />
+          {relatedLinks}
           {backToConverter}
         </>
       ) : toolSections ? (
@@ -116,21 +118,7 @@ export const ToolPage: React.FC<{ lang: SupportedLang; routeKey: string }> = ({ 
           </Prose>
           <ComparisonTable config={cfg} currentLang={lang} />
           <FaqSection faqs={cfg.faqs} currentLang={lang} />
-          <nav aria-label={nav.converters} className="mx-auto mt-14 max-w-[46rem]">
-            <h2 className="mb-3 text-lg font-bold text-slate-900">{nav.converters}</h2>
-            <ul className="grid gap-2 sm:grid-cols-2">
-              {siblingTools.map((t) => (
-                <li key={t}>
-                  <AppLink
-                    href={buildLangPath(lang, t)}
-                    className="flex min-h-[44px] items-center rounded-lg border border-slate-200 bg-white px-4 py-2.5 font-medium leading-snug text-blue-700 hover:border-blue-300 hover:bg-blue-50/50"
-                  >
-                    {siblingLabels[t] ?? t}
-                  </AppLink>
-                </li>
-              ))}
-            </ul>
-          </nav>
+          {relatedLinks}
           {backToConverter}
         </>
       ) : localSections ? (
@@ -140,6 +128,7 @@ export const ToolPage: React.FC<{ lang: SupportedLang; routeKey: string }> = ({ 
           </Prose>
           <ComparisonTable config={cfg} currentLang={lang} />
           <FaqSection faqs={cfg.faqs} currentLang={lang} />
+          {relatedLinks}
           {backToConverter}
         </>
       ) : (
@@ -147,6 +136,7 @@ export const ToolPage: React.FC<{ lang: SupportedLang; routeKey: string }> = ({ 
           <HowToGuide currentLang={lang} />
           <ComparisonTable config={cfg} currentLang={lang} />
           <FaqSection faqs={cfg.faqs} currentLang={lang} />
+          {relatedLinks}
           {backToConverter}
         </>
       )}

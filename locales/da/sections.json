@@ -35,10 +35,10 @@
       {
         "t": "ul",
         "items": [
-          "**JPG**: bedste kompatibilitet, ideel til deling, e-mail, sociale medier og udskrift.",
-          "**PNG**: tabsfri og nyttig, hvis du skal redigere videre, men ofte meget større end JPG.",
-          "**WebP**: mindre filer til websites og blogs; nogle browsere, fx Safari, kan muligvis ikke gemme WebP.",
-          "**PDF**: til at sende eller udskrive billeder som dokument; flere billeder kan samles i én PDF."
+          "[JPG](/da/heic-to-jpg): bedste kompatibilitet, ideel til deling, e-mail, sociale medier og udskrift.",
+          "[PNG](/da/heic-to-png): tabsfri og nyttig, hvis du skal redigere videre, men ofte meget større end JPG.",
+          "[WebP](/da/heic-to-webp): mindre filer til websites og blogs; nogle browsere, fx Safari, kan muligvis ikke gemme WebP.",
+          "[PDF](/heic-to-pdf): til at sende eller udskrive billeder som dokument; flere billeder kan samles i én PDF."
         ]
       }
     ]

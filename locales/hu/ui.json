@@ -35,5 +35,11 @@
     "bestFor": "Leginkább ajánlott"
   },
   "footerDesc": "Ingyenes HEIC-átalakító, amely a böngészőjében fut. Alakítsa az iPhone HEIC fényképeit JPG-, PNG-, WebP- vagy PDF-formátumra feltöltés nélkül.",
-  "footerRights": "Minden jog fenntartva."
+  "footerRights": "Minden jog fenntartva.",
+  "relatedTools": "További átalakítók",
+  "relatedGuides": "Kapcsolódó útmutatók",
+  "cardJpg": "JPG-átalakító",
+  "cardPng": "PNG-átalakító",
+  "cardWebp": "WebP-átalakító",
+  "cardPdf": "PDF-átalakító"
 }

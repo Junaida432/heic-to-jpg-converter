@@ -35,10 +35,10 @@
       {
         "t": "ul",
         "items": [
-          "**JPG**: bäst kompatibilitet, perfekt för delning, e-post, sociala medier och utskrift.",
-          "**PNG**: förlustfri, användbar om du fortsätter redigera, men ofta mycket större än JPG.",
-          "**WebP**: mindre filer för webbplatser och bloggar; vissa webbläsare, som Safari, kan kanske inte spara WebP.",
-          "**PDF**: för att skicka eller skriva ut bilder som dokument; flera bilder kan samlas i en PDF."
+          "[JPG](/sv/heic-to-jpg): bäst kompatibilitet, perfekt för delning, e-post, sociala medier och utskrift.",
+          "[PNG](/sv/heic-to-png): förlustfri, användbar om du fortsätter redigera, men ofta mycket större än JPG.",
+          "[WebP](/sv/heic-to-webp): mindre filer för webbplatser och bloggar; vissa webbläsare, som Safari, kan kanske inte spara WebP.",
+          "[PDF](/heic-to-pdf): för att skicka eller skriva ut bilder som dokument; flera bilder kan samlas i en PDF."
         ]
       }
     ]

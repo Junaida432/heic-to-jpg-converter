@@ -38,12 +38,16 @@
           "**JPG** : la compatibilité maximale, idéal pour partager, envoyer par e-mail, publier et imprimer.",
           "**PNG** : sans perte, utile pour retoucher, mais souvent beaucoup plus lourd qu’un JPG.",
           "**WebP** : fichiers plus légers pour sites web et blogs ; certains navigateurs, comme Safari, peuvent ne pas pouvoir l’enregistrer.",
-          "**PDF** : pour envoyer ou imprimer des photos sous forme de document ; plusieurs photos peuvent être regroupées dans un seul PDF."
+          "[PDF](/heic-to-pdf) : pour envoyer ou imprimer des photos sous forme de document ; plusieurs photos peuvent être regroupées dans un seul PDF."
         ]
       },
       {
         "t": "p",
         "text": "Si vous hésitez, commencez par le [JPG](/fr/heic-to-jpg) : c’est le format que presque tout le monde peut ouvrir. Réservez le [PNG](/fr/heic-to-png) aux images que vous allez retravailler, et le [WebP](/fr/heic-to-webp) à celles que vous publiez en ligne."
+      },
+      {
+        "t": "p",
+        "text": "Pour beaucoup de photos à la fois, il y a le [mode par lot](/fr/batch-heic-converter)."
       }
     ]
   },
