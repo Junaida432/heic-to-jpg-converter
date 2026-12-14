@@ -1,7 +1,7 @@
 import React from 'react';
 import { Layers } from 'lucide-react';
 import { SupportedLang } from '../types';
-import { getUi, getChrome, getNavLabels, buildLangPath, hasSubpages } from '../i18n';
+import { getUi, getChrome, getNavLabels, buildLangPath } from '../i18n';
 import { LanguageSelector } from './LanguageSelector';
 import { MobileNav } from './MobileNav';
 import { AppLink } from './AppLink';
@@ -15,16 +15,14 @@ export const Header: React.FC<HeaderProps> = ({ currentLang, currentRouteKey }) 
   const ui = getUi(currentLang);
   const chrome = getChrome(currentLang);
   const nav = getNavLabels(currentLang);
-  const links: { key: string; label: string }[] = !hasSubpages(currentLang)
-    ? []
-    : [
-        { key: '/heic-to-jpg', label: ui.navJpg },
-        { key: '/heic-to-png', label: ui.navPng },
-        { key: '/heic-to-webp', label: ui.navWebp },
-        ...(currentLang === 'en' ? [{ key: '/heic-to-pdf', label: 'HEIC to PDF' }] : []),
-        { key: '/batch-heic-converter', label: ui.navBatch },
-        ...(currentLang === 'en' ? [{ key: '/guides', label: 'Guides' }] : [])
-      ];
+  const links: { key: string; label: string }[] = [
+    { key: '/heic-to-jpg', label: ui.navJpg },
+    { key: '/heic-to-png', label: ui.navPng },
+    { key: '/heic-to-webp', label: ui.navWebp },
+    ...(currentLang === 'en' ? [{ key: '/heic-to-pdf', label: 'HEIC to PDF' }] : []),
+    { key: '/batch-heic-converter', label: ui.navBatch },
+    ...(currentLang === 'en' ? [{ key: '/guides', label: 'Guides' }] : [])
+  ];
   const isActive = (key: string) => currentRouteKey === key || (key === '/guides' && currentRouteKey.startsWith('/guides'));
   const items = links.map((l) => ({ href: buildLangPath(currentLang, l.key), label: l.label, active: isActive(l.key) }));
 

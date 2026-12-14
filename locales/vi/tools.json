@@ -1,0 +1,327 @@
+{
+  "/heic-to-jpg": [
+    {
+      "id": "why-jpg",
+      "h2": "Vì sao chuyển HEIC sang JPG",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Ảnh iPhone chép sang máy Windows thì không mở được, biểu mẫu của trường học hay cơ quan không nhận HEIC, dịch vụ in ảnh trả tệp về. Trong những lúc đó JPG là đáp án chắc chắn nhất; định dạng này phổ biến đến mức khó tìm nơi không mở được, từ thiết bị cũ đến ứng dụng mới nhất."
+        },
+        {
+          "t": "p",
+          "text": "Một điều nữa nên biết: siêu dữ liệu như vị trí GPS và kiểu máy ảnh không được mang sang JPG sau chuyển đổi. Đăng ảnh lên mạng xã hội thì điều này khiến bạn yên tâm hơn; nếu cần ghi lại nơi chụp, hãy giữ cả tệp HEIC gốc."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "Cách chuyển HEIC sang JPG",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Thả tệp .heic / .heif vào ô, hoặc thêm bằng nút Chọn tệp. Có thể thêm nhiều ảnh cùng lúc.",
+            "Chọn JPG làm định dạng đầu ra. Chất lượng cứ để mặc định 92%; đặt thêm kích thước tối đa nếu muốn nhẹ hơn.",
+            "Nhấn Chuyển đổi. Ảnh được xử lý lần lượt từng tấm, tấm nào xong là tải được ngay.",
+            "Lưu từng tấm hoặc lấy tất cả bằng nút Tải tất cả (ZIP). Tên tệp gốc được giữ nguyên."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "Mốc tham khảo khi chỉnh chất lượng",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "JPG là định dạng nén mất dữ liệu, mỗi lần lưu lại bỏ đi một ít chi tiết. Dù vậy ở chất lượng 92%, đặt cạnh HEIC gốc cũng khó nhận ra khác biệt. Mốc theo nhu cầu như sau:"
+        },
+        {
+          "t": "table",
+          "caption": "Mốc chất lượng JPG",
+          "head": [
+            "Chất lượng",
+            "Phù hợp với",
+            "Dung lượng tệp"
+          ],
+          "rows": [
+            [
+              "85%",
+              "Đính kèm email, nhắn tin",
+              "Nhỏ hơn hẳn"
+            ],
+            [
+              "92% (mặc định)",
+              "Chia sẻ, mạng xã hội, in thường",
+              "Cân bằng"
+            ],
+            [
+              "100%",
+              "Chỉ khi sẽ chỉnh sửa tiếp",
+              "Nặng hơn mà khác biệt nhìn thấy rất ít"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Live Photo khi chuyển chỉ cho ra ảnh tĩnh dạng JPG; phần video ngắn không được kèm theo."
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Khi gặp trục trặc và các định dạng khác",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Nếu quá trình dừng lại hoặc thẻ trình duyệt tự tải lại, có thể thiết bị thiếu bộ nhớ. Hãy chuyển ít ảnh hơn mỗi lần hoặc hạ kích thước tối đa xuống khoảng 2048 px.",
+            "Nếu một tệp không chuyển được, hãy chắc chắn đó thật sự là HEIC; tệp JPEG chỉ đổi phần mở rộng hoặc sao chép dở sẽ không đọc được.",
+            "Nếu JPG nặng hơn mong đợi, thử chất lượng 85% hoặc đặt kích thước tối đa. Cần bản sao không giảm chất lượng để chỉnh sửa thì PNG hợp hơn.",
+            "Hãy dùng Chrome, Edge, Firefox hoặc Safari bản mới; trên trình duyệt cũ bộ giải mã có thể không chạy."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Để chỉnh sửa hãy dùng [HEIC sang PNG](/vi/heic-to-png), để đăng lên website hãy dùng [HEIC sang WebP](/vi/heic-to-webp), còn nhiều ảnh thì dùng [chuyển HEIC hàng loạt](/vi/batch-heic-converter). Chưa quyết định định dạng? Chọn từ [trang chính chuyển HEIC](/vi)."
+        }
+      ]
+    }
+  ],
+  "/heic-to-png": [
+    {
+      "id": "why-png",
+      "h2": "Vì sao chuyển HEIC sang PNG",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Khi ảnh sẽ được xử lý trong Photoshop, Figma hay Canva, chèn vào bài thuyết trình rồi thêm chữ, hoặc lưu trữ không mất chất lượng, PNG là lựa chọn. Không có nhiễu nén như JPG nên chỉnh sửa và lưu đi lưu lại không làm hỏng hình."
+        },
+        {
+          "t": "p",
+          "text": "Cái giá là dung lượng tệp. Ảnh 12 megapixel dạng PNG có thể lên tới hơn chục MB. Không hợp để đính kèm email hay đăng website, nhưng đáng tin cậy làm bản sao làm việc. Nếu lo về dung lượng, hãy giới hạn cạnh dài bằng kích thước tối đa trước khi chuyển."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "Cách chuyển HEIC sang PNG",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Thả tệp .heic / .heif, hoặc thêm bằng nút Chọn tệp.",
+            "Chọn PNG làm định dạng đầu ra. Không có cài đặt chất lượng; chỉ đặt kích thước tối đa nếu cần.",
+            "Nhấn Chuyển đổi. Ảnh được xử lý lần lượt từng tấm; vì PNG nặng nên nhiều ảnh sẽ tốn thời gian hơn.",
+            "Tải từng tấm hoặc lưu tất cả thành ZIP. Tên tệp giữ nguyên với phần mở rộng .png."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "Dung lượng PNG và cách dùng cho đúng",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "PNG nặng lên để đổi lấy tính không mất dữ liệu. Lý tưởng làm bản trung gian khi chỉnh sửa hoặc bản gốc để bàn giao, không phải để phát tán. Giữ cạnh dài quanh 2048 px giúp giữ vẻ ngoài mà giảm dung lượng đáng kể."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Chỉ biến thành PNG những ảnh sẽ chỉnh sửa tiếp, tách riêng ảnh để chia sẻ thành JPG cho dễ quản lý.",
+            "Đăng lên website thì WebP nhẹ hơn PNG rất nhiều.",
+            "Với Live Photo chỉ ảnh tĩnh thành PNG; phần video không được kèm theo."
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Chuyển sang PNG không tạo nền trong suốt. Nếu cần tách chủ thể, bạn phải xóa nền riêng trong phần mềm chỉnh sửa."
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Khi gặp trục trặc và các định dạng khác",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Nếu thẻ trình duyệt đóng giữa lúc chuyển, bộ nhớ không đủ. PNG tốn rất nhiều bộ nhớ; trên điện thoại chỉ chuyển vài tấm, trên máy tính cũng nên chia nhóm.",
+            "Nếu PNG đã tải không mở được, kiểm tra xem tệp đã lưu trọn vẹn chưa rồi thử chuyển lại.",
+            "Nếu dung lượng quá lớn để gửi, hãy đặt kích thước tối đa hoặc chuyển sang [chuyển JPG](/vi/heic-to-jpg).",
+            "Trên trình duyệt cũ bộ giải mã có thể không khởi động; hãy thử Chrome, Edge, Firefox hoặc Safari bản mới."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Để chia sẻ và in ấn hãy dùng [HEIC sang JPG](/vi/heic-to-jpg), đăng lên trang web hãy dùng [HEIC sang WebP](/vi/heic-to-webp), còn nhiều ảnh thì dùng [chuyển HEIC hàng loạt](/vi/batch-heic-converter). Phân vân chọn định dạng? Bảng so sánh ở [trang chính](/vi) sẽ giúp ích."
+        }
+      ]
+    }
+  ],
+  "/heic-to-webp": [
+    {
+      "id": "why-webp",
+      "h2": "Vì sao chuyển HEIC sang WebP",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Khi đăng ảnh iPhone lên blog hay cửa hàng trực tuyến, bạn gặp hai vấn đề cùng lúc: HEIC không tải lên được, và chuyển thành JPG rồi vẫn nặng vài MB khiến trang ì ạch. WebP giải quyết cả hai; hình giữ được vẻ ngoài, nhẹ hơn JPG và trình duyệt ngày nay hiển thị không trục trặc."
+        },
+        {
+          "t": "p",
+          "text": "Ở bài viết hay trang sản phẩm nhiều ảnh, chênh lệch vài trăm KB mỗi tấm cộng dồn lại và cảm nhận rõ ở tốc độ tải. Căn cạnh dài theo chiều rộng bố cục bằng kích thước tối đa cũng tránh gửi đi độ phân giải không cần thiết."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "Cách chuyển HEIC sang WebP",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Thả tệp .heic / .heif, hoặc thêm bằng nút Chọn tệp.",
+            "Chọn WebP làm định dạng đầu ra, rồi đặt chất lượng (mốc 75–85%) và kích thước tối đa (cạnh dài 1600–2048 px).",
+            "Nhấn Chuyển đổi. Ảnh được xử lý lần lượt từng tấm.",
+            "Lưu từng tấm hoặc tải tất cả thành ZIP rồi tải lên trang của bạn."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "Cài đặt chất lượng và kích thước cho web",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Mức mặc định 92% là cao đối với nhu cầu web. Hạ xuống 75–85% cũng hầu như không ai nhận ra khác biệt trên màn hình. Mốc cặp kích thước và chất lượng:"
+        },
+        {
+          "t": "table",
+          "caption": "Mốc cài đặt WebP",
+          "head": [
+            "Nhu cầu",
+            "Chất lượng",
+            "Kích thước tối đa (cạnh dài)"
+          ],
+          "rows": [
+            [
+              "Ảnh bài blog",
+              "80%",
+              "1600 px"
+            ],
+            [
+              "Ảnh sản phẩm, hình chính",
+              "85%",
+              "2048 px"
+            ],
+            [
+              "Hình thu nhỏ, danh sách",
+              "75%",
+              "800 px"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Một số trình duyệt như Safari có thể không lưu được WebP. Khi đó hãy mở lại trang bằng Chrome, Edge hoặc Firefox."
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Khi gặp trục trặc và các định dạng khác",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Nếu xuất hiện cảnh báo trình duyệt này không lưu được WebP, hãy mở lại bằng Chrome, Edge hoặc Firefox; tệp ghi sai định dạng sẽ không bị tạo ra.",
+            "Nếu CMS đích từ chối WebP, [chuyển JPG](/vi/heic-to-jpg) ở chất lượng khoảng 85% cho ra tệp nhẹ.",
+            "Nếu quá trình dừng giữa chừng, có thể bộ nhớ không đủ; giảm số ảnh hoặc hạ kích thước tối đa.",
+            "Với Live Photo chỉ ảnh tĩnh thành WebP; không tạo WebP chuyển động."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Nếu độ tương thích là ưu tiên hãy dùng [HEIC sang JPG](/vi/heic-to-jpg), bản gốc để chỉnh sửa hãy dùng [HEIC sang PNG](/vi/heic-to-png), còn chuyển ảnh bài viết cùng lúc hãy dùng [chuyển HEIC hàng loạt](/vi/batch-heic-converter). Giới thiệu chung có ở [trang chính](/vi)."
+        }
+      ]
+    }
+  ],
+  "/batch-heic-converter": [
+    {
+      "id": "why-batch",
+      "h2": "Vì sao chuyển hàng loạt lại tiện",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Sau chuyến đi hay sự kiện, hàng trăm ảnh HEIC còn lại. Chuyển từng tấm một là không thực tế. Với chuyển hàng loạt, bạn thêm tất cả từ thư mục, định định dạng và chất lượng một lần, rồi chỉ việc chờ quá trình lần lượt hoàn tất."
+        },
+        {
+          "t": "p",
+          "text": "Xử lý diễn ra từng tấm trong hàng đợi. Không phải xử lý cùng lúc, nhưng nhờ vậy bộ nhớ không bị dồn ép và một ảnh lỗi giữa chừng không làm dừng toàn bộ công việc. Xong xuôi, bạn nhận về một ZIP duy nhất, sẵn sàng chia sẻ cho gia đình hoặc làm bản sao lưu."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "Cách chuyển HEIC hàng loạt",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Mở thư mục và chọn tất cả bằng Ctrl+A (⌘+A trên Mac), hoặc kéo các tệp cùng nhau vào ô.",
+            "Đặt định dạng đầu ra và chất lượng, cùng kích thước tối đa nếu cần. Cài đặt áp dụng cho cả nhóm.",
+            "Nhấn Chuyển đổi. Ảnh được xử lý lần lượt từng tấm và trạng thái từng tệp đều hiển thị.",
+            "Lưu kết quả cùng lúc bằng nút Tải tất cả (ZIP). Tệp trùng tên được thêm (2)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "h2": "Mẹo cài đặt cho cả nhóm",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Khi chuyển hàng loạt, thống nhất định dạng và chất lượng cho cả nhóm là điều cơ bản. Để chia sẻ, JPG chất lượng 92% là hợp; muốn tiết kiệm dung lượng, 85% hoặc kích thước tối đa 2048 px là mốc tốt."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Chuyển hàng loạt sang PNG nặng về dung lượng và bộ nhớ; hãy chia nhóm.",
+            "Cho website, WebP chất lượng quanh 80% với cạnh dài 1600 px là cài đặt dễ xử lý.",
+            "Khi gộp thành PDF, thứ tự danh sách trở thành thứ tự trang nguyên vẹn.",
+            "Tệp sau chuyển đổi không chứa siêu dữ liệu như GPS; với Live Photo chỉ lấy ảnh tĩnh."
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Chúng tôi không đặt giới hạn số lượng, nhưng giới hạn thật là bộ nhớ thiết bị. Trên điện thoại, nhóm 20–50 ảnh chạy ổn định."
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "h2": "Khi gặp trục trặc và các định dạng khác",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Nếu thẻ trình duyệt tự tải lại hoặc đóng băng, bộ nhớ không đủ; giảm số ảnh xuống một nửa rồi thử lại.",
+            "Nếu chỉ một tệp nhất định bị lỗi, tệp đó có thể hỏng hoặc không phải HEIC. Việc chuyển các tệp khác vẫn tiếp tục.",
+            "Nếu tải ZIP không bắt đầu, hãy kiểm tra quyền tải xuống của trình duyệt.",
+            "Nếu chỉ muốn đổi định dạng một ảnh, trang chuyên dụng có thể nhanh hơn."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Chi tiết từng định dạng xem tại [HEIC sang JPG](/vi/heic-to-jpg), [HEIC sang PNG](/vi/heic-to-png) và [HEIC sang WebP](/vi/heic-to-webp). Muốn thử vài ảnh trước? Bắt đầu từ [trang chính](/vi)."
+        }
+      ]
+    }
+  ]
+}

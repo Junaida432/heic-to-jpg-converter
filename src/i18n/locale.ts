@@ -35,6 +35,9 @@ export interface Chrome { skip: string; languages: string; changeLanguage: strin
 export const getChrome = (lang: SupportedLang | string = 'en'): Chrome => get<Chrome>(lang, 'chrome');
 export const getNavLabels = (lang: SupportedLang | string = 'en'): NavLabels => get<NavLabels>(lang, 'nav');
 export const getHomeSections = (lang: SupportedLang | string): Section[] | undefined => file<Section[]>(lang, 'sections');
+/** Long-form sections for a converter page in a non-English language (locales/<lang>/tools.json). */
+export const getToolSections = (lang: SupportedLang | string, routeKey: string): Section[] | undefined =>
+  file<Record<string, Section[]>>(lang, 'tools')?.[routeKey];
 export const getLegal = (lang: SupportedLang | string): Legal | undefined => file<Legal>(lang, 'legal');
 export const getHowTo = (lang: SupportedLang | string): HowTo => get<HowTo>(lang, 'howto');
 

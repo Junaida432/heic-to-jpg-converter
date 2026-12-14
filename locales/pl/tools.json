@@ -1,0 +1,384 @@
+{
+  "/heic-to-jpg": [
+    {
+      "id": "why-jpg",
+      "h2": "Po co konwertować HEIC na JPG",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "HEIC oszczędza miejsce na iPhonie, ale poza światem Apple często sprawia kłopoty: komputer z Windowsem potrzebuje dodatkowych rozszerzeń, część formularzy do wgrywania odrzuca pliki .heic, a usługi drukarskie też nie zawsze znają ten format. JPG nie ma tych problemów i otwiera się prawie wszędzie, więc do udostępniania, wysyłania i druku konwersja na JPG jest najprostszą drogą."
+        },
+        {
+          "t": "p",
+          "text": "Na tej stronie wszystko dzieje się w przeglądarce. Dekoder HEIC (libheif, skompilowany do WebAssembly) ładuje się dopiero, gdy jest potrzebny; zdjęcie jest dekodowane i zapisywane jako JPG na Twoim urządzeniu, bez serwera po drodze. Jeśli chcesz się upewnić, otwórz zakładkę Network w narzędziach deweloperskich i przekonwertuj zdjęcie – nie zobaczysz żadnego wysyłania."
+        }
+      ]
+    },
+    {
+      "id": "steps-jpg",
+      "h2": "Jak to działa",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Przeciągnij zdjęcia .heic lub .heif do pola powyżej albo wybierz pliki przyciskiem.",
+            "Sprawdź, czy format wyjściowy jest ustawiony na JPG.",
+            "Zostaw jakość na domyślnych 92%; obniż do 85% albo ustaw maksymalny rozmiar, jeśli pliki mają być mniejsze.",
+            "Kliknij konwersję i pobierz pliki pojedynczo albo razem jako ZIP."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality-jpg",
+      "h2": "Jaką jakość JPG wybrać",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "JPG jest formatem stratnym: suwak jakości decyduje, ile szczegółów zniknie. Domyślne 92% wybrano świadomie – obok oryginału różnicy prawie nie widać, a plik jest znacznie mniejszy niż przy 100%. Ta tabela to dobry punkt wyjścia."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "E-mail i komunikatory: około 85% wystarczy, a plik będzie wyraźnie mniejszy.",
+            "Druk i archiwum: trzymaj się 92% dla najlepszego kompromisu.",
+            "Dalsza obróbka: lepiej użyć PNG jako kopii roboczej niż ustawiać JPG na 100%."
+          ]
+        },
+        {
+          "t": "table",
+          "caption": "Jakość JPG w skrócie",
+          "head": [
+            "Jakość",
+            "Do czego",
+            "Rozmiar pliku"
+          ],
+          "rows": [
+            [
+              "85%",
+              "E-mail, komunikatory",
+              "Mniejszy"
+            ],
+            [
+              "92% (domyślnie)",
+              "Udostępnianie, druk, archiwum",
+              "Średni"
+            ],
+            [
+              "100%",
+              "Plik roboczy do obróbki",
+              "Duży"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting-jpg",
+      "h2": "Gdy konwersja się nie udaje",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Spróbuj aktualnej wersji Chrome, Edge lub Firefoxa.",
+            "Konwertuj mniej zdjęć naraz albo obniż maksymalny rozmiar – bardzo duże zdjęcia mogą przekroczyć pamięć telefonu.",
+            "Sprawdź, czy plik naprawdę jest HEIC, a nie przemianowanym obrazem albo plikiem skopiowanym do połowy.",
+            "Jeśli JPG się nie otwiera, pobierz go ponownie i sprawdź, czy pobieranie nie zostało przerwane."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Potrzebujesz innego formatu? Spróbuj [HEIC na PNG](/pl/heic-to-png) albo wróć do [konwertera HEIC online](/pl), żeby zobaczyć wszystkie opcje."
+        }
+      ]
+    }
+  ],
+  "/heic-to-png": [
+    {
+      "id": "why-png",
+      "h2": "Po co konwertować HEIC na PNG",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Jeśli zdjęcie ma potem trafić do Photoshopa, Figmy albo Canvy, PNG jest spokojniejszym punktem startu. Format przechowuje zdekodowane piksele bezstratnie, więc wielokrotne zapisywanie nie pogarsza obrazu krok po kroku jak przy JPG. Ceną jest wyraźnie większy plik, dlatego PNG pasuje do kopii roboczych, a nie do masowego udostępniania."
+        },
+        {
+          "t": "p",
+          "text": "Tutaj również konwersja zostaje w przeglądarce i nic nie jest wysyłane. Pamiętaj, że PNG przechowuje to, co udało się zdekodować z HEIC: szczegółów odrzuconych przez telefon przy zapisie nie odzyska. Dane GPS i aparatu nie są przenoszone, a z Live Photo zostaje tylko nieruchomy obraz."
+        }
+      ]
+    },
+    {
+      "id": "steps-png",
+      "h2": "Jak to działa",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Przeciągnij zdjęcia .heic lub .heif do pola powyżej albo wybierz pliki przyciskiem.",
+            "Sprawdź, czy format wyjściowy jest ustawiony na PNG.",
+            "PNG nie ma ustawienia jakości; jeśli plik jest za duży, zmniejsz go maksymalnym rozmiarem.",
+            "Kliknij konwersję i pobierz pliki pojedynczo albo razem jako ZIP."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality-png",
+      "h2": "Rozmiar pliku PNG i kiedy go używać",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "PNG nie ma suwaka jakości, bo nie odrzuca żadnych pikseli. Sterować możesz rozmiarem: mniejszy maksymalny rozmiar daje mniejszy plik, ale też niższą rozdzielczość. Najpierw zdecyduj, do czego PNG ma służyć, a dopiero potem go zmniejszaj."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Dalsza obróbka lub montaż: zachowaj oryginalny rozmiar, nawet jeśli plik jest duży.",
+            "Tylko kopia bezstratna do archiwum: maksymalny rozmiar 2048 px oszczędzi miejsce.",
+            "Udostępnianie innym: zwykle przekonwertuj na JPG, łatwiej go otworzyć i pobrać."
+          ]
+        },
+        {
+          "t": "table",
+          "caption": "PNG w porównaniu z JPG",
+          "head": [
+            "Element",
+            "PNG",
+            "JPG"
+          ],
+          "rows": [
+            [
+              "Kompresja",
+              "Bezstratna",
+              "Stratna"
+            ],
+            [
+              "Rozmiar pliku",
+              "Duży, często kilkukrotność JPG",
+              "Mały"
+            ],
+            [
+              "Do czego",
+              "Obróbka, projektowanie",
+              "Udostępnianie, druk"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting-png",
+      "h2": "Gdy konwersja się nie udaje",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Spróbuj aktualnej wersji Chrome, Edge lub Firefoxa.",
+            "Konwertuj mniej zdjęć naraz albo obniż maksymalny rozmiar – bardzo duże zdjęcia mogą przekroczyć pamięć telefonu.",
+            "Plik PNG jest duży, więc wolne pobieranie lub otwieranie to norma; wybierz JPG, jeśli potrzebujesz małego pliku.",
+            "Zbyt wiele PNG naraz na telefonie wymaga dużo pamięci – pracuj w mniejszych paczkach."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Potrzebujesz innego formatu? Spróbuj [HEIC na JPG](/pl/heic-to-jpg) albo wróć do [konwertera HEIC online](/pl), żeby zobaczyć wszystkie opcje."
+        }
+      ]
+    }
+  ],
+  "/heic-to-webp": [
+    {
+      "id": "why-webp",
+      "h2": "Po co konwertować HEIC na WebP",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Wstawianie zdjęć z iPhone'a prosto na stronę zwykle daje dwa problemy: większość przeglądarek w ogóle nie wyświetla HEIC, a jako JPG pliki są często większe, niż trzeba. WebP powstał z myślą o sieci; według Google przy tej samej jakości jest o 25–34% mniejszy niż JPEG, co przyspiesza ładowanie stron."
+        },
+        {
+          "t": "p",
+          "text": "Konwersja odbywa się tu bez wysyłania zdjęć do jakiejkolwiek usługi: dekodowanie i kodowanie dzieje się w karcie przeglądarki. Chrome, Edge i Firefox potrafią zapisywać WebP. Jeśli Twoja przeglądarka tego nie umie, jak niektóre wersje Safari, narzędzie powie o tym wprost zamiast oddawać plik z błędnym rozszerzeniem."
+        }
+      ]
+    },
+    {
+      "id": "steps-webp",
+      "h2": "Jak to działa",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Przeciągnij zdjęcia .heic lub .heif do pola powyżej albo wybierz pliki przyciskiem.",
+            "Sprawdź, czy format wyjściowy jest ustawiony na WebP.",
+            "Do zdjęć na stronę zwykle wystarczy jakość 75–85% i maksymalny rozmiar 1600–2048 px.",
+            "Kliknij konwersję i pobierz pliki pojedynczo albo razem jako ZIP."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality-webp",
+      "h2": "Jakość i rozmiar WebP",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Suwak jakości WebP działa jak przy JPG, ale przy tej samej liczbie plik jest zwykle mniejszy. Zdjęcia na stronę rzadko potrzebują pełnej rozdzielczości aparatu; obniżenie jakości i rozmiaru razem daje najlepszy efekt."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Obrazy do wpisów na blogu: jakość 80% i około 1600 px na dłuższym boku.",
+            "Duży obraz nagłówkowy: jakość 85% i 2048 px.",
+            "Miniatury i obrazy na listach: jakość 75% i co najwyżej 800 px."
+          ]
+        },
+        {
+          "t": "table",
+          "caption": "Ustawienia WebP w skrócie",
+          "head": [
+            "Zastosowanie",
+            "Jakość",
+            "Maksymalny rozmiar"
+          ],
+          "rows": [
+            [
+              "Obraz do bloga",
+              "80%",
+              "1600 px"
+            ],
+            [
+              "Obraz nagłówkowy",
+              "85%",
+              "2048 px"
+            ],
+            [
+              "Miniatura",
+              "75%",
+              "800 px"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting-webp",
+      "h2": "Gdy konwersja się nie udaje",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Spróbuj aktualnej wersji Chrome, Edge lub Firefoxa.",
+            "Konwertuj mniej zdjęć naraz albo obniż maksymalny rozmiar – bardzo duże zdjęcia mogą przekroczyć pamięć telefonu.",
+            "Jeśli narzędzie zgłasza, że przeglądarka nie zapisze WebP, przełącz się na Chrome, Edge lub Firefoxa albo wybierz JPG lub PNG.",
+            "Niektóre starsze aplikacje nie otwierają WebP; to ograniczenie aplikacji, a nie uszkodzony plik."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Potrzebujesz innego formatu? Spróbuj [HEIC na JPG](/pl/heic-to-jpg) albo wróć do [konwertera HEIC online](/pl), żeby zobaczyć wszystkie opcje."
+        }
+      ]
+    }
+  ],
+  "/batch-heic-converter": [
+    {
+      "id": "why-batch",
+      "h2": "Po co konwertować HEIC w paczkach",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Konwertowanie kilkudziesięciu zdjęć z wyjazdu po jednym zajmuje czas i łatwo coś pominąć. W trybie paczki dodajesz cały folder, raz ustawiasz format, jakość i rozmiar, a na końcu pobierasz wszystko jako jeden ZIP. Nazwy plików zostają te same, zmienia się tylko rozszerzenie, więc folder pozostaje uporządkowany."
+        },
+        {
+          "t": "p",
+          "text": "Zdjęcia są konwertowane po kolei, w kolejce, a nie wszystkie naraz. Dekodowanie HEIC wymaga sporo pamięci; kolejka chroni kartę przed przeładowaniem z braku pamięci. Każdy plik ma własny status, a jeden uszkodzony nie zatrzymuje reszty. Nie ma ustalonego limitu liczby plików – granicę wyznacza pamięć urządzenia."
+        }
+      ]
+    },
+    {
+      "id": "steps-batch",
+      "h2": "Jak to działa",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Przeciągnij zdjęcia .heic lub .heif do pola powyżej albo wybierz pliki przyciskiem.",
+            "Wybierz format i jakość dla całej paczki; przy wielu zdjęciach maksymalny rozmiar 2048 px przyspieszy pracę.",
+            "Zdjęcia są konwertowane po kolei, w kolejce, każde z własnym statusem; jeden błąd nie zatrzymuje reszty.",
+            "Kliknij konwersję i pobierz pliki pojedynczo albo razem jako ZIP."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality-batch",
+      "h2": "Format i ustawienia dla paczki",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Cała paczka korzysta z tych samych ustawień, więc najpierw wybierz format według celu, a potem jakość i rozmiar. Przy wielu zdjęciach to maksymalny rozmiar najbardziej wpływa na szybkość i wielkość pobrania."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Udostępnianie i kopia zapasowa: cała paczka na JPG w jakości 92%.",
+            "Obróbka: konwersja na PNG, ale w mniejszych paczkach, bo pliki są duże.",
+            "Strona internetowa: konwersja na WebP w jakości 80% z maksymalnym rozmiarem.",
+            "Potrzebny dokument: wybierz PDF i połącz paczkę w jeden plik."
+          ]
+        },
+        {
+          "t": "table",
+          "caption": "Wybór formatu dla paczki",
+          "head": [
+            "Format",
+            "Kiedy",
+            "Uwaga"
+          ],
+          "rows": [
+            [
+              "JPG",
+              "Udostępnianie, kopia zapasowa",
+              "92% to najlepszy kompromis"
+            ],
+            [
+              "PNG",
+              "Obróbka",
+              "Duże pliki, pracuj w częściach"
+            ],
+            [
+              "WebP",
+              "Obrazy na stronę",
+              "Nie każda przeglądarka go zapisze"
+            ],
+            [
+              "PDF",
+              "Dokumenty, formularze",
+              "Może stać się jednym plikiem"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting-batch",
+      "h2": "Gdy konwersja się nie udaje",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Spróbuj aktualnej wersji Chrome, Edge lub Firefoxa.",
+            "Konwertuj mniej zdjęć naraz albo obniż maksymalny rozmiar – bardzo duże zdjęcia mogą przekroczyć pamięć telefonu.",
+            "Jedno nieudane zdjęcie nie zatrzymuje reszty; spróbuj przekonwertować ten plik osobno.",
+            "Jeśli pobieranie ZIP się urywa, zmniejsz paczkę albo ustaw maksymalny rozmiar i przekonwertuj ponownie."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Potrzebujesz innego formatu? Spróbuj [HEIC na JPG](/pl/heic-to-jpg) albo wróć do [konwertera HEIC online](/pl), żeby zobaczyć wszystkie opcje."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "/heic-to-jpg": [
+    {
+      "id": "warum-jpg",
+      "h2": "Warum HEIC in JPG umwandeln?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Ihr iPhone speichert als HEIC, weil das Format wenig Platz braucht. Ärger gibt es erst, wenn das Foto die Apple-Welt verlässt: Ein Windows-PC ohne passende Erweiterung, ein älteres Android-Handy, die Website einer Behörde oder das Formular eines Druckdienstes lehnen die Datei schlicht ab. JPG dagegen wird seit Jahrzehnten fast überall gelesen."
+        },
+        {
+          "t": "p",
+          "text": "In JPG umzuwandeln heißt also: Kompatibilität statt Kompaktheit. Die Datei wird in der Regel größer als das Original, lässt sich dafür aber verschicken, veröffentlichen und drucken, ohne dass Sie sich fragen müssen, ob der Empfänger sie öffnen kann. Und weil die Umwandlung in Ihrem Browser läuft, wandert das Foto über keinen Server."
+        }
+      ]
+    },
+    {
+      "id": "schritte-jpg",
+      "h2": "HEIC in JPG umwandeln, Schritt für Schritt",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Ziehen Sie Ihre .heic- oder .heif-Dateien in das Feld oben oder klicken Sie, um sie auszuwählen. Mehrere auf einmal gehen auch.",
+            "Prüfen Sie, ob als Ausgabeformat JPG eingestellt ist, und passen Sie bei Bedarf Qualität oder maximale Größe an – sonst lassen Sie die Standards stehen.",
+            "Starten Sie die Umwandlung. Die Fotos werden eines nach dem anderen bearbeitet, jedes mit eigenem Fortschritt.",
+            "Laden Sie die JPGs einzeln herunter oder alle zusammen als ZIP. Der Dateiname bleibt, nur die Endung ändert sich."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qualitaet-jpg",
+      "h2": "Qualität, Dateigröße und was nicht ins JPG mitwandert",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Der Qualitätsregler reicht von 50 % bis zum Maximum, Standard sind 92 %. Das ist ein guter Kompromiss: Auf dieser Stufe ist der Unterschied zum Original selbst beim Hineinzoomen kaum zu erkennen. Für E-Mail oder Messenger reichen 85 % locker und machen die Datei deutlich kleiner. Das Maximum lohnt sich fast nur, wenn Sie das Bild danach weiter bearbeiten."
+        },
+        {
+          "t": "table",
+          "caption": "JPG-Einstellungen nach Zweck",
+          "head": [
+            "Zweck",
+            "Empfohlene Qualität",
+            "Maximale Größe"
+          ],
+          "rows": [
+            [
+              "Teilen, Social Media",
+              "85–92 %",
+              "2048 px reichen oft"
+            ],
+            [
+              "Drucken oder Archivieren",
+              "92 %",
+              "Keine (volle Größe)"
+            ],
+            [
+              "E-Mail, Online-Formular",
+              "80–85 %",
+              "1600 px"
+            ]
+          ]
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Metadaten**: GPS-Standort und Kameramodell werden nicht ins JPG übernommen. Behalten Sie das HEIC-Original, wenn Ihnen diese Angaben wichtig sind.",
+            "**Live Photo**: Umgewandelt wird nur das Standbild, das kurze Video bleibt außen vor.",
+            "**Windows und Android**: Das JPG öffnet sich ohne Erweiterung oder Zusatz-App – genau dafür wandeln Sie ja um."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "probleme-jpg",
+      "h2": "Wenn die Umwandlung hakt",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Der Tab lädt neu oder wird träge: Weniger Fotos pro Runde umwandeln, besonders auf dem Handy, oder eine kleinere maximale Größe setzen.",
+            "Eine Datei schlägt fehl, die anderen laufen: Prüfen Sie, ob es wirklich ein HEIC ist und nicht eine umbenannte oder halb kopierte Datei.",
+            "Das JPG wirkt unscharf: Qualität Richtung 92 % erhöhen und die Größenbegrenzung herausnehmen.",
+            "Sie wollten jedes Pixel unverändert behalten: Wandeln Sie stattdessen in [PNG](/de/heic-to-png) um."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Für Bilder auf einer Website liefert [WebP](/de/heic-to-webp) kleinere Dateien; für einen ganzen Ordner ist der [Stapelkonverter](/de/batch-heic-converter) da. Und wenn Sie beim Format noch unsicher sind, vergleicht die [Startseite](/de) alle vier Ausgaben."
+        }
+      ]
+    }
+  ],
+  "/heic-to-png": [
+    {
+      "id": "warum-png",
+      "h2": "Warum HEIC in PNG umwandeln?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "PNG ist nicht das Format zum Teilen, sondern zum Arbeiten. Wenn Sie das Foto weiter bearbeiten, in ein Layout einbauen, beschriften oder als Referenzkopie archivieren wollen, brauchen Sie eine Datei, die bei jedem Speichern nichts weiter verschlechtert. PNG speichert genau die Pixel, die aus Ihrem HEIC decodiert wurden, ohne verlustbehaftete Kompression."
+        },
+        {
+          "t": "p",
+          "text": "Dafür werden die Dateien groß: Mehrmals so schwer wie das HEIC-Original ist keine Seltenheit. Das ist der Preis der Verlustfreiheit und der Grund, PNG für die Fälle aufzuheben, in denen Treue mehr zählt als Größe – für ein Bild, an dem noch gearbeitet wird, rechnet sich das schnell."
+        }
+      ]
+    },
+    {
+      "id": "schritte-png",
+      "h2": "HEIC in PNG umwandeln, Schritt für Schritt",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Fügen Sie Ihre .heic- oder .heif-Dateien oben in das Feld ein; mehrere Fotos auf einmal sind möglich.",
+            "Wählen Sie PNG als Ausgabeformat. Der Qualitätsregler verschwindet: Es gibt nichts einzustellen, PNG ist verlustfrei.",
+            "Drohen riesige Dateien, setzen Sie eine maximale Größe, um die Abmessungen vor der Umwandlung zu verkleinern.",
+            "Starten Sie die Umwandlung und laden Sie die PNGs einzeln oder als eine ZIP-Datei herunter."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qualitaet-png",
+      "h2": "Was PNG behält – und was es nicht zurückholen kann",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "„Verlustfrei“ heißt: ohne *zusätzlichen* Verlust. Ihr iPhone hatte das Foto beim Aufnehmen bereits per HEVC komprimiert; PNG friert getreu ein, was davon übrig ist, erfindet aber keine Details zurück, die das Handy schon verworfen hatte. Und ein häufiges Missverständnis: Ein iPhone-Foto hat keinen transparenten Hintergrund, also bekommt auch das PNG keinen, Alphakanal hin oder her."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Keine Qualitätseinstellung**: Ein PNG wird nur kleiner, wenn Sie über die maximale Größe die Abmessungen reduzieren.",
+            "**Metadaten**: GPS und Kameradaten wandern nicht ins PNG mit, wie bei den anderen Formaten auch.",
+            "**Live Photo**: Nur das Standbild bleibt erhalten, ohne Video.",
+            "**Kompatibilität**: Photoshop, Figma, Canva, Windows und Android öffnen PNG ohne Probleme; knifflig ist sein Gewicht, nicht das Lesen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "probleme-png",
+      "h2": "Wenn etwas klemmt",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Die fertige ZIP-Datei ist riesig: Bei PNG normal. Maximale Größe senken oder in [JPG](/de/heic-to-jpg) umwandeln, falls die verlustfreie Kopie nicht unbedingt nötig war.",
+            "Die Umwandlung bleibt auf dem Handy stehen: PNGs brauchen viel Speicher, arbeiten Sie in kleineren Stapeln.",
+            "Sie hatten auf einen transparenten Hintergrund gehofft: Das Motiv muss in einem Editor freigestellt werden, die Umwandlung allein tut das nicht.",
+            "Soll das Bild auf eine Website, ist [WebP](/de/heic-to-webp) bei ähnlicher Bildqualität deutlich leichter."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Ein ganzer Ordner zu bearbeiten? Der [Stapelkonverter](/de/batch-heic-converter) wendet dieselben Einstellungen auf alle Fotos an. Andernfalls lässt Sie die [Startseite](/de) JPG, PNG, WebP und PDF erst vergleichen."
+        }
+      ]
+    }
+  ],
+  "/heic-to-webp": [
+    {
+      "id": "warum-webp",
+      "h2": "Warum HEIC in WebP umwandeln?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Landen Ihre Fotos auf einer Website, in einem Blog oder Onlineshop, ist das Gewicht der Bilder oft der größte Bremsklotz beim Laden. WebP wurde genau dafür gebaut: Bei vergleichbarer Bildqualität sind die Dateien in der Regel spürbar kleiner als JPGs, und alle aktuellen Browser zeigen das Format an."
+        },
+        {
+          "t": "p",
+          "text": "HEIC dagegen können Browser nicht direkt darstellen. Die Umwandlung in WebP löst also zwei Probleme auf einmal: Ihre iPhone-Fotos werden veröffentlichbar, und zwar in einem Format fürs Web statt in einem allgemeinen JPG."
+        }
+      ]
+    },
+    {
+      "id": "schritte-webp",
+      "h2": "HEIC in WebP umwandeln, Schritt für Schritt",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Ziehen Sie Ihre .heic- oder .heif-Dateien in das Feld oben, einzeln oder gleich mehrere.",
+            "Wählen Sie WebP als Ausgabeformat und stellen Sie die Qualität ein – um die 80 % sind ein guter Startwert fürs Web.",
+            "Setzen Sie eine maximale Größe passend zu Ihrem Layout, etwa 1600 oder 2048 px an der langen Seite.",
+            "Starten Sie die Umwandlung und laden Sie die Dateien herunter, oder alle als ZIP, wenn Sie einen ganzen Artikel vorbereiten."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qualitaet-webp",
+      "h2": "WebP fürs Web richtig einstellen",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Das hier erzeugte WebP ist verlustbehaftet und folgt dem Qualitätsregler (Standard 92 %, wie beim JPG). Fürs Web dürfen Sie beruhigt heruntergehen: Zwischen 75 und 85 % sehen die meisten Fotos am Bildschirm einwandfrei aus und wiegen deutlich weniger. Die maximale Größe zählt genauso wie die Qualität – ein Bild mit 4000 px Breite in einer 800-px-Spalte ist verschenktes Gewicht."
+        },
+        {
+          "t": "table",
+          "caption": "Startwerte nach Einsatz",
+          "head": [
+            "Einsatz",
+            "Qualität",
+            "Maximale Größe"
+          ],
+          "rows": [
+            [
+              "Blogartikel",
+              "80 %",
+              "1600 px"
+            ],
+            [
+              "Produktseite, großes Bild",
+              "85 %",
+              "2048 px"
+            ],
+            [
+              "Vorschaubilder, Galerie",
+              "75 %",
+              "800–1024 px"
+            ]
+          ]
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Browser**: Chrome, Edge und Firefox kodieren WebP; Safari schafft es möglicherweise nicht – das Tool meldet sich dann.",
+            "**Metadaten**: GPS-Standort und Kameradaten werden nicht übernommen, vor dem Veröffentlichen eher ein Vorteil.",
+            "**Live Photo**: Umgewandelt wird nur das Standbild."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "probleme-webp",
+      "h2": "Wenn WebP Probleme macht",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Das Tool meldet, Ihr Browser könne kein WebP speichern: Versuchen Sie es in Chrome, Edge oder Firefox oder weichen Sie auf [JPG](/de/heic-to-jpg) aus.",
+            "Ein älteres Programm lehnt die Datei ab: Manche Editoren und Druckdienste lesen WebP immer noch nicht, behalten Sie dann eine JPG-Kopie.",
+            "Das Bild wirkt auf großem Bildschirm weich: Qualität Richtung 85–90 % erhöhen oder die maximale Größe heraufsetzen.",
+            "Sie brauchen eine unveränderte Kopie zur Bearbeitung: Nehmen Sie [PNG](/de/heic-to-png)."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Um alle Bilder eines Artikels in einem Rutsch vorzubereiten, wendet der [Stapelkonverter](/de/batch-heic-converter) dieselben Einstellungen auf alles an. Und zum Vergleichen der Formate geht es zurück zur [Startseite](/de)."
+        }
+      ]
+    }
+  ],
+  "/batch-heic-converter": [
+    {
+      "id": "warum-stapel",
+      "h2": "Warum HEIC-Fotos im Stapel umwandeln?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Ein Foto geht noch. Ein ganzes Wochenende, vom iPhone übertragen, ist eine andere Nummer: Dutzende HEIC-Dateien, die Windows nicht öffnen will, einzeln umzuwandeln in einer kostenpflichtigen App oder auf einer Website, die alles hochlädt. Dafür ist der Stapelmodus da – Ordner hinein, Format wählen, ZIP heraus."
+        },
+        {
+          "t": "p",
+          "text": "Alles läuft in Ihrem Browser, Foto für Foto. Nichts wird auf einen Server geschickt, was zählt, wenn im Stapel Familienfotos oder Dokumente stecken. Eine Dateigrenze setzt das Tool nicht: Die echte Grenze ist der Speicher Ihres Geräts."
+        }
+      ]
+    },
+    {
+      "id": "schritte-stapel",
+      "h2": "Einen Stapel HEIC-Fotos umwandeln, Schritt für Schritt",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Wählen Sie Ihre Fotos aus: Klicken, Ordner öffnen und mit Strg+A (⌘+A auf dem Mac) alles markieren, oder eine Dateigruppe in das Feld ziehen.",
+            "Wählen Sie das Ausgabeformat – JPG zum Teilen, PNG zur Bearbeitung, WebP für eine Website, PDF zum Bündeln – und stellen Sie Qualität und maximale Größe einmal für den ganzen Stapel ein.",
+            "Starten Sie die Umwandlung. Die Fotos laufen eines nach dem anderen durch die Warteschlange; jedes zeigt seinen Status, und eine fehlgeschlagene Datei blockiert die übrigen nicht.",
+            "Laden Sie die ZIP-Datei mit allen Ergebnissen herunter, unter den ursprünglichen Namen mit neuer Endung."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qualitaet-stapel",
+      "h2": "Einen Stapel einstellen, ohne den Abend damit zu verbringen",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Die Standardeinstellung – JPG mit 92 % – passt für die meisten Fotostapel. Zwei Stellschrauben lohnen sich je nach Fall: Eine maximale Größe von 2048 px macht große Stapel spürbar schneller und die fertige ZIP-Datei leichter, und die Formatwahl entscheidet über das Gesamtgewicht, vor allem bei PNG, wo jede Datei mehrmals so groß wie das Original werden kann."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Auf dem Handy**: 20 bis 50 Fotos pro Runde und den Bildschirm anlassen; am Computer laufen auch große Stapel problemlos.",
+            "**Metadaten**: GPS und Kameradaten werden in keine Datei des Stapels übernommen.",
+            "**Live Photos**: Jedes ergibt sein Standbild, ohne Video.",
+            "**Ein einziges PDF**: Format PDF wählen und das Bündeln einschalten, dann entsteht ein Dokument mit den Seiten in Listenreihenfolge."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "probleme-stapel",
+      "h2": "Wenn der Stapel langsam wird oder abbricht",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Der Tab lädt mitten drin neu: Der Stapel ist zu groß für den verfügbaren Speicher. Weniger Fotos oder eine kleinere maximale Größe wählen und erneut starten.",
+            "Ein paar Dateien schlagen fehl, der Rest läuft: Oft sind das umbenannte oder nur teilweise kopierte HEICs. Herausnehmen und die Originale prüfen.",
+            "Die ZIP-Datei ist enorm: Zurück zu [JPG](/de/heic-to-jpg) oder Qualität senken; [PNG](/de/heic-to-png) im Stapel wiegt sehr schwer.",
+            "Die Bilder gehen auf eine Website: [WebP](/de/heic-to-webp) senkt das Gesamtgewicht des Stapels."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Für eine Handvoll Fotos oder Feineinstellung Datei für Datei sind die einzelnen Tool-Seiten einfacher – fangen Sie auf der [Startseite](/de) an, um das passende Format zu wählen."
+        }
+      ]
+    }
+  ]
+}

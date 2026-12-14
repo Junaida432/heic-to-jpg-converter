@@ -58,7 +58,7 @@ export const Footer: React.FC<FooterProps> = ({ currentLang, currentRouteKey }) 
   return (
     <footer className="mt-16 w-full border-t border-slate-200 bg-white text-sm text-slate-600">
       <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
-        <div className={`grid grid-cols-1 gap-8 mb-10 ${en ? 'sm:grid-cols-4' : sub ? 'sm:grid-cols-3' : 'sm:grid-cols-2'}`}>
+        <div className={`grid grid-cols-1 gap-8 mb-10 ${en ? 'sm:grid-cols-4' : 'sm:grid-cols-3'}`}>
           <div className="space-y-3">
             <AppLink href={buildLangPath(currentLang, '/')} className="text-base font-bold tracking-tight text-slate-900">HEIC2</AppLink>
             <p className="text-[13px] leading-relaxed text-slate-500">{ui.footerDesc}</p>
@@ -67,7 +67,7 @@ export const Footer: React.FC<FooterProps> = ({ currentLang, currentRouteKey }) 
               <span>{ui.privateBadge}</span>
             </p>
           </div>
-          {sub && col(nav.converters, converters)}
+          {col(nav.converters, converters)}
           {en && col('Guides', guides)}
           {col(nav.legal, legal, legalLang)}
         </div>

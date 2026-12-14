@@ -14,6 +14,21 @@
     ]
   },
   {
+    "id": "steps",
+    "h2": "Slik konverterer du HEIC-bilder online",
+    "blocks": [
+      {
+        "t": "ol",
+        "items": [
+          "Dra .heic- eller .heif-filene dine til feltet ovenfor, eller velg dem med knappen fra enheten din.",
+          "Velg utdataformat: JPG for deling, PNG hvis du skal redigere videre, WebP for et nettsted og PDF som dokument.",
+          "Juster om nødvendig kvaliteten (JPG står på 92 % som standard) eller en maksimal størrelse for mindre filer.",
+          "Klikk på konverter, og last ned bildene enkeltvis eller sammen som ZIP. Filnavnet beholdes, bare filendelsen endres."
+        ]
+      }
+    ]
+  },
+  {
     "id": "formats",
     "h2": "Hvilket utdataformat bør du velge?",
     "blocks": [
@@ -40,6 +55,20 @@
           "De konverterte filene inneholder ikke de opprinnelige metadataene (kamera, GPS-posisjon). Det er bra for personvernet; behold HEIC-originalene hvis du trenger dem.",
           "Fra et Live Photo konverteres bare stillbildet."
         ]
+      }
+    ]
+  },
+  {
+    "id": "batch",
+    "h2": "Konverter mange bilder på én gang",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "Etter en reise eller en familiedag har du lett hundrevis av HEIC-bilder. Du kan legge dem til alle på én gang: de konverteres ett om gangen i en kø, slik at nettleseren ikke kjører seg fast på minnet. Hvert bilde har sin egen status, og én ødelagt fil stopper ikke resten. For store mengder finnes [massekonvertereren for HEIC](/no/batch-heic-converter)."
+      },
+      {
+        "t": "p",
+        "text": "Det finnes ingen fast grense for antall filer – minnet i enheten avgjør. En datamaskin klarer store porsjoner uten problemer, på en telefon er 20–50 bilder om gangen passende. Blir fanen treg eller lastes på nytt, konverter færre om gangen eller sett maksimal størrelse til 2048 px. Konverterte filer inneholder ingen GPS-posisjon eller kamerainformasjon, og av et Live Photo er bare stillbildet igjen."
       }
     ]
   },

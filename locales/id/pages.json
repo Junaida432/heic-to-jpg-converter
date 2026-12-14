@@ -2,16 +2,17 @@
   "/": {
     "slug": "",
     "path": "/id",
-    "title": "Konverter HEIC – HEIC ke JPG, PNG, WebP & PDF Gratis | HEIC2",
-    "description": "Ubah foto HEIC iPhone menjadi JPG, PNG, WebP, atau PDF di browser Anda. Foto tidak pernah meninggalkan perangkat. Konversi massal dan unduh ZIP – gratis.",
-    "h1": "Konversi foto HEIC ke JPG, PNG, WebP, atau PDF",
+    "title": "Konverter HEIC Online – HEIC ke JPG, PNG, WebP & PDF | HEIC2",
+    "description": "Ubah foto HEIC iPhone menjadi JPG, PNG, WebP, atau PDF secara online di browser. Tanpa instal program dan foto tidak diunggah. Mendukung konversi massal dan unduhan ZIP, gratis.",
+    "h1": "Konversi foto HEIC online ke JPG, PNG, WebP, atau PDF",
     "subheading": "Letakkan foto iPhone Anda di bawah. Foto dikonversi di perangkat Anda sehingga tidak ada yang diunggah – tanpa akun dan tanpa watermark.",
     "badge": "",
     "defaultFormat": "jpeg",
     "keywords": [
-      "konverter heic",
+      "konverter heic online",
       "heic ke jpg",
       "heic ke png",
+      "heic ke webp",
       "heic ke pdf",
       "foto iphone jpg"
     ],
@@ -20,32 +21,6 @@
       "Keluaran JPG, PNG, WebP, dan PDF",
       "Konversi massal dengan unduhan ZIP",
       "Kualitas dan ukuran maksimum dapat diatur"
-    ],
-    "faqs": [
-      {
-        "question": "Apa itu file HEIC?",
-        "answer": "HEIC adalah format gambar yang digunakan Apple secara bawaan sejak iOS 11. Format ini memakai kompresi HEVC sehingga pada kualitas visual serupa ukurannya lebih kecil daripada JPG, tetapi kompatibilitasnya lebih rendah."
-      },
-      {
-        "question": "Apakah foto saya diunggah ke server?",
-        "answer": "Tidak. File HEIC didekode dan dikodekan ulang di dalam browser Anda dengan WebAssembly. Anda dapat memeriksanya di tab Network pada alat pengembang: foto tidak dikirim ke mana pun."
-      },
-      {
-        "question": "Format apa yang sebaiknya saya pilih?",
-        "answer": "Jika ragu, pilih JPG karena terbuka di hampir semua tempat. Pilih PNG untuk salinan lossless, WebP untuk situs web, dan PDF bila membutuhkan dokumen."
-      },
-      {
-        "question": "Apakah konversi menurunkan kualitas?",
-        "answer": "JPG bersifat lossy sehingga sedikit detail dibuang. Pada kualitas 90–92% perbedaannya sulit dilihat. PNG mempertahankan piksel hasil dekode apa adanya."
-      },
-      {
-        "question": "Apakah file hasil konversi menyimpan lokasi dan data kamera?",
-        "answer": "Tidak. Foto digambar ulang dan dikodekan di browser, sehingga metadata seperti lokasi GPS dan model kamera tidak ikut terbawa."
-      },
-      {
-        "question": "Berapa banyak foto yang bisa dikonversi sekaligus?",
-        "answer": "Kami tidak membatasi; memori perangkat Andalah yang menentukan. Komputer mampu menangani kelompok besar, sedangkan di ponsel sebaiknya 20–50 foto per kali. Jika memori kurang, kurangi jumlah foto atau kecilkan ukuran maksimum."
-      }
     ],
     "tableData": [
       {
@@ -75,6 +50,334 @@
         "transparency": "Tidak",
         "compatibility": "Semua pembaca PDF",
         "bestFor": "Dokumen, formulir, cetak"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Apa itu file HEIC?",
+        "answer": "HEIC adalah format gambar yang digunakan Apple secara bawaan sejak iOS 11. Format ini memakai kompresi HEVC sehingga pada kualitas visual serupa ukurannya lebih kecil daripada JPG, tetapi kompatibilitasnya lebih rendah."
+      },
+      {
+        "question": "Apakah foto saya diunggah ke server?",
+        "answer": "Tidak. File HEIC didekode dan dikodekan ulang di dalam browser Anda dengan WebAssembly. Anda dapat memeriksanya di tab Network pada alat pengembang: foto tidak dikirim ke mana pun."
+      },
+      {
+        "question": "Format apa yang sebaiknya saya pilih?",
+        "answer": "Jika ragu, pilih JPG karena terbuka di hampir semua tempat. Pilih PNG untuk salinan lossless, WebP untuk situs web, dan PDF bila membutuhkan dokumen."
+      },
+      {
+        "question": "Apakah konversi menurunkan kualitas?",
+        "answer": "JPG bersifat lossy sehingga sedikit detail dibuang. Pada kualitas 90–92% perbedaannya sulit dilihat. PNG mempertahankan piksel hasil dekode apa adanya."
+      },
+      {
+        "question": "Apakah file hasil konversi menyimpan lokasi dan data kamera?",
+        "answer": "Tidak. Foto digambar ulang dan dikodekan di browser, sehingga metadata seperti lokasi GPS dan model kamera tidak ikut terbawa."
+      },
+      {
+        "question": "Berapa banyak foto yang bisa dikonversi sekaligus?",
+        "answer": "Kami tidak membatasi; memori perangkat Andalah yang menentukan. Komputer mampu menangani kelompok besar, sedangkan di ponsel sebaiknya 20–50 foto per kali. Jika memori kurang, kurangi jumlah foto atau kecilkan ukuran maksimum."
+      },
+      {
+        "question": "Bagaimana dengan Live Photo?",
+        "answer": "Hanya gambar diamnya yang dikonversi. Video pendek pendampingnya tidak ikut ke keluaran JPG, PNG, WebP, maupun PDF; simpan Live Photo asli bila videonya Anda perlukan."
+      },
+      {
+        "question": "Bisakah iPhone saya langsung memotret dalam JPG?",
+        "answer": "Bisa. Buka Pengaturan > Kamera > Format lalu pilih Paling Kompatibel; foto baru akan disimpan sebagai JPEG. Ukurannya lebih besar daripada HEIC, dan foto lama lebih praktis dikonversi di sini."
+      }
+    ]
+  },
+  "/heic-to-jpg": {
+    "slug": "heic-to-jpg",
+    "path": "/id/heic-to-jpg",
+    "title": "Konversi HEIC ke JPG Online – Gratis, Tanpa Unggah | HEIC2",
+    "description": "Konversi HEIC ke JPG online secara gratis. Foto diproses di browser dan tidak diunggah ke server. Kualitas bawaan 92%, mendukung konversi massal dan unduhan ZIP.",
+    "h1": "Konversi HEIC ke JPG online",
+    "subheading": "Ubah foto HEIC iPhone menjadi JPG yang terbuka di Windows, Android, kolom unggah situs web, dan layanan cetak. Konversi berlangsung di perangkat Anda, foto tidak keluar.",
+    "badge": "Paling populer",
+    "defaultFormat": "jpeg",
+    "keywords": [
+      "heic ke jpg",
+      "konversi heic ke jpg",
+      "heic ke jpeg",
+      "foto iphone jpg",
+      "heic ke jpg massal",
+      "heic to jpg"
+    ],
+    "features": [
+      "Keluaran JPG yang terbuka hampir di mana saja",
+      "Kualitas 50–100% (bawaan 92%)",
+      "Ukuran maksimum agar file lebih ringan",
+      "Konversi massal lalu simpan sebagai ZIP"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC (foto asli)",
+        "compression": "Berbasis HEVC, sangat efisien",
+        "transparency": "Didukung formatnya",
+        "compatibility": "Utamanya perangkat Apple; lingkungan lain mungkin butuh program tambahan",
+        "bestFor": "Menyimpan foto di iPhone"
+      },
+      {
+        "formatName": "JPG (hasil konversi)",
+        "compression": "Lossy (kualitas 50–100%)",
+        "transparency": "Tidak",
+        "compatibility": "Terbuka di hampir semua perangkat, aplikasi, dan printer",
+        "bestFor": "Berbagi, email, unggah, cetak"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Bisakah mengubah HEIC ke JPG tanpa menginstal program?",
+        "answer": "Bisa. Buka halaman ini di Chrome, Edge, Firefox, atau Safari, letakkan file .heic / .heif, lalu pilih JPG. Tidak perlu instal dan tidak perlu daftar akun."
+      },
+      {
+        "question": "Kualitas JPG sebaiknya berapa persen?",
+        "answer": "Bawaan 92% seimbang untuk pemakaian sehari-hari. Untuk lampiran email dan aplikasi pesan, 85% sudah cukup; 100% hanya bila Anda akan menyunting lagi, karena file menjadi jauh lebih besar."
+      },
+      {
+        "question": "Apakah JPG lebih besar daripada HEIC aslinya?",
+        "answer": "Biasanya ya. HEIC lebih efisien, sehingga pada kualitas visual serupa JPG terasa lebih berat. Bila ukuran penting, turunkan sedikit kualitasnya atau tetapkan ukuran maksimum."
+      },
+      {
+        "question": "Apakah JPG dan JPEG format yang berbeda?",
+        "answer": "Formatnya sama. Ekstensi .jpg dan .jpeg sama-sama dipakai, sisa zaman ketika ekstensi dibatasi tiga huruf. Alat ini menyimpan sebagai .jpg dan semua aplikasi bisa membukanya."
+      },
+      {
+        "question": "Bisakah iPhone langsung menyimpan JPG?",
+        "answer": "Buka Pengaturan > Kamera > Format dan pilih Paling Kompatibel; foto baru menjadi JPEG. Foto HEIC yang sudah terlanjur diambil tidak berubah, konversikan saja di sini."
+      },
+      {
+        "question": "Haruskah foto selalu dikonversi sebelum dikirim ke orang lain?",
+        "answer": "Tidak selalu. Saat berbagi dari iPhone lewat aplikasi, iOS sering mengirim versi yang kompatibel secara otomatis. Konversi terutama perlu bila Anda menyalin file asli ke komputer atau mengunggah ke situs yang menolak HEIC."
+      },
+      {
+        "question": "Bisakah saya memeriksa sendiri bahwa foto tidak diunggah?",
+        "answer": "Bisa. Buka alat pengembang di browser, tampilkan tab Network, lalu konversi sebuah foto; Anda tidak akan melihat foto dikirim ke mana pun. Seluruh proses selesai di dalam tab."
+      }
+    ]
+  },
+  "/heic-to-png": {
+    "slug": "heic-to-png",
+    "path": "/id/heic-to-png",
+    "title": "Konversi HEIC ke PNG Online – Lossless, Tanpa Unggah | HEIC2",
+    "description": "Konversi HEIC ke PNG online secara gratis. Foto tidak diunggah dan diproses di browser. Keluaran lossless untuk penyuntingan dan desain, mendukung konversi massal dan ZIP.",
+    "h1": "Konversi HEIC ke PNG online",
+    "subheading": "Ubah foto HEIC iPhone menjadi PNG lossless yang siap dipakai untuk penyuntingan dan desain. Konversi selesai di browser, foto tidak dikirim ke mana pun.",
+    "badge": "Lossless",
+    "defaultFormat": "png",
+    "keywords": [
+      "heic ke png",
+      "konversi heic ke png",
+      "heic ke png lossless",
+      "foto iphone png",
+      "heic ke png massal",
+      "heic to png"
+    ],
+    "features": [
+      "Keluaran PNG lossless (tanpa penggeser kualitas)",
+      "Langsung dipakai di Photoshop, Figma, Canva, dan sejenisnya",
+      "Ukuran maksimum untuk mengendalikan besar file",
+      "Konversi massal lalu simpan sebagai ZIP"
+    ],
+    "tableData": [
+      {
+        "formatName": "HEIC (foto asli)",
+        "compression": "Berbasis HEVC, sangat efisien",
+        "transparency": "Didukung formatnya",
+        "compatibility": "Utamanya perangkat Apple; lingkungan lain mungkin butuh program tambahan",
+        "bestFor": "Menyimpan foto di iPhone"
+      },
+      {
+        "formatName": "PNG (hasil konversi)",
+        "compression": "Lossless (DEFLATE)",
+        "transparency": "Ya (kanal alfa)",
+        "compatibility": "Terbuka di hampir semua perangkat, aplikasi, dan browser",
+        "bestFor": "Penyuntingan, grafis, salinan kerja lossless"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Kapan sebaiknya memilih PNG, bukan JPG?",
+        "answer": "Bila Anda akan melanjutkan penyuntingan, ingin menyimpan piksel hasil dekode tanpa kehilangan, atau alur kerja desain Anda meminta PNG. Untuk sekadar berbagi foto, JPG lebih ringan dan kompatibilitasnya sudah cukup."
+      },
+      {
+        "question": "Mengapa PNG jauh lebih besar daripada HEIC?",
+        "answer": "PNG menyimpan piksel tanpa kehilangan, sedangkan HEIC memakai kompresi lossy yang canggih. Foto yang disimpan sebagai PNG sering menjadi beberapa kali lipat ukuran HEIC atau JPG-nya."
+      },
+      {
+        "question": "Apakah konversi HEIC ke PNG benar-benar lossless?",
+        "answer": "PNG menyimpan persis piksel yang didekode dari HEIC, tanpa kehilangan tambahan. Namun HEIC itu sendiri sudah dikompresi saat pemotretan, jadi detail yang dibuang pada tahap itu tidak bisa kembali."
+      },
+      {
+        "question": "Apakah latar belakang menjadi transparan setelah menjadi PNG?",
+        "answer": "Tidak. Foto iPhone biasa tidak memiliki area transparan, jadi mengubahnya ke PNG tidak mengubah latar belakang. Keunggulan PNG bukan transparansi, melainkan penyimpanan tanpa kehilangan."
+      },
+      {
+        "question": "Apakah PNG punya pengaturan kualitas?",
+        "answer": "Tidak. Karena lossless, penggeser kualitas tidak ditampilkan. Untuk mengurangi ukuran, kecilkan fotonya lewat Ukuran maksimum."
+      },
+      {
+        "question": "Bisakah banyak file HEIC sekaligus menjadi PNG?",
+        "answer": "Bisa. Tambahkan file sebanyak yang mampu ditangani perangkat, konversi, lalu unduh semuanya sebagai satu ZIP. Karena PNG besar, di ponsel lebih baik mengonversi dalam kelompok kecil."
+      },
+      {
+        "question": "Apakah lokasi tetap tersimpan di PNG hasil konversi?",
+        "answer": "Tidak. Foto digambar ulang dan dikodekan di browser, sehingga metadata seperti lokasi GPS dan model kamera tidak ikut terbawa. Simpan HEIC asli bila Anda memerlukannya."
+      }
+    ]
+  },
+  "/heic-to-webp": {
+    "slug": "heic-to-webp",
+    "path": "/id/heic-to-webp",
+    "title": "Konversi HEIC ke WebP Online – Ringankan untuk Web | HEIC2",
+    "description": "Konversi HEIC ke WebP online secara gratis untuk meringankan gambar situs web dan blog Anda. Foto tidak diunggah dan diproses di browser. Mendukung konversi massal dan pengaturan kualitas.",
+    "h1": "Konversi HEIC ke WebP online",
+    "subheading": "Ubah foto HEIC iPhone menjadi WebP yang membuat situs web dan blog Anda terbuka lebih cepat. Konversi berlangsung di browser, foto tidak dikirim.",
+    "badge": "Untuk situs web",
+    "defaultFormat": "webp",
+    "keywords": [
+      "heic ke webp",
+      "konversi heic ke webp",
+      "heic ke webp online",
+      "foto iphone webp",
+      "heic ke webp massal",
+      "heic to webp"
+    ],
+    "features": [
+      "File lebih ringan daripada JPG, cocok untuk publikasi web",
+      "Kualitas dan ukuran maksimum dapat diatur",
+      "Bisa disimpan di Chrome, Edge, dan Firefox",
+      "Konversi massal lalu simpan sebagai ZIP"
+    ],
+    "tableData": [
+      {
+        "formatName": "JPG",
+        "compression": "Lossy",
+        "transparency": "Tidak",
+        "compatibility": "Hampir universal",
+        "bestFor": "Berbagi ke mana saja"
+      },
+      {
+        "formatName": "WebP",
+        "compression": "Lossy atau lossless (alat ini menyimpan lossy)",
+        "transparency": "Ya",
+        "compatibility": "Browser modern dan banyak aplikasi",
+        "bestFor": "Situs web, blog, toko online"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Mengapa HEIC dikonversi ke WebP?",
+        "answer": "WebP dirancang untuk web. Menurut Google, pada kualitas serupa ukurannya 25–34% lebih kecil daripada JPEG sehingga halaman bisa terbuka lebih cepat. Berguna saat Anda ingin memasang foto iPhone ke blog."
+      },
+      {
+        "question": "Browser apa saja yang bisa menyimpan WebP?",
+        "answer": "Chrome, Edge, dan Firefox bisa mengodekan WebP. Sebagian browser, terutama Safari, mungkin tidak bisa. Dalam keadaan itu alat akan memberi tahu; ganti browser atau pilih JPG maupun PNG."
+      },
+      {
+        "question": "Apakah WebP terbuka di mana saja?",
+        "answer": "Semua browser utama saat ini menampilkan WebP. Namun aplikasi lama, klien email, layanan cetak, dan sebagian program penyunting belum mendukungnya. Bila file harus pasti terbuka, simpan juga salinan JPG."
+      },
+      {
+        "question": "Kualitas berapa yang baik untuk web?",
+        "answer": "Untuk foto, 75–85% adalah rentang yang umum. Ukuran maksimum dengan sisi terpanjang 1600–2048 px sudah cukup untuk kebanyakan tata letak."
+      },
+      {
+        "question": "WebP yang disimpan lossy atau lossless?",
+        "answer": "WebP lossy yang memakai penggeser kualitas. Bila perlu salinan lossless, pilih PNG."
+      },
+      {
+        "question": "Apakah WebP membantu SEO?",
+        "answer": "Gambar yang lebih ringan membuat halaman lebih cepat, dan kecepatan muat adalah salah satu sinyal yang dilihat Google. Ukuran gambar saja tidak menaikkan peringkat, tetapi menghilangkan satu penyebab umum lambatnya halaman."
+      },
+      {
+        "question": "Apakah informasi GPS tetap ada di WebP hasil konversi?",
+        "answer": "Tidak. Metadata tidak ikut terbawa, jadi foto bisa dipasang di situs tanpa informasi lokasi."
+      }
+    ]
+  },
+  "/batch-heic-converter": {
+    "slug": "batch-heic-converter",
+    "path": "/id/batch-heic-converter",
+    "title": "Konverter HEIC Massal Online – Konversi Banyak Foto | HEIC2",
+    "description": "Konversi banyak foto HEIC menjadi JPG, PNG, WebP, atau PDF secara massal. Semuanya berjalan di browser dan foto tidak diunggah. Unduh hasilnya sebagai satu ZIP.",
+    "h1": "Konversi foto HEIC secara massal online",
+    "subheading": "Tambahkan satu folder penuh foto iPhone, konversi bersama-sama, dan terima sebagai satu ZIP. File tidak keluar dari perangkat Anda.",
+    "badge": "Massal & ZIP",
+    "defaultFormat": "jpeg",
+    "keywords": [
+      "konverter heic massal",
+      "heic ke jpg massal",
+      "konversi banyak file heic",
+      "heic jpg batch",
+      "konversi heic zip",
+      "batch heic converter"
+    ],
+    "features": [
+      "Menambahkan banyak file sekaligus",
+      "Kemajuan per file; satu gagal, sisanya tetap jalan",
+      "Unduh hasil sebagai satu ZIP",
+      "Format, kualitas, dan ukuran berlaku untuk seluruh kelompok"
+    ],
+    "tableData": [
+      {
+        "formatName": "JPG",
+        "compression": "Lossy",
+        "transparency": "Tidak",
+        "compatibility": "Hampir universal",
+        "bestFor": "Kebanyakan konversi massal"
+      },
+      {
+        "formatName": "PNG",
+        "compression": "Lossless",
+        "transparency": "Ya",
+        "compatibility": "Hampir universal",
+        "bestFor": "Kelompok penyuntingan (file besar)"
+      },
+      {
+        "formatName": "WebP",
+        "compression": "Lossy",
+        "transparency": "Ya",
+        "compatibility": "Browser modern",
+        "bestFor": "Kelompok gambar situs web"
+      },
+      {
+        "formatName": "PDF",
+        "compression": "JPEG di dalam PDF",
+        "transparency": "Tidak",
+        "compatibility": "Semua pembaca PDF",
+        "bestFor": "Satu dokumen gabungan"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Berapa foto HEIC yang bisa dikonversi sekaligus?",
+        "answer": "Kami tidak membatasi jumlahnya. Batas sebenarnya ditentukan memori perangkat: laptop atau komputer meja sanggup menangani kelompok besar, sedangkan di ponsel 20–50 foto per kali terasa nyaman. Bila tab melambat atau memuat ulang, kurangi jumlah fotonya."
+      },
+      {
+        "question": "Apakah foto dikonversi bersamaan?",
+        "answer": "Tidak, satu per satu secara berurutan. Mengonversi foto membutuhkan banyak memori, jadi antrean menjaga browser tetap stabil. Status tiap file terlihat dan satu kegagalan tidak menghentikan sisanya."
+      },
+      {
+        "question": "Bagaimana memilih satu folder sekaligus?",
+        "answer": "Klik Pilih file, buka foldernya, tekan Ctrl+A (⌘+A di Mac) untuk memilih semua lalu konfirmasi. File terpilih juga bisa diseret bersama-sama ke kotak."
+      },
+      {
+        "question": "Bagaimana mengunduh semua foto hasil konversi?",
+        "answer": "Gunakan tombol Unduh semua (ZIP). ZIP berisi semua file hasil konversi. Bila ada dua foto bernama sama, yang kedua disimpan dengan tambahan (2) agar tidak tertimpa."
+      },
+      {
+        "question": "Bisakah satu kelompok digabung menjadi satu PDF?",
+        "answer": "Bisa. Pilih PDF sebagai format dan nyalakan Gabungkan semua foto menjadi satu PDF. Urutan halaman mengikuti urutan daftar."
+      },
+      {
+        "question": "Bagaimana mempercepat kelompok yang besar?",
+        "answer": "Tetapkan ukuran maksimum seperti 2048 px; foto yang lebih kecil dikodekan lebih cepat dan unduhannya lebih ringan. Tutup tab berat lain, dan di ponsel jaga layar tetap menyala selama kelompok berjalan."
+      },
+      {
+        "question": "Pada konversi massal, apakah foto tetap tidak diunggah?",
+        "answer": "Tetap tidak. Sebanyak apa pun fotonya, proses selesai di dalam tab browser. Anda bisa melihat di tab Network pada alat pengembang bahwa foto tidak dikirim."
       }
     ]
   }

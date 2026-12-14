@@ -1,5 +1,20 @@
 [
   {
+    "id": "schritte",
+    "h2": "HEIC online umwandeln, in vier Schritten",
+    "blocks": [
+      {
+        "t": "ol",
+        "items": [
+          "Ziehen Sie Ihre .heic- oder .heif-Fotos in das Feld oben auf der Seite oder klicken Sie, um sie auf Ihrem Gerät auszuwählen.",
+          "Wählen Sie das Ausgabeformat: JPG zum Teilen, PNG zur Bearbeitung, WebP für eine Website, PDF für ein Dokument.",
+          "Passen Sie Qualität oder maximale Größe an, wenn Sie möchten – sonst passen die Standards für die meisten Fotos.",
+          "Starten Sie die Umwandlung und laden Sie jede Datei einzeln oder alle als ZIP herunter. Keine Installation, kein Konto."
+        ]
+      }
+    ]
+  },
+  {
     "id": "privacy",
     "h2": "Ihre Fotos verlassen Ihr Gerät nicht",
     "blocks": [
@@ -25,6 +40,10 @@
           "**WebP**: kleinere Dateien für Websites und Blogs; manche Browser, etwa Safari, können WebP eventuell nicht speichern.",
           "**PDF**: zum Versenden oder Drucken von Fotos als Dokument; mehrere Fotos lassen sich in einem PDF bündeln."
         ]
+      },
+      {
+        "t": "p",
+        "text": "Wenn Sie unsicher sind, fangen Sie mit [JPG](/de/heic-to-jpg) an: Das kann fast jeder öffnen. [PNG](/de/heic-to-png) heben Sie sich für Bilder auf, die Sie weiter bearbeiten, [WebP](/de/heic-to-webp) für alles, was online veröffentlicht wird."
       }
     ]
   },
@@ -35,7 +54,7 @@
       {
         "t": "ul",
         "items": [
-          "Stellen Sie JPG auf 90–92 %: Bei 100 % wird die Datei deutlich größer, ohne sichtbaren Unterschied.",
+          "Stellen Sie JPG auf 90–92 %: Auf dem Maximum wird die Datei deutlich größer, ohne sichtbaren Unterschied.",
           "Für kleinere Dateien wählen Sie eine „Maximale Größe“ von 2048 px.",
           "Die umgewandelten Dateien enthalten keine Original-Metadaten (Kamera, GPS-Standort). Das schützt die Privatsphäre; bewahren Sie das HEIC-Original auf, wenn Sie diese Daten brauchen.",
           "Von einem Live Photo wird nur das Standbild umgewandelt."

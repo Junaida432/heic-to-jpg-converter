@@ -14,6 +14,21 @@
     ]
   },
   {
+    "id": "steps",
+    "h2": "Chuyển đổi xong trong bốn bước",
+    "blocks": [
+      {
+        "t": "ol",
+        "items": [
+          "Thả tệp .heic / .heif vào ô ở trên, hoặc chọn bằng nút Chọn tệp.",
+          "Chọn định dạng đầu ra (JPG, PNG, WebP, PDF) và chỉnh chất lượng cùng kích thước tối đa nếu cần.",
+          "Nhấn Chuyển đổi. Ảnh được xử lý lần lượt từng tấm và trạng thái của từng tệp đều hiển thị.",
+          "Tải từng tấm, hoặc lưu tất cả bằng nút Tải tất cả (ZIP). Tên tệp giữ nguyên, chỉ phần mở rộng thay đổi."
+        ]
+      }
+    ]
+  },
+  {
     "id": "formats",
     "h2": "Nên chọn định dạng đầu ra nào?",
     "blocks": [
@@ -54,6 +69,21 @@
           "Chuyển ít ảnh hơn mỗi lần hoặc giảm kích thước tối đa – ảnh rất lớn có thể vượt quá bộ nhớ điện thoại.",
           "Kiểm tra tệp có thật là HEIC không, chứ không phải tệp bị đổi tên hoặc sao chép dở.",
           "Nếu vẫn lỗi, [liên hệ chúng tôi](/contact) và cho biết trình duyệt cùng hệ điều hành."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tools",
+    "h2": "Trang chuyển đổi theo nhu cầu",
+    "blocks": [
+      {
+        "t": "ul",
+        "items": [
+          "[HEIC sang JPG](/vi/heic-to-jpg): để chia sẻ, gửi email, in ấn; chưa chắc chắn thì bắt đầu từ JPG.",
+          "[HEIC sang PNG](/vi/heic-to-png): bản sao không giảm chất lượng để chỉnh sửa tiếp.",
+          "[HEIC sang WebP](/vi/heic-to-webp): làm website và blog nhẹ hơn.",
+          "[Chuyển HEIC hàng loạt](/vi/batch-heic-converter): chuyển cả thư mục rồi nhận về một tệp ZIP."
         ]
       }
     ]

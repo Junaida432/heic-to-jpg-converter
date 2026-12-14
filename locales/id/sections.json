@@ -14,6 +14,21 @@
     ]
   },
   {
+    "id": "steps",
+    "h2": "Konversi selesai dalam empat langkah",
+    "blocks": [
+      {
+        "t": "ol",
+        "items": [
+          "Letakkan file .heic / .heif ke kotak di atas, atau pilih lewat tombol Pilih file.",
+          "Pilih format keluaran (JPG, PNG, WebP, PDF) dan atur kualitas serta ukuran maksimum bila perlu.",
+          "Klik Konversi. Foto diproses satu per satu secara berurutan dan status tiap file terlihat.",
+          "Unduh satu per satu, atau simpan semuanya lewat Unduh semua (ZIP). Nama file tetap sama, hanya ekstensinya yang berubah."
+        ]
+      }
+    ]
+  },
+  {
     "id": "formats",
     "h2": "Format keluaran mana yang dipilih?",
     "blocks": [
@@ -54,6 +69,21 @@
           "Konversi lebih sedikit foto sekaligus atau kecilkan ukuran maksimum – foto yang sangat besar dapat melebihi memori ponsel.",
           "Pastikan file benar-benar HEIC, bukan file yang diganti namanya atau hanya tersalin sebagian.",
           "Jika masih gagal, [hubungi kami](/contact) dengan menyebutkan browser dan sistem operasi Anda."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tools",
+    "h2": "Halaman konversi menurut kebutuhan",
+    "blocks": [
+      {
+        "t": "ul",
+        "items": [
+          "[HEIC ke JPG](/id/heic-to-jpg): untuk berbagi, email, dan cetak; kalau ragu mulai dari JPG.",
+          "[HEIC ke PNG](/id/heic-to-png): salinan lossless untuk penyuntingan lanjutan.",
+          "[HEIC ke WebP](/id/heic-to-webp): membuat situs web dan blog lebih ringan.",
+          "[Konverter HEIC massal](/id/batch-heic-converter): konversi satu folder sekaligus dan terima sebagai ZIP."
         ]
       }
     ]

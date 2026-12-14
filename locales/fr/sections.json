@@ -1,5 +1,20 @@
 [
   {
+    "id": "etapes",
+    "h2": "Convertir un HEIC en ligne, en quatre étapes",
+    "blocks": [
+      {
+        "t": "ol",
+        "items": [
+          "Déposez vos photos .heic ou .heif dans le cadre en haut de page, ou cliquez pour les sélectionner sur votre appareil.",
+          "Choisissez le format de sortie : JPG pour partager, PNG pour retoucher, WebP pour un site, PDF pour un document.",
+          "Ajustez la qualité ou la taille maximale si vous le souhaitez — sinon, les réglages par défaut conviennent à la plupart des photos.",
+          "Lancez la conversion, puis téléchargez chaque fichier ou l’ensemble en ZIP. Aucune installation, aucun compte."
+        ]
+      }
+    ]
+  },
+  {
     "id": "privacy",
     "h2": "Vos photos ne quittent pas votre appareil",
     "blocks": [
@@ -25,6 +40,10 @@
           "**WebP** : fichiers plus légers pour sites web et blogs ; certains navigateurs, comme Safari, peuvent ne pas pouvoir l’enregistrer.",
           "**PDF** : pour envoyer ou imprimer des photos sous forme de document ; plusieurs photos peuvent être regroupées dans un seul PDF."
         ]
+      },
+      {
+        "t": "p",
+        "text": "Si vous hésitez, commencez par le [JPG](/fr/heic-to-jpg) : c’est le format que presque tout le monde peut ouvrir. Réservez le [PNG](/fr/heic-to-png) aux images que vous allez retravailler, et le [WebP](/fr/heic-to-webp) à celles que vous publiez en ligne."
       }
     ]
   },
@@ -35,7 +54,7 @@
       {
         "t": "ul",
         "items": [
-          "Réglez le JPG entre 90 et 92 % : à 100 %, le fichier grossit nettement pour une différence à peine visible.",
+          "Réglez le JPG entre 90 et 92 % : au maximum, le fichier grossit nettement pour une différence à peine visible.",
           "Pour des fichiers plus légers, choisissez une « Taille maximale » de 2048 px.",
           "Les fichiers convertis ne contiennent pas les métadonnées d’origine (appareil, position GPS). C’est bon pour la vie privée ; conservez le HEIC d’origine si vous en avez besoin.",
           "Pour une Live Photo, seule l’image fixe est convertie."

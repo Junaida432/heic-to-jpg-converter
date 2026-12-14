@@ -30,7 +30,7 @@ export const SUPPORTED_LANGUAGES: LanguageInfo[] = [
   { id: 'th', code: 'th', name: 'Thai', localName: 'ไทย', flag: '🇹🇭', dir: 'ltr' }
 ];
 
-/** Languages that only have a translated home page (see i18n/packs). */
+/** Languages with translated converter pages but no translated legal pages. */
 export const PACK_LANGS: readonly SupportedLang[] = ['ja', 'ko', 'tr', 'id', 'vi', 'ur', 'tw', 'nl', 'pl', 'sv', 'da', 'no', 'fi', 'he', 'cs', 'hu', 'el', 'th'];
 
 /** True when the language has translated tool pages and legal pages, not just a home page. */
@@ -130,7 +130,8 @@ export const GUIDE_SLUG_REGISTRY: { slugs: string[] } = { slugs: [] };
 
 export function isRouteAvailable(lang: SupportedLang, routeKey: string): boolean {
   if (lang === 'en') return true;
-  if (!hasSubpages(lang)) return routeKey === '/';
+  // Every language has the converter pages; legal pages exist only in full locales.
+  if (!hasSubpages(lang)) return (MULTILINGUAL_TOOL_ROUTES as readonly string[]).includes(routeKey);
   return (
     (MULTILINGUAL_TOOL_ROUTES as readonly string[]).includes(routeKey) ||
     (STATIC_ROUTES as readonly string[]).includes(routeKey)

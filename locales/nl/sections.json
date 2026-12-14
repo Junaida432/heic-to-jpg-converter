@@ -14,6 +14,21 @@
     ]
   },
   {
+    "id": "steps",
+    "h2": "Zo zet je HEIC-foto's online om",
+    "blocks": [
+      {
+        "t": "ol",
+        "items": [
+          "Sleep je .heic- of .heif-bestanden in het vak hierboven, of kies ze via de knop op je apparaat.",
+          "Kies het uitvoerformaat: JPG om te delen, PNG als je verder wilt bewerken, WebP voor een website en PDF voor een document.",
+          "Stel zo nodig de kwaliteit in (JPG staat standaard op 92%) of een maximale afmeting voor kleinere bestanden.",
+          "Klik op converteren en download de foto's los of samen als ZIP. De bestandsnaam blijft gelijk, alleen de extensie verandert."
+        ]
+      }
+    ]
+  },
+  {
     "id": "formats",
     "h2": "Welk uitvoerformaat kies je?",
     "blocks": [
@@ -40,6 +55,20 @@
           "De geconverteerde bestanden bevatten de oorspronkelijke metagegevens (camera, gps-locatie) niet. Dat is goed voor je privacy; bewaar de HEIC-originelen als je ze nodig hebt.",
           "Van een Live Photo wordt alleen de stilstaande afbeelding geconverteerd."
         ]
+      }
+    ]
+  },
+  {
+    "id": "batch",
+    "h2": "Veel foto's in één keer omzetten",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "Na een vakantie of familiedag heb je al snel honderden HEIC-foto's. Je kunt ze in één keer toevoegen: ze worden netjes één voor één in een wachtrij omgezet, zodat je browser niet vastloopt op geheugen. Elke foto heeft een eigen status en één mislukt bestand houdt de rest niet tegen. Voor grote aantallen is er de [bulk-HEIC-converter](/nl/batch-heic-converter)."
+      },
+      {
+        "t": "p",
+        "text": "Er is geen vast maximumaantal; het geheugen van je apparaat bepaalt wat kan. Een computer verwerkt grote batches makkelijk, op een telefoon werkt 20–50 foto's per keer prettiger. Wordt het tabblad traag, zet dan minder foto's tegelijk om of stel een maximale afmeting van 2048 px in. Omgezette bestanden bevatten geen GPS-locatie of cameragegevens, en van een Live Photo blijft alleen het stilstaande beeld over."
       }
     ]
   },

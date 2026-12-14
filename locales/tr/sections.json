@@ -14,6 +14,21 @@
     ]
   },
   {
+    "id": "steps",
+    "h2": "Dönüştürme dört adımda biter",
+    "blocks": [
+      {
+        "t": "ol",
+        "items": [
+          "Dönüştüreceğiniz .heic / .heif dosyalarını yukarıdaki kutuya bırakın ya da Dosya seç ile işaretleyin.",
+          "Çıktı biçimini (JPG, PNG, WebP, PDF) seçin; gerekirse kaliteyi ve en büyük boyutu ayarlayın.",
+          "Dönüştür'e tıklayın. Fotoğraflar tek tek, sırayla işlenir ve her dosyanın durumu görünür.",
+          "Tek tek indirin ya da Tümünü indir (ZIP) ile hepsini birden kaydedin. Dosya adı aynı kalır, yalnızca uzantı değişir."
+        ]
+      }
+    ]
+  },
+  {
     "id": "formats",
     "h2": "Hangi çıktı biçimini seçmeli?",
     "blocks": [
@@ -54,6 +69,21 @@
           "Bir seferde daha az fotoğraf dönüştürün veya en büyük boyutu küçültün; çok büyük fotoğraflar telefon belleğini aşabilir.",
           "Dosyanın gerçekten HEIC olduğunu, yeniden adlandırılmış veya yarım kopyalanmış olmadığını kontrol edin.",
           "Yine olmuyorsa tarayıcınızı ve işletim sisteminizi belirterek [bize yazın](/contact)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tools",
+    "h2": "Kullanım amacına göre dönüştürme sayfaları",
+    "blocks": [
+      {
+        "t": "ul",
+        "items": [
+          "[HEIC'den JPG'ye](/tr/heic-to-jpg): paylaşım, e-posta ve baskı için; kararsızsanız JPG'den başlayın.",
+          "[HEIC'den PNG'ye](/tr/heic-to-png): düzenlemeye devam edeceğiniz kayıpsız kopya için.",
+          "[HEIC'den WebP'ye](/tr/heic-to-webp): web sitenizi ve blogunuzu hafifletmek için.",
+          "[Toplu HEIC dönüştürücü](/tr/batch-heic-converter): klasörün tamamını dönüştürüp ZIP ile alın."
         ]
       }
     ]

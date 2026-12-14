@@ -14,6 +14,21 @@
     ]
   },
   {
+    "id": "steps",
+    "h2": "Cómo convertir una foto HEIC",
+    "blocks": [
+      {
+        "t": "ol",
+        "items": [
+          "Arrastra tus fotos .heic o .heif al recuadro de arriba, o selecciónalas desde tu dispositivo.",
+          "Elige el formato de salida: JPG para compartir, PNG para editar, WebP para la web o PDF como documento.",
+          "Ajusta la calidad o el tamaño máximo si quieres archivos más ligeros; si no, deja los valores por defecto.",
+          "Pulsa Convertir y descarga cada foto o todas juntas en un ZIP."
+        ]
+      }
+    ]
+  },
+  {
     "id": "formats",
     "h2": "¿Qué formato de salida elegir?",
     "blocks": [
@@ -40,6 +55,20 @@
           "Los archivos convertidos no incluyen los metadatos originales (cámara, ubicación GPS). Es bueno para la privacidad; conserva el HEIC original si los necesitas.",
           "De una Live Photo solo se convierte la imagen fija."
         ]
+      }
+    ]
+  },
+  {
+    "id": "batch",
+    "h2": "Muchas fotos a la vez, sin prisa pero sin pausa",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "Puedes añadir una carpeta entera de fotos: se convierten una a una, en cola, porque cada conversión consume mucha memoria y así el navegador no se cae. No ponemos un límite de archivos; lo marca tu dispositivo, así que en el móvil conviene ir en tandas de 20 a 50 fotos. Al terminar, un solo ZIP reúne todos los resultados con sus nombres originales."
+      },
+      {
+        "t": "note",
+        "text": "¿Quieres comprobar que no se sube nada? Abre las herramientas de desarrollo, entra en la pestaña Red (Network) y convierte una foto: no verás ninguna subida con tu imagen."
       }
     ]
   },
