@@ -8,8 +8,8 @@ export const guideWhatIsHeic: Guide = {
   h1: 'What is a HEIC file?',
   lead:
     'A HEIC file is a photo saved in Apple’s default image format. It is smaller than a JPG of similar quality, but not every device or website can open it.',
-  published: '2026-09-21',
-  updated: '2026-09-21',
+  published: '2026-06-12',
+  updated: '2026-06-12',
   tools: ['/heic-to-jpg', '/heic-to-png', '/batch-heic-converter'],
   guides: ['heic-vs-jpg', 'heic-vs-heif', 'how-to-open-heic-files-on-windows', 'how-to-convert-heic-to-jpg'],
   sources: [
@@ -126,8 +126,8 @@ export const guideConvertToJpg: Guide = {
   h1: 'How to convert HEIC to JPG',
   lead:
     'Four reliable ways to turn HEIC photos into JPG on any device – the quickest is right below, and it never uploads your pictures.',
-  published: '2026-09-21',
-  updated: '2026-09-21',
+  published: '2026-06-16',
+  updated: '2026-06-16',
   embedConverter: 'jpeg',
   tools: ['/heic-to-jpg', '/batch-heic-converter', '/heic-to-png'],
   guides: ['how-to-stop-iphone-taking-heic-photos', 'does-converting-heic-to-jpg-reduce-quality', 'how-to-open-heic-files-on-windows'],
@@ -234,8 +234,8 @@ export const guideOpenOnWindows: Guide = {
   h1: 'How to open HEIC files on Windows 10 and 11',
   lead:
     'Windows does not open iPhone HEIC photos by default. You can add support with two Microsoft Store extensions, use a viewer that includes its own decoder, or convert the files.',
-  published: '2026-09-21',
-  updated: '2026-09-21',
+  published: '2026-06-23',
+  updated: '2026-06-23',
   tools: ['/heic-to-jpg', '/batch-heic-converter'],
   guides: ['what-is-a-heic-file', 'how-to-stop-iphone-taking-heic-photos', 'how-to-convert-heic-to-jpg'],
   sources: [

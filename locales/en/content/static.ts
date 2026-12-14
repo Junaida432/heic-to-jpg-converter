@@ -20,7 +20,7 @@ export const EN_STATIC: Record<'privacy-policy' | 'terms' | 'about' | 'contact',
     badge: 'About',
     summary:
       'HEIC2 converts iPhone HEIC photos to JPG, PNG, WebP and PDF inside your browser, so your pictures never have to be uploaded.',
-    updated: SITE.contentUpdated,
+    updated: '2026-06-02',
     sections: [
       {
         id: 'why',
@@ -69,7 +69,7 @@ export const EN_STATIC: Record<'privacy-policy' | 'terms' | 'about' | 'contact',
             items: [
               '**libheif** (LGPL-3.0), used through the **heic-to** package, decodes HEIC/HEIF images.',
               '**JSZip** creates the ZIP downloads.',
-              '**React** and **Vite** power the interface and build.'
+              '**Next.js** and **React** power the pages and interface.'
             ]
           },
           {
@@ -98,7 +98,7 @@ export const EN_STATIC: Record<'privacy-policy' | 'terms' | 'about' | 'contact',
       'Contact HEIC2 for help with a HEIC file that will not convert, to report a mistake in a guide, or to suggest a feature.',
     badge: 'Contact',
     summary: 'Email us about a file that will not convert, a mistake in a guide, or an idea for the tool.',
-    updated: SITE.contentUpdated,
+    updated: '2026-06-03',
     sections: [
       {
         id: 'email',
@@ -154,7 +154,7 @@ export const EN_STATIC: Record<'privacy-policy' | 'terms' | 'about' | 'contact',
     badge: 'Privacy',
     summary:
       'Your photos are converted on your device and are never uploaded. Anonymous usage analytics load only if you accept them.',
-    updated: SITE.contentUpdated,
+    updated: '2026-06-04',
     sections: [
       {
         id: 'photos',
@@ -248,7 +248,7 @@ export const EN_STATIC: Record<'privacy-policy' | 'terms' | 'about' | 'contact',
       'The terms for using HEIC2, a free in-browser HEIC converter: acceptable use, your responsibility for your files, and the no-warranty disclaimer.',
     badge: 'Terms',
     summary: 'HEIC2 is free to use. These terms explain what you can expect from it and what we cannot promise.',
-    updated: SITE.contentUpdated,
+    updated: '2026-06-05',
     sections: [
       {
         id: 'acceptance',

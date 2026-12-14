@@ -8,8 +8,8 @@ export const guideHeicVsJpg: Guide = {
   h1: 'HEIC vs JPG: which format should you use?',
   lead:
     'HEIC is more efficient; JPG is more compatible. Here is a plain comparison, and a simple rule for choosing.',
-  published: '2026-09-21',
-  updated: '2026-09-21',
+  published: '2026-06-30',
+  updated: '2026-06-30',
   tools: ['/heic-to-jpg', '/heic-to-png', '/heic-to-webp'],
   guides: ['what-is-a-heic-file', 'does-converting-heic-to-jpg-reduce-quality', 'how-to-stop-iphone-taking-heic-photos'],
   sources: [
@@ -109,8 +109,8 @@ export const guideStopHeic: Guide = {
   h1: 'How to stop your iPhone taking HEIC photos',
   lead:
     'You can make the camera save JPEG instead of HEIC, and separately tell iOS to convert photos when you copy them to a computer. These are the steps and what you give up.',
-  published: '2026-09-21',
-  updated: '2026-09-21',
+  published: '2026-07-07',
+  updated: '2026-07-07',
   tools: ['/heic-to-jpg', '/batch-heic-converter'],
   guides: ['what-is-a-heic-file', 'heic-vs-jpg', 'how-to-convert-heic-to-jpg'],
   sources: [
@@ -219,8 +219,8 @@ export const guideQuality: Guide = {
   h1: 'Does converting HEIC to JPG reduce quality?',
   lead:
     'Technically yes – JPG is lossy, so the photo is compressed a second time. In practice, at 90–92% quality the difference is very hard to see. Here is what actually changes.',
-  published: '2026-09-21',
-  updated: '2026-09-21',
+  published: '2026-07-14',
+  updated: '2026-07-14',
   tools: ['/heic-to-jpg', '/heic-to-png'],
   guides: ['heic-vs-jpg', 'how-to-convert-heic-to-jpg'],
   sources: [

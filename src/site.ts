@@ -9,8 +9,8 @@ export const SITE = {
   founder: 'Faraz Qaisrani',
   /** Fixed value so server-rendered and hydrated markup always match. */
   copyrightYear: 2026,
-  /** ISO date of the last substantive content update (used in sitemap + Article schema). */
-  contentUpdated: '2026-09-21',
+  /** Fallback sitemap date for any route without its own entry in src/dates.ts. */
+  contentUpdated: '2026-08-04',
   gaMeasurementId: 'G-51PHPP8XMR',
   ogImage: 'https://www.heic2.tools/og.png'
 } as const;
