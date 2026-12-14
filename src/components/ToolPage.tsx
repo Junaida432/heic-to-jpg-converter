@@ -9,6 +9,7 @@ import { FaqSection } from './FaqSection';
 import { Prose, Sections } from './LongForm';
 import { RelatedLinks } from './RelatedLinks';
 import { TOOL_LONG_FORM } from '@locales/en/content/tools';
+import { pageDate, formatDate } from '../dates';
 
 export const ToolPage: React.FC<{ lang: SupportedLang; routeKey: string }> = ({ lang, routeKey }) => {
   const cfg = getConfig(lang, routeKey);
@@ -32,6 +33,11 @@ export const ToolPage: React.FC<{ lang: SupportedLang; routeKey: string }> = ({ 
         )}
         <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 leading-[1.1]">{cfg.h1}</h1>
         <p className="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed">{cfg.subheading}</p>
+        {lang === 'en' && pageDate(routeKey) && (
+          <p className="mt-3 text-xs text-slate-400">
+            Updated <time dateTime={pageDate(routeKey)}>{formatDate(pageDate(routeKey)!)}</time>
+          </p>
+        )}
       </div>
 
       <ConverterWidget key={`${lang}-${routeKey}`} defaultFormat={cfg.defaultFormat} ui={cs.ui} w={cs.w} />

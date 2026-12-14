@@ -8,8 +8,8 @@ export const guideHeicToPdf: Guide = {
   h1: 'How to convert HEIC to PDF',
   lead:
     'Turn one HEIC photo – or a whole set – into a PDF. The browser tool below works on any device; built-in options for Mac, Windows and iPhone follow.',
-  published: '2026-09-21',
-  updated: '2026-09-21',
+  published: '2026-07-21',
+  updated: '2026-07-21',
   embedConverter: 'pdf',
   tools: ['/heic-to-pdf', '/heic-to-jpg', '/batch-heic-converter'],
   guides: ['how-to-convert-heic-to-jpg', 'how-to-open-heic-files-on-windows'],
@@ -107,8 +107,8 @@ export const guideOpenOnAndroid: Guide = {
   h1: 'How to open HEIC files on Android',
   lead:
     'Since Android 9, the system can decode HEIF images, so many phones open HEIC photos without extra apps. Older phones and some gallery apps still cannot – here is what to try.',
-  published: '2026-09-21',
-  updated: '2026-09-21',
+  published: '2026-07-28',
+  updated: '2026-07-28',
   tools: ['/heic-to-jpg', '/batch-heic-converter'],
   guides: ['what-is-a-heic-file', 'how-to-convert-heic-to-jpg'],
   sources: [
@@ -187,8 +187,8 @@ export const guideHeicVsHeif: Guide = {
   h1: 'HEIC vs HEIF: what is the difference?',
   lead:
     'HEIF is the container standard; HEIC is what Apple calls a HEIF file whose picture is compressed with HEVC. Most of the time you can treat them as the same thing when converting.',
-  published: '2026-09-21',
-  updated: '2026-09-21',
+  published: '2026-08-04',
+  updated: '2026-08-04',
   tools: ['/heic-to-jpg', '/heic-to-png'],
   guides: ['what-is-a-heic-file', 'heic-vs-jpg'],
   sources: [

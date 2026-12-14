@@ -112,6 +112,8 @@ async function main() {
   await expect('/zh', 308, '/cn');
   await expect('/zh/heic-to-jpg', 308, '/cn/heic-to-jpg');
   await expect('/ja/heic-to-jpg', 404);
+  await expect('/heic-to-jpeg', 308, '/heic-to-jpg');
+  await expect('/privacy', 308, '/privacy-policy');
 
   console.log('English pages – visible words:');
   for (const w of wordCounts.filter((x) => !/^\/(cn|es|fr|de|ru|ar|it|pt|ja|ko|tr|id|vi|ur|tw|nl|pl|sv|da|no|fi|he|cs|hu|el|th)(\/|$)/.test(x.path))) console.log(`  ${String(w.words).padStart(5)}  ${w.path}`);

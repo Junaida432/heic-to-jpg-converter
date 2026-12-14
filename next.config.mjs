@@ -32,7 +32,15 @@ const nextConfig = {
       { source: '/en/:path*', destination: '/:path*', permanent: true },
       // Chinese lives under /cn; /zh is the code people guess, so send it there
       { source: '/zh', destination: '/cn', permanent: true },
-      { source: '/zh/:path*', destination: '/cn/:path*', permanent: true }
+      { source: '/zh/:path*', destination: '/cn/:path*', permanent: true },
+      // Older/guessed spellings of pages that already exist
+      { source: '/heic-to-jpeg', destination: '/heic-to-jpg', permanent: true },
+      { source: '/convert-heic-to-jpg', destination: '/heic-to-jpg', permanent: true },
+      { source: '/convert-heic-to-png', destination: '/heic-to-png', permanent: true },
+      { source: '/convert-heic-to-webp', destination: '/heic-to-webp', permanent: true },
+      { source: '/convert-heic-to-pdf', destination: '/heic-to-pdf', permanent: true },
+      { source: '/privacy', destination: '/privacy-policy', permanent: true },
+      { source: '/terms-of-service', destination: '/terms', permanent: true }
     ];
   },
 

@@ -1,6 +1,7 @@
 import { FaqItem, RouteSeoConfig } from './types';
 import { Guide } from './content/types';
 import { SITE, absoluteUrl } from './site';
+import { pageDate } from './dates';
 
 const ORG_ID = `${SITE.url}/#organization`;
 const SITE_ID = `${SITE.url}/#website`;
@@ -31,6 +32,8 @@ export function webSiteNode() {
 
 /** Honest application markup: no ratings or reviews unless real ones are shown on the page. */
 export function webApplicationNode(config: RouteSeoConfig, path: string, inLanguage: string) {
+  const routeKey = path.replace(/^\/[a-z]{2}(?=\/|$)/, '') || '/';
+  const date = pageDate(routeKey);
   return {
     '@type': 'WebApplication',
     '@id': `${absoluteUrl(path)}#app`,
@@ -42,6 +45,7 @@ export function webApplicationNode(config: RouteSeoConfig, path: string, inLangu
     operatingSystem: 'Any (runs in a web browser)',
     browserRequirements: 'Requires JavaScript and WebAssembly',
     isAccessibleForFree: true,
+    ...(date ? { datePublished: date, dateModified: date } : {}),
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     featureList: config.features,
     isPartOf: { '@id': SITE_ID },
