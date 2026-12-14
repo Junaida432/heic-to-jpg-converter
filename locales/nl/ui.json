@@ -41,5 +41,14 @@
   "cardJpg": "JPG-converter",
   "cardPng": "PNG-converter",
   "cardWebp": "WebP-converter",
-  "cardPdf": "PDF-converter"
+  "cardPdf": "PDF-converter",
+  "useCases": {
+    "home": "De meeste mensen beginnen met [iPhone-HEIC-foto’s zonder upload naar JPG omzetten](/{lang}/heic-to-jpg) zodat ze openen op Windows en Android. Blijf je bewerken, [bewaar dan elke pixel in een verliesvrije PNG-kopie](/{lang}/heic-to-png); voor een blog of winkel [laden kleinere WebP-bestanden sneller](/{lang}/heic-to-webp). Honderden foto’s na de reis? [Zet een hele map HEIC-foto’s in één keer om](/{lang}/batch-heic-converter) en download één ZIP.",
+    "jpg": "JPG is veilig om te delen, maar niet altijd juist: [zet HEIC zonder kwaliteitsverlies om naar PNG](/{lang}/heic-to-png) als de foto nog bewerkt moet worden, of [maak lichtere WebP-beelden voor je website](/{lang}/heic-to-webp). Voor alle vakantiefoto’s [zet je HEIC in bulk om voor Windows](/{lang}/batch-heic-converter). Bang voor kwaliteitsverlies? Lees [of HEIC naar JPG de kwaliteit verlaagt](/guides/does-converting-heic-to-jpg-reduce-quality).",
+    "png": "Een verliesvrije kopie is groot; dagelijks [zet je HEIC-foto’s om naar kleinere JPG’s](/{lang}/heic-to-jpg) die elke app en printer accepteert. Publiceer je online? [WebP houdt websitebeelden licht](/{lang}/heic-to-webp). En bij tientallen bestanden [zet je veel HEIC-foto’s in bulk om](/{lang}/batch-heic-converter). De verschillen staan in [HEIC of JPG: welk formaat gebruiken](/guides/heic-vs-jpg).",
+    "webp": "WebP is gemaakt voor het web; voor familie, e-mail en drukker [zet je HEIC om naar JPG met maximale compatibiliteit](/{lang}/heic-to-jpg). Moet het beeld nog geretoucheerd worden, [bewaar eerst een verliesvrije PNG-werkkopie](/{lang}/heic-to-png). Veel productfoto’s? [Zet HEIC in bulk om voor je webwinkel](/{lang}/batch-heic-converter). Nieuw met het formaat? Begin met [hoe je HEIC naar JPG omzet](/guides/how-to-convert-heic-to-jpg).",
+    "batch": "Bulkmodus doet de map; losse foto’s gaan sneller op hun eigen pagina’s: [zet één HEIC-foto om naar JPG om te delen](/{lang}/heic-to-jpg), [bewaar een bewerkbare verliesvrije PNG](/{lang}/heic-to-png) of [bereid lichte WebP-beelden voor een website voor](/{lang}/heic-to-webp). Document nodig? [Maak van HEIC-foto’s één PDF](/heic-to-pdf). Als HEIC altijd in de weg zit: [iPhone geen HEIC-foto’s meer laten maken](/guides/how-to-stop-iphone-taking-heic-photos).",
+    "pdf": "PDF is voor documenten; normaal delen doe je door [HEIC-foto’s naar JPG om te zetten](/{lang}/heic-to-jpg), een hele map door [HEIC in bulk om te zetten en een ZIP te downloaden](/{lang}/batch-heic-converter). Stap voor stap: [hoe je HEIC naar PDF omzet](/guides/how-to-convert-heic-to-pdf).",
+    "guide": "Klaar? [Zet iPhone-HEIC-foto’s zonder upload om naar JPG](/{lang}/heic-to-jpg), [zet een hele map HEIC-foto’s in bulk om](/{lang}/batch-heic-converter) of [maak van HEIC-foto’s één PDF-document](/heic-to-pdf) — alles in je browser."
+  }
 }

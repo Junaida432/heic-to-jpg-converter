@@ -5,6 +5,7 @@ import { Breadcrumbs } from './Breadcrumbs';
 import { Prose, Sections } from './LongForm';
 import { FaqSection } from './FaqSection';
 import { RelatedLinks } from './RelatedLinks';
+import { UseCases } from './UseCases';
 import { ConverterWidget } from './ConverterWidget';
 import { Inline } from './Inline';
 import { getConverterStrings } from '../i18n';
@@ -65,6 +66,7 @@ export const GuidePage: React.FC<{ guide: Guide }> = ({ guide }) => {
         </section>
       )}
 
+      <UseCases lang="en" routeKey="guide" />
       <RelatedLinks tools={guide.tools} guides={guide.guides} />
     </article>
   );

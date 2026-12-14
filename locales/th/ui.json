@@ -41,5 +41,14 @@
   "cardJpg": "ตัวแปลง JPG",
   "cardPng": "ตัวแปลง PNG",
   "cardWebp": "ตัวแปลง WebP",
-  "cardPdf": "ตัวแปลง PDF"
+  "cardPdf": "ตัวแปลง PDF",
+  "useCases": {
+    "home": "คนส่วนใหญ่เริ่มจาก[แปลงรูป HEIC จาก iPhone เป็น JPG โดยไม่อัปโหลด](/{lang}/heic-to-jpg) เพื่อให้เปิดได้บน Windows และ Android หากจะแก้ไขต่อ [เก็บทุกพิกเซลไว้ในสำเนา PNG แบบไม่สูญเสียคุณภาพ](/{lang}/heic-to-png) สำหรับบล็อกหรือร้านค้า [ไฟล์ WebP ที่เล็กกว่าโหลดเร็วกว่า](/{lang}/heic-to-webp) กลับจากทริปมีรูปหลายร้อยรูป? [แปลงรูป HEIC ทั้งโฟลเดอร์พร้อมกัน](/{lang}/batch-heic-converter) แล้วดาวน์โหลด ZIP เดียว",
+    "jpg": "JPG ปลอดภัยสำหรับแชร์ แต่ไม่ถูกเสมอไป: [แปลง HEIC เป็น PNG โดยไม่เสียคุณภาพ](/{lang}/heic-to-png) เมื่อรูปยังต้องแก้ไข หรือ[สร้างรูป WebP ที่เบากว่าสำหรับเว็บไซต์](/{lang}/heic-to-webp) สำหรับรูปท่องเที่ยวทั้งหมด [แปลง HEIC เป็นชุดสำหรับ Windows](/{lang}/batch-heic-converter) กังวลเรื่องคุณภาพ? อ่าน[แปลง HEIC เป็น JPG ทำให้คุณภาพลดลงไหม](/guides/does-converting-heic-to-jpg-reduce-quality)",
+    "png": "สำเนาไม่สูญเสียคุณภาพมีขนาดใหญ่ ในชีวิตประจำวัน[ทำรูป HEIC ให้เป็น JPG เล็กลง](/{lang}/heic-to-jpg) ที่ทุกแอปและเครื่องพิมพ์รับได้ เผยแพร่ออนไลน์? [WebP ทำให้รูปเว็บไซต์เบา](/{lang}/heic-to-webp) และเมื่อไฟล์มีหลายสิบไฟล์ [แปลงรูป HEIC จำนวนมากเป็นชุด](/{lang}/batch-heic-converter) ความต่างอยู่ใน [HEIC หรือ JPG ควรใช้รูปแบบไหน](/guides/heic-vs-jpg)",
+    "webp": "WebP สร้างมาเพื่อเว็บ สำหรับครอบครัว อีเมล และร้านพิมพ์ [แปลง HEIC เป็น JPG ที่เข้ากันได้สูงสุด](/{lang}/heic-to-jpg) หากรูปยังต้องรีทัช [บันทึกสำเนาทำงาน PNG ไม่สูญเสียคุณภาพก่อน](/{lang}/heic-to-png) รูปสินค้าเยอะ? [แปลง HEIC เป็นชุดสำหรับร้านค้าออนไลน์](/{lang}/batch-heic-converter) ใหม่กับรูปแบบนี้? เริ่มที่[วิธีแปลง HEIC เป็น JPG](/guides/how-to-convert-heic-to-jpg)",
+    "batch": "โหมดเป็นชุดจัดการโฟลเดอร์ รูปเดี่ยวเร็วกว่าในหน้าเฉพาะ: [แปลงรูป HEIC หนึ่งรูปเป็น JPG เพื่อแชร์](/{lang}/heic-to-jpg) [เก็บ PNG ไม่สูญเสียคุณภาพที่แก้ไขได้](/{lang}/heic-to-png) หรือ[เตรียมรูป WebP เบา ๆ สำหรับเว็บไซต์](/{lang}/heic-to-webp) ต้องการเอกสาร? [ทำรูป HEIC ให้เป็น PDF เดียว](/heic-to-pdf) หาก HEIC กวนตลอด: [วิธีหยุด iPhone ถ่ายรูป HEIC](/guides/how-to-stop-iphone-taking-heic-photos)",
+    "pdf": "PDF สำหรับเอกสาร แชร์ปกติให้[แปลงรูป HEIC เป็น JPG](/{lang}/heic-to-jpg) ทั้งโฟลเดอร์ให้[แปลง HEIC เป็นชุดแล้วดาวน์โหลด ZIP](/{lang}/batch-heic-converter) ทีละขั้นตอน: [วิธีแปลง HEIC เป็น PDF](/guides/how-to-convert-heic-to-pdf)",
+    "guide": "พร้อมไหม? [แปลงรูป HEIC จาก iPhone เป็น JPG โดยไม่อัปโหลด](/{lang}/heic-to-jpg) [แปลงรูป HEIC ทั้งโฟลเดอร์เป็นชุด](/{lang}/batch-heic-converter) หรือ[ทำรูป HEIC ให้เป็นเอกสาร PDF เดียว](/heic-to-pdf) ทั้งหมดในเบราว์เซอร์"
+  }
 }

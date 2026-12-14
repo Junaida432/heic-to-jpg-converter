@@ -8,6 +8,7 @@ import { ComparisonTable } from './ComparisonTable';
 import { FaqSection } from './FaqSection';
 import { Prose, Sections } from './LongForm';
 import { RelatedLinks } from './RelatedLinks';
+import { UseCases } from './UseCases';
 import { TOOL_LONG_FORM } from '@locales/en/content/tools';
 import { pageDate, formatDate } from '../dates';
 import { ShieldCheck, Images, Archive, SlidersHorizontal, Check, ArrowUp } from 'lucide-react';
@@ -29,7 +30,12 @@ export const ToolPage: React.FC<{ lang: SupportedLang; routeKey: string }> = ({ 
       : ['/heic-to-jpg', '/heic-to-png', '/heic-to-webp', '/heic-to-pdf', '/batch-heic-converter']
   ).filter((t) => t !== routeKey);
   const relatedGuides = (longForm ?? TOOL_LONG_FORM[routeKey] ?? TOOL_LONG_FORM['/']).guides;
-  const relatedLinks = <RelatedLinks lang={lang} tools={relatedTools} guides={relatedGuides} />;
+  const relatedLinks = (
+    <>
+      <UseCases lang={lang} routeKey={routeKey} />
+      <RelatedLinks lang={lang} tools={relatedTools} guides={relatedGuides} />
+    </>
+  );
   const nav = getNavLabels(lang);
   const trustItems =
     lang === 'en'

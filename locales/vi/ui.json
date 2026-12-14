@@ -41,5 +41,14 @@
   "cardJpg": "Chuyển sang JPG",
   "cardPng": "Chuyển sang PNG",
   "cardWebp": "Chuyển sang WebP",
-  "cardPdf": "Chuyển sang PDF"
+  "cardPdf": "Chuyển sang PDF",
+  "useCases": {
+    "home": "Hầu hết mọi người bắt đầu bằng cách [chuyển ảnh HEIC của iPhone sang JPG mà không tải lên](/{lang}/heic-to-jpg) để mở được trên Windows và Android. Nếu còn chỉnh sửa tiếp, [giữ mọi pixel bằng bản PNG không mất chất lượng](/{lang}/heic-to-png); cho blog hay cửa hàng, [file WebP nhỏ hơn tải nhanh hơn](/{lang}/heic-to-webp). Mang về hàng trăm ảnh? [Chuyển cả thư mục ảnh HEIC cùng lúc](/{lang}/batch-heic-converter) và tải một file ZIP.",
+    "jpg": "JPG an toàn để chia sẻ nhưng không phải lúc nào cũng đúng: [chuyển HEIC sang PNG không mất chất lượng](/{lang}/heic-to-png) khi ảnh còn cần chỉnh sửa, hoặc [tạo ảnh WebP nhẹ hơn cho website](/{lang}/heic-to-webp). Với toàn bộ ảnh chuyến đi, [chuyển HEIC hàng loạt cho Windows](/{lang}/batch-heic-converter). Lo về chất lượng? Đọc [chuyển HEIC sang JPG có giảm chất lượng không](/guides/does-converting-heic-to-jpg-reduce-quality).",
+    "png": "Bản không mất chất lượng rất nặng; hằng ngày hãy [chuyển ảnh HEIC thành JPG nhỏ hơn](/{lang}/heic-to-jpg) mà mọi ứng dụng và máy in đều nhận. Đăng online? [WebP giữ ảnh website nhẹ](/{lang}/heic-to-webp). Và khi có hàng chục file, [chuyển nhiều ảnh HEIC hàng loạt](/{lang}/batch-heic-converter). Khác biệt nằm ở [HEIC hay JPG: nên dùng định dạng nào](/guides/heic-vs-jpg).",
+    "webp": "WebP sinh ra cho web; gửi gia đình, email và nhà in thì [chuyển HEIC sang JPG tương thích tối đa](/{lang}/heic-to-jpg). Nếu ảnh còn cần retouch, [lưu trước bản làm việc PNG không mất chất lượng](/{lang}/heic-to-png). Nhiều ảnh sản phẩm? [Chuyển HEIC hàng loạt cho cửa hàng online](/{lang}/batch-heic-converter). Mới biết định dạng này? Bắt đầu với [cách chuyển HEIC sang JPG](/guides/how-to-convert-heic-to-jpg).",
+    "batch": "Chế độ hàng loạt lo cả thư mục; ảnh lẻ nhanh hơn ở trang riêng: [chuyển một ảnh HEIC sang JPG để chia sẻ](/{lang}/heic-to-jpg), [giữ PNG không mất chất lượng để chỉnh sửa](/{lang}/heic-to-png), hoặc [chuẩn bị ảnh WebP nhẹ cho website](/{lang}/heic-to-webp). Cần tài liệu? [Gộp ảnh HEIC thành một PDF](/heic-to-pdf). Nếu HEIC luôn gây phiền: [cách ngăn iPhone chụp ảnh HEIC](/guides/how-to-stop-iphone-taking-heic-photos).",
+    "pdf": "PDF dành cho tài liệu; chia sẻ thường thì [chuyển ảnh HEIC sang JPG](/{lang}/heic-to-jpg), cả thư mục thì [chuyển HEIC hàng loạt rồi tải ZIP](/{lang}/batch-heic-converter). Từng bước: [cách chuyển HEIC sang PDF](/guides/how-to-convert-heic-to-pdf).",
+    "guide": "Sẵn sàng? [Chuyển ảnh HEIC của iPhone sang JPG không tải lên](/{lang}/heic-to-jpg), [chuyển hàng loạt cả thư mục ảnh HEIC](/{lang}/batch-heic-converter), hoặc [gộp ảnh HEIC thành một tài liệu PDF](/heic-to-pdf) — tất cả trong trình duyệt."
+  }
 }

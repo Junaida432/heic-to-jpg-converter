@@ -41,5 +41,14 @@
   "cardJpg": "ממיר JPG",
   "cardPng": "ממיר PNG",
   "cardWebp": "ממיר WebP",
-  "cardPdf": "ממיר PDF"
+  "cardPdf": "ממיר PDF",
+  "useCases": {
+    "home": "רוב האנשים מתחילים [בהמרת תמונות HEIC מהאייפון ל-JPG בלי להעלות אותן](/{lang}/heic-to-jpg) כדי שייפתחו ב-Windows וב-Android. אם ממשיכים לערוך, [שמרו כל פיקסל בעותק PNG בלי אובדן](/{lang}/heic-to-png); לבלוג או לחנות [קבצי WebP קטנים יותר נטענים מהר יותר](/{lang}/heic-to-webp). מאות תמונות אחרי טיול? [המירו תיקייה שלמה של תמונות HEIC בבת אחת](/{lang}/batch-heic-converter) והורידו ZIP אחד.",
+    "jpg": "JPG בטוח לשיתוף אבל לא תמיד נכון: [המירו HEIC ל-PNG בלי אובדן איכות](/{lang}/heic-to-png) כשהתמונה עוד צריכה עריכה, או [צרו תמונות WebP קלות יותר לאתר שלכם](/{lang}/heic-to-webp). לכל תמונות החופשה [המירו HEIC בצורה מרובה עבור Windows](/{lang}/batch-heic-converter). מודאגים מהאיכות? קראו [האם המרת HEIC ל-JPG מורידה איכות](/guides/does-converting-heic-to-jpg-reduce-quality).",
+    "png": "עותק בלי אובדן הוא גדול; ביומיום [הפכו תמונות HEIC ל-JPG קטנים יותר](/{lang}/heic-to-jpg) שכל אפליקציה ומדפסת מקבלות. מפרסמים אונליין? [WebP שומר תמונות אתר קלות](/{lang}/heic-to-webp). וכשיש עשרות קבצים, [המירו תמונות HEIC רבות בצורה מרובה](/{lang}/batch-heic-converter). ההבדלים ב[HEIC או JPG: באיזה פורמט להשתמש](/guides/heic-vs-jpg).",
+    "webp": "WebP נוצר לרשת; למשפחה, אימייל ובית דפוס [המירו HEIC ל-JPG בתאימות מרבית](/{lang}/heic-to-jpg). אם התמונה עוד צריכה ריטוש, [שמרו קודם עותק עבודה PNG בלי אובדן](/{lang}/heic-to-png). תמונות מוצר רבות? [המירו HEIC בצורה מרובה לחנות האונליין שלכם](/{lang}/batch-heic-converter). חדשים בפורמט? התחילו ב[איך להמיר HEIC ל-JPG](/guides/how-to-convert-heic-to-jpg).",
+    "batch": "המצב המרובה מטפל בתיקייה; תמונות בודדות מהירות יותר בדפים שלהן: [המירו תמונת HEIC אחת ל-JPG לשיתוף](/{lang}/heic-to-jpg), [שמרו PNG ניתן לעריכה בלי אובדן](/{lang}/heic-to-png) או [הכינו תמונות WebP קלות לאתר](/{lang}/heic-to-webp). צריכים מסמך? [הפכו תמונות HEIC ל-PDF אחד](/heic-to-pdf). אם HEIC תמיד מפריע: [לגרום לאייפון להפסיק לצלם HEIC](/guides/how-to-stop-iphone-taking-heic-photos).",
+    "pdf": "PDF הוא למסמכים; לשיתוף רגיל [המירו תמונות HEIC ל-JPG](/{lang}/heic-to-jpg), ולתיקייה שלמה [המירו HEIC בצורה מרובה והורידו ZIP](/{lang}/batch-heic-converter). שלב אחר שלב: [איך להמיר HEIC ל-PDF](/guides/how-to-convert-heic-to-pdf).",
+    "guide": "מוכנים? [המירו תמונות HEIC מהאייפון ל-JPG בלי להעלות](/{lang}/heic-to-jpg), [המירו תיקייה שלמה של תמונות HEIC בצורה מרובה](/{lang}/batch-heic-converter) או [הפכו תמונות HEIC למסמך PDF אחד](/heic-to-pdf) — הכול בדפדפן."
+  }
 }

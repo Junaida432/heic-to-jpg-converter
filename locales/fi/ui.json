@@ -41,5 +41,14 @@
   "cardJpg": "JPG-muunnin",
   "cardPng": "PNG-muunnin",
   "cardWebp": "WebP-muunnin",
-  "cardPdf": "PDF-muunnin"
+  "cardPdf": "PDF-muunnin",
+  "useCases": {
+    "home": "Useimmat aloittavat [muuntamalla iPhonen HEIC-kuvat JPG:ksi ilman lähetystä](/{lang}/heic-to-jpg), jotta ne aukeavat Windowsissa ja Androidissa. Jos muokkaat vielä, [säilytä jokainen pikseli häviöttömässä PNG-kopiossa](/{lang}/heic-to-png); blogiin tai kauppaan [pienemmät WebP-tiedostot latautuvat nopeammin](/{lang}/heic-to-webp). Satoja kuvia matkan jälkeen? [Muunna koko kansio HEIC-kuvia kerralla](/{lang}/batch-heic-converter) ja lataa yksi ZIP.",
+    "jpg": "JPG on turvallinen jakaa, mutta ei aina oikea: [muunna HEIC PNG:ksi ilman laadun menetystä](/{lang}/heic-to-png), kun kuvaa vielä muokataan, tai [tee kevyempiä WebP-kuvia verkkosivustollesi](/{lang}/heic-to-webp). Kaikkiin lomakuviin [muunna HEIC eränä Windowsille](/{lang}/batch-heic-converter). Huolissasi laadusta? Lue, [laskeeko HEIC JPG:ksi muuntaminen laatua](/guides/does-converting-heic-to-jpg-reduce-quality).",
+    "png": "Häviötön kopio on iso; arjessa [tee HEIC-kuvista pienempiä JPG:itä](/{lang}/heic-to-jpg), jotka jokainen sovellus ja tulostin hyväksyy. Julkaisetko verkossa? [WebP pitää sivustokuvat kevyinä](/{lang}/heic-to-webp). Ja kun tiedostoja on kymmeniä, [muunna monta HEIC-kuvaa eränä](/{lang}/batch-heic-converter). Erot ovat oppaassa [HEIC vai JPG: kumpaa muotoa käyttää](/guides/heic-vs-jpg).",
+    "webp": "WebP on tehty verkkoon; perheelle, sähköpostiin ja painoon [muunna HEIC JPG:ksi parhaalla yhteensopivuudella](/{lang}/heic-to-jpg). Jos kuva tarvitsee vielä retusointia, [tallenna ensin häviötön PNG-työkopio](/{lang}/heic-to-png). Paljon tuotekuvia? [Muunna HEIC eränä verkkokauppaasi varten](/{lang}/batch-heic-converter). Uusi muoto? Aloita oppaasta [näin muunnat HEIC:n JPG:ksi](/guides/how-to-convert-heic-to-jpg).",
+    "batch": "Erätila hoitaa kansion; yksittäiset kuvat sujuvat nopeammin omilla sivuillaan: [muunna yksi HEIC-kuva JPG:ksi jakamista varten](/{lang}/heic-to-jpg), [säilytä muokattava häviötön PNG](/{lang}/heic-to-png) tai [valmistele kevyitä WebP-kuvia verkkosivustolle](/{lang}/heic-to-webp). Tarvitsetko asiakirjan? [Tee HEIC-kuvista yksi PDF](/heic-to-pdf). Jos HEIC on aina tiellä: [estää iPhonea ottamasta HEIC-kuvia](/guides/how-to-stop-iphone-taking-heic-photos).",
+    "pdf": "PDF on asiakirjoille; tavalliseen jakamiseen [muunna HEIC-kuvat JPG:ksi](/{lang}/heic-to-jpg), ja koko kansiolle [muunna HEIC eränä ja lataa ZIP](/{lang}/batch-heic-converter). Vaihe vaiheelta: [näin muunnat HEIC:n PDF:ksi](/guides/how-to-convert-heic-to-pdf).",
+    "guide": "Valmis? [Muunna iPhonen HEIC-kuvat JPG:ksi ilman lähetystä](/{lang}/heic-to-jpg), [muunna koko kansio HEIC-kuvia eränä](/{lang}/batch-heic-converter) tai [tee HEIC-kuvista yksi PDF-asiakirja](/heic-to-pdf) — kaikki selaimessa."
+  }
 }

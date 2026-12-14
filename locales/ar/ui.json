@@ -41,5 +41,14 @@
   "cardJpg": "محول JPG",
   "cardPng": "محول PNG",
   "cardWebp": "محول WebP",
-  "cardPdf": "محول PDF"
+  "cardPdf": "محول PDF",
+  "useCases": {
+    "home": "يبدأ معظم الناس [بتحويل صور HEIC من آيفون إلى JPG دون رفعها](/{lang}/heic-to-jpg) لتفتح على Windows وAndroid. وللمتابعة في التحرير [احتفظ بكل بكسل في نسخة PNG بلا فقد](/{lang}/heic-to-png)؛ وللمدونة أو المتجر [ملفات WebP الأصغر تُحمّل أسرع](/{lang}/heic-to-webp). مئات الصور بعد رحلة؟ [حوّل مجلدًا كاملًا من صور HEIC دفعة واحدة](/{lang}/batch-heic-converter) ونزّل ZIP واحدًا.",
+    "jpg": "JPG آمن للمشاركة لكنه ليس دائمًا الصحيح: [حوّل HEIC إلى PNG دون فقد الجودة](/{lang}/heic-to-png) عندما تحتاج الصورة تحريرًا، أو [اصنع صور WebP أخف لموقعك](/{lang}/heic-to-webp). ولكل صور الرحلة [حوّل HEIC جماعيًا ليعمل على Windows](/{lang}/batch-heic-converter). قلق بشأن الجودة؟ اقرأ [هل يقلل تحويل HEIC إلى JPG الجودة](/guides/does-converting-heic-to-jpg-reduce-quality).",
+    "png": "النسخة بلا فقد كبيرة؛ في اليومي [حوّل صور HEIC إلى JPG أصغر](/{lang}/heic-to-jpg) يقبله كل تطبيق وطابعة. تنشر على الإنترنت؟ [WebP يبقي صور الموقع خفيفة](/{lang}/heic-to-webp). وعندما تكون الملفات عشرات، [حوّل صور HEIC كثيرة دفعة واحدة](/{lang}/batch-heic-converter). الفروق في [HEIC أم JPG: أي صيغة تختار](/guides/heic-vs-jpg).",
+    "webp": "WebP صُنع للويب؛ للعائلة والبريد والمطبعة [حوّل HEIC إلى JPG لأقصى توافق](/{lang}/heic-to-jpg). وإذا احتاجت الصورة تنقيحًا، [احفظ أولًا نسخة عمل PNG بلا فقد](/{lang}/heic-to-png). صور منتجات كثيرة؟ [حوّل HEIC جماعيًا لمتجرك الإلكتروني](/{lang}/batch-heic-converter). جديد على الصيغة؟ ابدأ بـ[كيفية تحويل HEIC إلى JPG](/guides/how-to-convert-heic-to-jpg).",
+    "batch": "الوضع الجماعي يتولى المجلد؛ والصور المفردة أسرع في صفحاتها: [حوّل صورة HEIC واحدة إلى JPG للمشاركة](/{lang}/heic-to-jpg)، أو [احتفظ بـPNG قابل للتحرير بلا فقد](/{lang}/heic-to-png)، أو [جهّز صور WebP خفيفة لموقع](/{lang}/heic-to-webp). تحتاج مستندًا؟ [حوّل صور HEIC إلى PDF واحد](/heic-to-pdf). وإذا كان HEIC يزعجك دائمًا: [كيف تمنع آيفون من التقاط صور HEIC](/guides/how-to-stop-iphone-taking-heic-photos).",
+    "pdf": "PDF للمستندات؛ وللمشاركة العادية [حوّل صور HEIC إلى JPG](/{lang}/heic-to-jpg)، ولمجلد كامل [حوّل HEIC جماعيًا ونزّل ZIP](/{lang}/batch-heic-converter). خطوة بخطوة: [كيفية تحويل HEIC إلى PDF](/guides/how-to-convert-heic-to-pdf).",
+    "guide": "جاهز؟ [حوّل صور HEIC من آيفون إلى JPG دون رفعها](/{lang}/heic-to-jpg)، أو [حوّل مجلدًا كاملًا من صور HEIC جماعيًا](/{lang}/batch-heic-converter)، أو [حوّل صور HEIC إلى مستند PDF واحد](/heic-to-pdf) — كل ذلك في متصفحك."
+  }
 }

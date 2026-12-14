@@ -41,5 +41,14 @@
   "cardJpg": "JPG کنورٹر",
   "cardPng": "PNG کنورٹر",
   "cardWebp": "WebP کنورٹر",
-  "cardPdf": "PDF کنورٹر"
+  "cardPdf": "PDF کنورٹر",
+  "useCases": {
+    "home": "زیادہ تر لوگ پہلے [iPhone کی HEIC تصاویر اپ لوڈ کیے بغیر JPG میں بدلتے ہیں](/{lang}/heic-to-jpg) تاکہ وہ Windows اور Android پر کھل سکیں۔ مزید ایڈٹنگ کرنی ہو تو [لاس لیس PNG میں ہر پکسل محفوظ رکھیں](/{lang}/heic-to-png)؛ بلاگ یا دکان کے لیے [چھوٹی WebP فائلیں تیزی سے لوڈ ہوتی ہیں](/{lang}/heic-to-webp)۔ سفر سے سینکڑوں تصاویر لائے ہیں؟ [HEIC تصاویر کا پورا فولڈر ایک ساتھ بدلیں](/{lang}/batch-heic-converter) اور ایک ZIP ڈاؤن لوڈ کریں۔",
+    "jpg": "JPG شیئرنگ کے لیے محفوظ ہے مگر ہمیشہ درست نہیں: جب تصویر کی مزید ایڈٹنگ باقی ہو تو [HEIC کو کوالٹی کھوئے بغیر PNG میں بدلیں](/{lang}/heic-to-png)، یا [اپنی ویب سائٹ کے لیے ہلکی WebP تصاویر بنائیں](/{lang}/heic-to-webp)۔ پورے سفر کی تصاویر کے لیے [Windows کے لیے HEIC بیچ میں بدلیں](/{lang}/batch-heic-converter)۔ کوالٹی کی فکر ہے؟ پڑھیں [کیا HEIC کو JPG میں بدلنے سے کوالٹی کم ہوتی ہے](/guides/does-converting-heic-to-jpg-reduce-quality)۔",
+    "png": "لاس لیس کاپی بڑی ہوتی ہے؛ روزمرہ شیئرنگ کے لیے [HEIC تصاویر کو چھوٹی JPG میں بدلیں](/{lang}/heic-to-jpg) جو ہر ایپ اور پرنٹر قبول کرے۔ آن لائن شائع کر رہے ہیں؟ [WebP سائٹ کی تصاویر ہلکی رکھتی ہے](/{lang}/heic-to-webp)۔ اور جب فائلیں درجنوں ہوں تو [بہت سی HEIC تصاویر بیچ میں بدلیں](/{lang}/batch-heic-converter)۔ فرق [HEIC یا JPG: کون سا فارمیٹ استعمال کریں](/guides/heic-vs-jpg) میں ہے۔",
+    "webp": "WebP ویب کے لیے بنی ہے؛ خاندان، ای میل اور پرنٹ شاپ کے لیے [HEIC کو زیادہ سے زیادہ مطابقت والی JPG میں بدلیں](/{lang}/heic-to-jpg)۔ تصویر کی مزید اصلاح باقی ہو تو پہلے [لاس لیس PNG ورکنگ کاپی محفوظ کریں](/{lang}/heic-to-png)۔ پروڈکٹ تصاویر بہت ہیں؟ [اپنی آن لائن دکان کے لیے HEIC بیچ میں بدلیں](/{lang}/batch-heic-converter)۔ فارمیٹ نیا ہے؟ [HEIC کو JPG میں بدلنے کا طریقہ](/guides/how-to-convert-heic-to-jpg) سے شروع کریں۔",
+    "batch": "بیچ موڈ فولڈر سنبھالتا ہے؛ اکیلی تصاویر اپنے صفحات پر تیز ہیں: [شیئرنگ کے لیے ایک HEIC تصویر JPG میں بدلیں](/{lang}/heic-to-jpg)، [ایڈٹ کے قابل لاس لیس PNG رکھیں](/{lang}/heic-to-png)، یا [ویب سائٹ کے لیے ہلکی WebP تصاویر تیار کریں](/{lang}/heic-to-webp)۔ دستاویز چاہیے؟ [HEIC تصاویر کو ایک PDF بنائیں](/heic-to-pdf)۔ HEIC ہمیشہ تنگ کرے تو: [iPhone کو HEIC تصاویر لینے سے روکنے کا طریقہ](/guides/how-to-stop-iphone-taking-heic-photos)۔",
+    "pdf": "PDF دستاویزات کے لیے ہے؛ عام شیئرنگ کے لیے [HEIC تصاویر JPG میں بدلیں](/{lang}/heic-to-jpg)، اور پورے فولڈر کے لیے [HEIC بیچ میں بدل کر ZIP ڈاؤن لوڈ کریں](/{lang}/batch-heic-converter)۔ مرحلہ وار: [HEIC کو PDF میں بدلنے کا طریقہ](/guides/how-to-convert-heic-to-pdf)۔",
+    "guide": "تیار ہیں؟ [iPhone کی HEIC تصاویر اپ لوڈ کیے بغیر JPG میں بدلیں](/{lang}/heic-to-jpg)، [HEIC تصاویر کا پورا فولڈر بیچ میں بدلیں](/{lang}/batch-heic-converter)، یا [HEIC تصاویر کو ایک PDF دستاویز بنائیں](/heic-to-pdf) — سب آپ کے براؤزر میں۔"
+  }
 }
